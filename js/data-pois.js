@@ -39,10 +39,10 @@ sources.push(
   { name: "Tháp Lục Hòa – cổng du lịch Hàng Châu", url: "https://www.ehangzhou.gov.cn/2018-06/14/c_242884.htm" },
 );
 const cities = [
-  { name: "Thượng Hải", zh: "上海", days: "Ngày 1 & 6", q: "外滩", city: "上海", ic: "home", color: "#0f554b" },
+  { name: "Thượng Hải", zh: "上海", days: "Ngày 1, 5 & 6", q: "外滩", city: "上海", ic: "home", color: "#0f554b" },
   { name: "Tô Châu", zh: "苏州", days: "Ngày 2", q: "平江路", city: "苏州", ic: "sun", color: "#3f8f78" },
-  { name: "Ô Trấn", zh: "乌镇", days: "Ngày 4–5", q: "乌镇西栅景区", city: "嘉兴", ic: "map", color: "#5b9d83" },
-  { name: "Hàng Châu", zh: "杭州", days: "Ngày 3–4 (sáng)", q: "西湖风景名胜区", city: "杭州", ic: "pin", color: "#649c8a" },
+  { name: "Ô Trấn", zh: "乌镇", days: "Ngày 3–4 (sáng)", q: "乌镇西栅景区", city: "嘉兴", ic: "map", color: "#5b9d83" },
+  { name: "Hàng Châu", zh: "杭州", days: "Ngày 4–5 (sáng)", q: "西湖风景名胜区", city: "杭州", ic: "pin", color: "#649c8a" },
 ];
 // 23 optional POIs across four cities. These NEVER mutate the main itinerary, hotel selection, or budget.
 const extraSpots = [

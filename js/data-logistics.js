@@ -157,10 +157,10 @@ const hotels = [
   },
 ];
 const cityHotels = [
-  { key: "sh", name: "THƯỢNG HẢI", nights: 2, detail: "Ngày 1 & 7 · 2 đêm" },
+  { key: "sh", name: "THƯỢNG HẢI", nights: 2, detail: "Ngày 1 & 5 · 2 đêm" },
   { key: "sz", name: "TÔ CHÂU", nights: 1, detail: "Ngày 2 · 1 đêm" },
-  { key: "hz", name: "HÀNG CHÂU", nights: 1, detail: "Ngày 3 · 1 đêm" },
-  { key: "wz", name: "Ô TRẤN (Tây Sách)", nights: 1, detail: "Ngày 4 · 1 đêm" },
+  { key: "wz", name: "Ô TRẤN (Tây Sách)", nights: 1, detail: "Ngày 3 · 1 đêm" },
+  { key: "hz", name: "HÀNG CHÂU", nights: 1, detail: "Ngày 4 · 1 đêm" },
 ];
 const vehicles = [
   {
@@ -235,33 +235,45 @@ const vehicles = [
   },
 ];
 // Vehicle rates are 6-day rough planning ranges — khớp đúng độ dài 6 ngày trên đất của chuyến này.
-// KHÔNG phải báo giá: ngày 6 chạy dài Ô Trấn → Hàng Châu → PVG và đêm ra sân bay cần hỏi riêng overtime.
+// transferLegs.price là GIÁ ĐÃ HỎI theo từng chặng (CNY/xe, tham khảo chưa chốt); tổng 6 chặng ~4.900.
+// Chưa gồm: chạy nội đô mỗi ngày, sáng 8/4 trung tâm → Disney, overtime đêm Disney → PVG, chỗ nghỉ cho tài xế.
 const transferLegs = [
+  {
+    from: "PVG → trung tâm Thượng Hải (đêm 3/4)",
+    duration: "~45–60 phút",
+    price: 600,
+    detail: "Đón 01:30–02:00 tại cửa arrivals sau chuyến SGN 20:05; đón đêm nên hẹn trước giờ cụ thể với tài xế.",
+  },
   {
     from: "Thượng Hải → Tô Châu",
     duration: "~1,5–2,5 giờ",
+    price: 1000,
     detail: "Xuất phát 07:30 ngày 2, xe đón tại khách sạn Thượng Hải; cộng thời gian nếu kẹt cao tốc.",
   },
   {
-    from: "Tô Châu → Hàng Châu",
+    from: "Tô Châu → Ô Trấn",
     duration: "~1,5–2 giờ",
-    detail: "09:00 ngày 3 rời Tô Châu, tới Hàng Châu trước giờ trưa để kịp Linh Ẩn/Cung Yến.",
+    price: 700,
+    detail: "08:00 ngày 3 rời Tô Châu, tới Tây Sách trước giờ trưa; xe lớn đỗ trung tâm du khách.",
   },
   {
-    from: "Hàng Châu → Ô Trấn",
+    from: "Ô Trấn → Hàng Châu",
     duration: "~1,5–2 giờ",
-    detail: "09:45 ngày 4 rời Hàng Châu sau buổi Tây Hồ; xe lớn đỗ trung tâm du khách Tây Sách.",
+    price: 900,
+    detail: "09:45 ngày 4 rời Ô Trấn sau buổi sớm; tới Hàng Châu ~11:30 kịp ăn trưa và khung giờ Linh Ẩn.",
   },
   {
-    from: "Ô Trấn → Thượng Hải",
-    duration: "~1,5–2 giờ",
-    detail: "09:45 ngày 5 rời Ô Trấn sau buổi sớm; về khách sạn Thượng Hải ~11:45 nhận lại vali lớn.",
+    from: "Hàng Châu → Thượng Hải",
+    duration: "~2–2,5 giờ",
+    price: 1100,
+    detail: "09:45 ngày 5 rời Hàng Châu sau buổi Tây Hồ; về khách sạn Thượng Hải ~12:15 nhận lại vali lớn.",
   },
   {
     from: "Thượng Hải → Disneyland → PVG",
     duration: "~45–70 phút + ~40–60 phút",
+    price: 600,
     detail:
-      "Ngày 6: sáng trung tâm → Disney; tối sau pháo hoa (~21:15) Disney → PVG ~40–60 phút (Disney ở Phố Đông, gần sân bay). Check-in 23:15 cho chuyến 02:15 ngày 9/4. Hỏi riêng overtime buổi tối.",
+      "Ngày 6: tối sau pháo hoa (~21:15) Disney → PVG ~40–60 phút theo giá chặng ra sân bay 600 ¥; sáng trung tâm → Disney chưa có trong báo giá, hỏi chung. Check-in 23:15 cho chuyến 02:15 ngày 9/4; overtime buổi tối hỏi riêng.",
   },
 ];
 
@@ -276,9 +288,9 @@ const checks = [
       "Vé đã chốt: SGN 20:05 2/4 → PVG 01:00+1 (3/4); PVG 02:15 9/4 → SGN 05:40 — kiểm tra lại giờ trước khi đi",
       "Đặt xe đón ĐÊM tại PVG ~01:30–02:00 ngày 3/4 và xe tối 8/4 (Disneyland → PVG sau pháo hoa), hỏi rõ overtime buổi tối",
       "Mua vé Shanghai Disneyland trước qua app/website chính thức cho ngày 8/4 + Premier Access; kiểm tra giờ mở cửa và lịch diễn",
-      "Đặt khung giờ vào Linh Ẩn – Phi Lai Phong cho chiều ngày 3 và vé Cung Yến Hàng Châu tối 5/4 (số ghế cùng khu)",
-      "Liên hệ khách sạn Thượng Hải xin giá đoàn + giữ vali lớn từ ngày 2–5 (đoàn mang túi overnight đi Tô Châu – Hàng Châu – Ô Trấn)",
-      "Đặt phòng Ô Trấn trong Tây Sách (đêm 6/4) gồm vé cảnh; xác nhận quyền vào khu buổi sáng ngày 7/4",
+      "Đặt khung giờ vào Linh Ẩn – Phi Lai Phong cho chiều ngày 4 và vé Cung Yến Hàng Châu tối 6/4 (số ghế cùng khu)",
+      "Liên hệ khách sạn Thượng Hải xin giá đoàn + giữ vali lớn từ ngày 2–5 (đoàn mang túi overnight đi Tô Châu – Ô Trấn – Hàng Châu)",
+      "Đặt phòng Ô Trấn trong Tây Sách (đêm 5/4) gồm vé cảnh; xác nhận quyền vào khu buổi sáng ngày 6/4",
       "Nếu có Cung Yến: giữ ghế cùng khu cho cả đoàn và xác nhận giờ diễn / suất ăn / trang phục",
     ],
   },

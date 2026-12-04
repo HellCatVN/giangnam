@@ -20,11 +20,11 @@ function updateBanquetSchedule(){
     {t:'Buổi tối · theo vé',title:'Cung Yến (宫宴) · tiệc tối & biểu diễn',duration:'~2–3 giờ theo chương trình',kind:'Cung Yến',detail:'Tiệc cung đình và biểu diễn truyền thống; tạm dự trù 498–698 CNY/người chưa xác nhận theo ngày, trang phục và makeup tính riêng. Tiệc này thay bữa tối thông thường.',transport:'Xe đoàn đón sau giờ kết thúc đã được xác nhận, đưa về khách sạn Thượng Hải.',q:v.q,city:'上海',booking:v.booking});
  } else if(v.id==='hz'){
   d.short='Linh Ẩn chiều · tối Cung Yến Hàng Châu';
-  d.description='Sáng rời Tô Châu, trưa về Hàng Châu, chiều Linh Ẩn – Phi Lai Phong; tối dự Cung Yến 杭州宫宴 thay Hà Phường.';
-  d.heading='Sáng rời Tô Châu, chiều thiền Linh Ẩn, tối dự yến.';
-  d.summary='Ngày 3, thứ Hai 5/4 (ngày cuối kỳ lễ): sáng rời Tô Châu về Hàng Châu, trưa nhẹ, chiều Linh Ẩn – Phi Lai Phong (đã đặt khung giờ). BỎ Hà Phường: sau Linh Ẩn về 曙光路122号 check-in Cung Yến và Hán phục; tiệc thay bữa tối. Mai sáng Tây Hồ rồi Ô Trấn.';
-  d.alt='Ngày cuối kỳ lễ nên đông: rời Linh Ẩn đúng 15:00, yêu cầu nhà hàng xác nhận giờ tiếp đoàn khi đặt vé. Nếu Linh Ẩn không còn suất: đổi Long Tỉnh + Bảo tàng Trà hoặc dạo Tây Hồ sớm rồi vào tiệc. Nếu bỏ tiệc: giữ Hà Phường như lịch gốc.';
-  d.stops.splice(4,2,
+  d.description='Sáng sớm rời Ô Trấn, trưa về Hàng Châu, chiều Linh Ẩn – Phi Lai Phong; tối dự Cung Yến 杭州宫宴 thay Hà Phường.';
+  d.heading='Sương sớm Ô Trấn, chiều thiền Linh Ẩn, tối dự yến.';
+  d.summary='Ngày 4, thứ Ba 6/4 (sau kỳ lễ): sáng sớm sương Ô Trấn rồi xe sang Hàng Châu, trưa nhẹ, chiều Linh Ẩn – Phi Lai Phong (đã đặt khung giờ). BỎ Hà Phường: sau Linh Ẩn về 曙光路122号 check-in Cung Yến và Hán phục; tiệc thay bữa tối. Mai sáng Tây Hồ rồi về Thượng Hải.';
+  d.alt='Sau kỳ lễ nhẹ hơn đầu tuần, nhưng nếu makeup cho đông người: rời Linh Ẩn đúng 15:00, yêu cầu nhà hàng xác nhận giờ tiếp đoàn khi đặt vé. Nếu Linh Ẩn không còn suất: đổi Long Tỉnh + Bảo tàng Trà hoặc dạo Tây Hồ sớm rồi vào tiệc. Nếu bỏ tiệc: giữ Hà Phường như lịch gốc.';
+  d.stops.splice(6,2,
     {t:'~16:30–18:30',title:'Đến Cung Yến Hàng Châu · check-in & Hán phục',duration:'Tùy số khách và gói hóa trang',kind:'Cung Yến',detail:'Từ khách sạn/khu Tây Hồ về 曙光路122号 ~30–45 phút. Bỏ Hà Phường; nếu makeup cho nhiều người, yêu cầu nhà hàng xác nhận giờ tiếp đoàn khi đặt vé.',transport:'Xe đoàn từ khách sạn Hàng Châu ra 曙光路122号.',q:v.q,city:'杭州',booking:v.booking},
     {t:'Buổi tối · theo vé',title:'Cung Yến Hàng Châu (宫宴) · tiệc tối & biểu diễn',duration:'~2–3 giờ theo chương trình',kind:'Cung Yến',detail:'Tiệc cổ phong văn hóa Tống gần Tây Hồ; thay bữa tối và buổi dạo Hà Phường. Tạm dự trù 498–698 CNY/người, trang phục/makeup tính riêng.',transport:'Sau tiệc ~21:00 xe đoàn đưa về khách sạn Hàng Châu.',q:v.q,city:'杭州',booking:v.booking}
   );
@@ -34,13 +34,13 @@ function renderBanquet(){
  const select=document.getElementById('banquetVenue');const outfit=document.getElementById('banquetCostume');if(!select||!outfit)return;
  select.value=state.banquetVenue;outfit.value=state.banquetCostume;
  const v=currentBanquet(),n=clampInt(state.travelers,1,40,10),extra=costumePrice(),panel=document.getElementById('banquetDetail');
- if(!v){panel.innerHTML='<div class="banquet-off">Chưa chọn Cung Yến. Lịch trình & ngân sách quay về phương án gốc; buổi tối ngày 3 trở về bữa tối thường tại Thượng Hải.</div>';return;}
+ if(!v){panel.innerHTML='<div class="banquet-off">Chưa chọn Cung Yến. Lịch trình & ngân sách quay về phương án gốc; buổi tối ngày 4 trở về bữa tối thường tại Hà Phường, Hàng Châu.</div>';return;}
  panel.innerHTML=`<div class="banquet-detail"><div><div class="micro">NGÀY ${v.day} · ${esc(v.city)} · THAY CHO BỮA TỐI THƯỜNG</div><h3>${esc(v.name)}</h3><p>${esc(v.address)}</p><p>${esc(v.approxSession)}</p><p>${esc(v.detail)}</p><p><b>Lưu ý giá/giờ:</b> ${esc(v.note)}</p><p><b>Đoàn ${n} người:</b> cần hỏi xem có cùng khu ghế, chỗ dành cho người lớn tuổi, chính sách trẻ em và nơi xe lớn đón/trả.</p><div class="banquet-links"><a href="${v.mapUrl}" target="_blank" rel="noopener noreferrer">↗ Bản đồ Amap</a><a href="${v.booking}" target="_blank" rel="noopener noreferrer">↗ Xem vé / liên hệ</a><a href="${v.source}" target="_blank" rel="noopener noreferrer">Nguồn tham khảo</a><button type="button" id="banquetGoDay">Xem lịch ngày ${v.day} →</button></div></div><div><strong>${formatExactCny(v.low+extra)}–${formatExactCny(v.high+extra)} ¥</strong><div class="micro">/ người · gồm dự trù trang phục chọn</div><div class="micro" style="margin-top:7px">Đoàn: ${formatExactCny((v.low+extra)*n)}–${formatExactCny((v.high+extra)*n)} ¥</div><div class="micro">Chưa phải giá / vé được xác nhận</div></div></div>`;
  document.getElementById('banquetGoDay').addEventListener('click',()=>{state.day=v.day;save();renderDay();dayCards();document.getElementById('daySwitcher').scrollIntoView({behavior:'smooth',block:'start'})});
 }
 
 const storageKey='jiangnan6-travel-pocketbook-v3';
-let state={page:'overview',day:1,startDate:'',travelers:10,bags:10,mode:'private',selectedHotels:{sh:'sh-camp',sz:'sz-hie',hz:'hz-hie'},checks:{},notes:{},savedSpots:{},banquetVenue:'hz',banquetCostume:'none'};
+let state={page:'overview',day:1,startDate:'',travelers:10,bags:10,mode:'private',selectedHotels:{sh:'sh-camp',sz:'sz-hie',wz:'wz-tongan',hz:'hz-hie'},checks:{},notes:{},savedSpots:{},banquetVenue:'hz',banquetCostume:'none'};
 try{const saved=JSON.parse(localStorage.getItem(storageKey)||'{}');state={...state,...saved,selectedHotels:{...state.selectedHotels,...(saved.selectedHotels||{})},savedSpots:{...(saved.savedSpots||{})},banquetVenue:['sh','hz','none'].includes(saved.banquetVenue)?saved.banquetVenue:'hz',banquetCostume:['none','hair','full'].includes(saved.banquetCostume)?saved.banquetCostume:'none',page:'overview',day:Math.min(6,Math.max(1,Number(saved.day)||1))};}catch(e){}
 function save(){try{localStorage.setItem(storageKey,JSON.stringify({...state,page:'overview'}));}catch(e){}}
 function esc(s){return String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;')}
@@ -73,7 +73,7 @@ function renderDay(){updateTravelData();updateBanquetSchedule();const d=days[sta
  document.getElementById('alternateInfo').innerHTML=`<div class="ico-title">${icon('alert',16)} Phương án dự phòng</div><p>${esc(d.alt)}</p><p><strong>Đừng quên:</strong> ${esc(d.note)}</p>`;
  const notes=document.getElementById('dayNotes');notes.value=state.notes[d.number]||'';notes.oninput=()=>{state.notes[d.number]=notes.value;save()};renderOtherSpots();renderBanquet();}
 
-function optionalCityKey(){return state.day<=1?'sh':state.day===2?'sz':state.day===3?'hz':state.day===4?'wz':'hz'}
+function optionalCityKey(){return state.day<=1?'sh':state.day===2?'sz':state.day===3?'wz':'hz'}
 function renderOtherSpots(){
  const cityKey=optionalCityKey(), names={sh:'Thượng Hải',sz:'Tô Châu',wz:'Ô Trấn',hz:'Hàng Châu'};
  const all=extraSpots.filter(p=>p.city===cityKey && !['hz-longjing','hz-tea-museum'].includes(p.id));
@@ -93,7 +93,7 @@ function fmtCompact(n){return n>=1000?(Math.round(n/100)/10).toFixed(1).replace(
 function selectedHotel(city){return hotels.find(h=>h.id===state.selectedHotels?.[city])||hotels.find(h=>h.city===city)}
 function selectedHotelCost(){return cityHotels.reduce((r,c)=>{const h=selectedHotel(c.key);r.low+=h.low*c.nights;r.high+=h.high*c.nights;return r;},{low:0,high:0})}
 function recommendVehicle(n,b){return vehicles.find(v=>v.pax>=n&&v.bags>=b)||null}
-function hotelSectionCard(h,selected){return `<article class="hotel-card surface"><div class="hotel-top"><div><div class="hotel-nights">${h.nights} ĐÊM ${h.city==='sh'?'· NGÀY 1 & 7':''}</div><div class="hotel-badge">${esc(h.tag)}</div></div><span class="hotel-icon">⌂</span></div><div class="hotel-card-body"><h3>${esc(h.name)}</h3><div class="hotel-local">${esc(h.local)} · ${esc(h.area)}</div><p>${esc(h.blurb)}</p><div class="hotel-tips">💡 ${esc(h.tip)}</div><div class="hotel-bottom"><div class="hotel-price">${formatCny(h.low)}–${formatCny(h.high)} ¥<small>/ phòng / đêm · dự trù</small></div></div><div class="hotel-actions"><a href="${h.url}" target="_blank" rel="noopener noreferrer">Xem khách sạn ↗</a><a href="${amap(h.q,h.place)}" target="_blank" rel="noopener noreferrer">Amap ↗</a><button class="hotel-select ${selected?'selected':''}" data-hotel="${h.id}" type="button">${selected?'✓ Đã chọn':'Chọn khách sạn này'}</button></div></div></article>`}
+function hotelSectionCard(h,selected){return `<article class="hotel-card surface"><div class="hotel-top"><div><div class="hotel-nights">${h.nights} ĐÊM ${h.city==='sh'?'· NGÀY 1 & 5':''}</div><div class="hotel-badge">${esc(h.tag)}</div></div><span class="hotel-icon">⌂</span></div><div class="hotel-card-body"><h3>${esc(h.name)}</h3><div class="hotel-local">${esc(h.local)} · ${esc(h.area)}</div><p>${esc(h.blurb)}</p><div class="hotel-tips">💡 ${esc(h.tip)}</div><div class="hotel-bottom"><div class="hotel-price">${formatCny(h.low)}–${formatCny(h.high)} ¥<small>/ phòng / đêm · dự trù</small></div></div><div class="hotel-actions"><a href="${h.url}" target="_blank" rel="noopener noreferrer">Xem khách sạn ↗</a><a href="${amap(h.q,h.place)}" target="_blank" rel="noopener noreferrer">Amap ↗</a><button class="hotel-select ${selected?'selected':''}" data-hotel="${h.id}" type="button">${selected?'✓ Đã chọn':'Chọn khách sạn này'}</button></div></div></article>`}
 function renderHotels(){
  const filter=document.getElementById('hotelOrder').value;
  document.getElementById('hotelCatalog').innerHTML=cityHotels.map(c=>{
@@ -111,42 +111,43 @@ function renderHotels(){
 }
 function stayPanelHTML(day){
  if(day===6)return `<div class="eyebrow">${icon('hotel',15)} KHÔNG NGỦ THÊM</div><h3>Đêm cuối trên chuyến bay</h3><p>5 đêm đã nghỉ: Thượng Hải ×2, Tô Châu ×1, Hàng Châu ×1, Ô Trấn ×1. Chuyến Vietjet PVG → SGN bay 02:15 rạng sáng 9/4.</p><div class="stay-box">Sau pháo hoa (~21:00) xe Disney → PVG ~40–60 phút, check-in 23:15. Nếu đoàn mệt: bỏ pháo hoa, rời công viên 19:30 để ra sân bay sớm hơn.</div>`;
- const city=day===1?'sh':day===2?'sz':day===3?'hz':day===4?'wz':'sh';const h=selectedHotel(city);
+ const city=day===1?'sh':day===2?'sz':day===3?'wz':'hz';const h=selectedHotel(city);
  return `<div class="eyebrow">${icon('hotel',15)} KHÁCH SẠN ĐÃ GỢI Ý · CHƯA ĐẶT</div><h3>${esc(h.name)}</h3><p>${esc(h.area)} · ${esc(h.local)}</p><div class="room-estimate">${formatCny(h.low)}–${formatCny(h.high)} CNY/phòng/đêm (dự trù)</div><div class="choice-line"><a href="${h.url}" target="_blank" rel="noopener noreferrer">Trang khách sạn ↗</a><a href="${amap(h.q,h.place)}" target="_blank" rel="noopener noreferrer">Mở Amap ↗</a></div><div class="stay-box"><b>Lưu ý đoàn:</b> ${esc(h.tip)}<br><button type="button" class="pill-button" onclick="show('hotels')" style="margin-top:10px">Đổi khách sạn ↗</button></div>`;
 }
 function updateTravelData(){
  const coach=state.mode==='private';const d2=days[1],d3=days[2],d4=days[3],d5=days[4],d6=days[5];
  if(coach){
  d2.summary='Thuê xe có tài xế rời Thượng Hải sớm, tới Tô Châu tham quan vườn cổ và phố ven kênh, tối Sơn Đường lên đèn.';
- d2.transport='Xe riêng Thượng Hải → Tô Châu khoảng 1,5–2,5 giờ cửa đến cửa; hành lý đi theo xe cả chặng Tô Châu – Hàng Châu – Ô Trấn.';
- d3.summary='Sáng rời Tô Châu về Hàng Châu, trưa nhẹ, chiều Linh Ẩn; tối Hà Phường hoặc Cung Yến.';
- d3.transport='Xe riêng Tô Châu → Hàng Châu ~1,5–2 giờ; quanh Linh Ẩn xe lớn chạy trung chuyển nội khu.';
- d4.summary='Sáng Tây Hồ, trưa chuyển sang Ô Trấn, đêm trọn vẹn trong Tây Sách.';
- d4.transport='Xe riêng Hàng Châu → Ô Trấn ~1,5–2 giờ (09:45–11:45); xe lớn đỗ trung tâm du khách Tây Sách.';
- d5.summary='Ô Trấn buổi sớm, trưa về Thượng Hải, chiều tự do hoặc Dự Viên/Xintiandi.';
- d5.transport='Xe riêng Ô Trấn → Thượng Hải ~1,5–2 giờ (09:45–11:45); chiều nội đô đi metro/xe nội đô.';
+ d2.transport='Xe riêng Thượng Hải → Tô Châu khoảng 1,5–2,5 giờ cửa đến cửa; hành lý đi theo xe cả chặng Tô Châu – Ô Trấn – Hàng Châu.';
+ d3.summary='Sáng rời Tô Châu sang Ô Trấn, trưa vào Tây Sách, tối cổ trấn lên đèn trọn vẹn.';
+ d3.transport='Xe riêng Tô Châu → Ô Trấn ~1,5–2 giờ (08:00–10:00); xe lớn đỗ trung tâm du khách Tây Sách, vali trung chuyển theo quy trình khách sạn.';
+ d4.summary='Sáng sớm Ô Trấn, trưa về Hàng Châu, chiều Linh Ẩn; tối Hà Phường hoặc Cung Yến.';
+ d4.transport='Xe riêng Ô Trấn → Hàng Châu ~1,5–2 giờ (09:45–11:30); quanh Linh Ẩn xe lớn chạy trung chuyển nội khu.';
+ d5.summary='Sáng Tây Hồ, trưa về Thượng Hải, chiều tự do hoặc Dự Viên/Xintiandi.';
+ d5.transport='Xe riêng Hàng Châu → Thượng Hải ~2–2,5 giờ (09:45–12:15) — chặng lái dài nhất chuyến; chiều nội đô đi metro/xe nội đô.';
  d6.summary='Ngày cuối: Disneyland cả ngày, sau pháo hoa xe ra thẳng PVG cho chuyến 02:15 rạng 9/4.';
  d6.transport='Xe riêng trung tâm → Disney ~45–70 phút sáng; tối Disney → PVG ~40–60 phút (gần hơn trung tâm). Check-in 23:15.';
  }else{
  d2.summary='Đi tàu cao tốc từ Thượng Hải ra Tô Châu tham quan vườn cổ và phố ven kênh.';
  d2.transport='Tàu cao tốc 上海虹桥 → 苏州站 ~25–45 phút trên tàu cộng ra ga; đặt vé 12306 sau khi lịch mở bán.';
- d3.summary='Xe trung chuyển Tô Châu → Hàng Châu; chiều Linh Ẩn.';
- d3.transport='Xe trung chuyển Tô Châu → Hàng Châu ~1,5–2 giờ; quanh Linh Ẩn dùng trung chuyển nội khu.';
- d4.summary='Sáng Tây Hồ, xe trung chuyển sang Ô Trấn, đêm trong Tây Sách.';
- d4.transport='Xe trung chuyển Hàng Châu → Ô Trấn ~1,5–2 giờ (09:45–11:45).';
- d5.summary='Ô Trấn buổi sớm, xe trung chuyển về Thượng Hải; chiều tự do.';
- d5.transport='Xe trung chuyển Ô Trấn → Thượng Hải ~1,5–2 giờ (09:45–11:45).';
+ d3.summary='Xe trung chuyển Tô Châu → Ô Trấn; tối cổ trấn lên đèn.';
+ d3.transport='Xe trung chuyển Tô Châu → Ô Trấn ~1,5–2 giờ (08:00–10:00); vào nội khu bằng xe trung chuyển khách sạn.';
+ d4.summary='Ô Trấn buổi sớm, xe trung chuyển về Hàng Châu; chiều Linh Ẩn.';
+ d4.transport='Xe trung chuyển Ô Trấn → Hàng Châu ~1,5–2 giờ (09:45–11:30).';
+ d5.summary='Sáng Tây Hồ, xe trung chuyển về Thượng Hải; chiều tự do.';
+ d5.transport='Xe trung chuyển Hàng Châu → Thượng Hải ~2–2,5 giờ (09:45–12:15); hoặc tàu 杭州东 → 上海虹桥 ~45–60 phút trên tàu, cộng ra ga.';
  d6.summary='Ngày cuối: thuê xe đến Disney; sau pháo hoa xe trung chuyển ra PVG đúng giờ bay 02:15.';
  d6.transport='Xe trung chuyển riêng trung tâm → Disney ~45–70 phút và Disney → PVG ~40–60 phút. Check-in 23:15.';
  }
 }
-function quoteText(){const n=clampInt(state.travelers,1,40,10),b=clampInt(state.bags,0,50,n),v=recommendVehicle(n,b);return `Hello, I would like a quotation for a private vehicle with licensed driver for a 6-day / 5-night group trip around Shanghai.\nGroup: ${n} travelers; ${b} large suitcases (26–28 inch).\nDates: ${state.startDate?dateRange():'[Please confirm travel dates]'}; night pickup at PVG around 01:30–02:00 on Day 1.\nRoute: PVG airport night pickup → Shanghai (night 1 & final night) → Day 2: Suzhou overnight → Day 3: Hangzhou (Lingyin Temple, banquet evening) → Day 4: West Lake morning, then Wuzhen Xizha overnight → Day 5: Wuzhen early morning, back to Shanghai around noon → Day 6: Shanghai Disneyland full day, then Disney → Pudong airport (~40–60 min) for a 02:15 flight early next morning.\nSuggested vehicle: ${v?v.name:'Please advise vehicles with adequate luggage capacity'}.\nPlease quote the TOTAL price in CNY for all 6 days and specify: passenger and luggage capacity; 8–10h/day terms and OVERTIME for the evening of Day 6 (Disney to PVG); driver accommodation/meals; fuel, tolls, parking; luggage handling, child seats, cancellation terms.
-We do not want to use high-speed trains.\nOne evening includes an imperial banquet (${currentBanquet()?currentBanquet().name:"not selected"}) in Hangzhou on Day 3 after Lingyin Temple; please confirm driver pickup after performance. Thank you.`}
+function quoteText(){const n=clampInt(state.travelers,1,40,10),b=clampInt(state.bags,0,50,n),v=recommendVehicle(n,b);return `Hello, I would like a quotation for a private vehicle with licensed driver for a 6-day / 5-night group trip around Shanghai.\nGroup: ${n} travelers; ${b} large suitcases (26–28 inch).\nDates: ${state.startDate?dateRange():'[Please confirm travel dates]'}; night pickup at PVG around 01:30–02:00 on Day 1.\nRoute: PVG airport night pickup → Shanghai (night 1 & final night) → Day 2: Suzhou overnight → Day 3: Wuzhen Xizha overnight (boat + night lights) → Day 4: Wuzhen early morning, then Hangzhou (Lingyin Temple, banquet evening) → Day 5: West Lake morning, back to Shanghai around noon → Day 6: Shanghai Disneyland full day, then Disney → Pudong airport (~40–60 min) for a 02:15 flight early next morning.\nSuggested vehicle: ${v?v.name:'Please advise vehicles with adequate luggage capacity'}.\nPlease quote the TOTAL price in CNY for all 6 days and specify: passenger and luggage capacity; 8–10h/day terms and OVERTIME for the evening of Day 6 (Disney to PVG); driver accommodation/meals; fuel, tolls, parking; luggage handling, child seats, cancellation terms.
+Reference leg prices we were quoted (CNY per vehicle): airport pickup at PVG 600; Shanghai–Suzhou 1000; Suzhou–Wuzhen 700; Wuzhen–Hangzhou 900; Hangzhou–Shanghai 1100; Shanghai–airport drop-off 600. Please confirm these and quote separately: in-city driving each day, morning Shanghai center to Disneyland on Day 6, evening overtime Disneyland to Pudong airport, and driver lodging.
+We do not want to use high-speed trains.\nOne evening includes an imperial banquet (${currentBanquet()?currentBanquet().name:"not selected"}) in Hangzhou on Day 4 after Lingyin Temple; please confirm driver pickup after performance. Thank you.`}
 function renderTransport(){
  const n=clampInt(state.travelers,1,40,10),b=clampInt(state.bags,0,50,n),v=recommendVehicle(n,b),privateTrip=state.mode==='private';
- document.getElementById('vehicleRecommendation').innerHTML=`<div class="vehicle-recommendation"><div><div class="overline" style="color:#abdcc4">${privateTrip?'XE RIÊNG ĐỀ XUẤT':'PHƯƠNG ÁN DỰ PHÒNG: TÀU + XE'}</div><h2>${v?`${esc(v.name)} · ${n} khách, ${b} vali`:'Cần báo giá xe đặc biệt / xe hành lý'}</h2><p>${privateTrip?'Ưu tiên phương tiện đủ chỗ cho cả người và vali. Mức giá bên cạnh là dự toán 6 ngày, KHÔNG phải báo giá. Ngày 6 chạy dài Ô Trấn → Hàng Châu → PVG và đón đêm ngày 1 có thể phát sinh overtime — hỏi rõ khi báo giá.':'Đổi về tàu cho chặng Thượng Hải → Tô Châu; Ô Trấn và ngày ra sân bay vẫn cần xe trung chuyển. Giá tàu/xe chưa đặt.'}</p></div><div><strong>${v?`${formatCny(v.low)}–${formatCny(v.high)} ¥`:'Cần báo giá'}</strong><small>tổng 6 ngày / 1 xe · chưa xác nhận</small></div></div>`;
+ document.getElementById('vehicleRecommendation').innerHTML=`<div class="vehicle-recommendation"><div><div class="overline" style="color:#abdcc4">${privateTrip?'XE RIÊNG ĐỀ XUẤT':'PHƯƠNG ÁN DỰ PHÒNG: TÀU + XE'}</div><h2>${v?`${esc(v.name)} · ${n} khách, ${b} vali`:'Cần báo giá xe đặc biệt / xe hành lý'}</h2><p>${privateTrip?'6 chặng giữa thành phố & sân bay đã hỏi giá ~4.900 ¥/xe (tham khảo, chưa chốt). Phương tiện đủ chỗ cho cả người và vali; phần chạy nội đô mỗi ngày, sáng 8/4 ra Disney và overtime đêm Disney → PVG cần hỏi thêm. Mức dự trù 6 ngày trong thẻ xe bên dưới chỉ để đối chiếu hạng xe.':'Đổi về tàu cho chặng Thượng Hải → Tô Châu; Ô Trấn và ngày ra sân bay vẫn cần xe trung chuyển. Giá tàu/xe chưa đặt.'}</p></div><div><strong>${v?`${formatCny(v.low)}–${formatCny(v.high)} ¥`:'Cần báo giá'}</strong><small>tổng 6 ngày / 1 xe · chưa xác nhận</small></div></div>`;
  document.getElementById('vehicleCards').innerHTML=vehicles.map(x=>`<div class="vehicle-card ${v&&v.id===x.id?'highlight':''}"><div class="vehicle-ico">${x.ico} ${v&&v.id===x.id?'<span class="pill-label">Gợi ý cho đoàn</span>':''}</div><h3>${esc(x.name)}</h3><p>${esc(x.detail)}</p><div class="vehicle-price">${formatCny(x.low)}–${formatCny(x.high)} ¥<small>/ xe / 6 ngày · dự trù</small></div></div>`).join('');
- document.getElementById('transferLegs').innerHTML=transferLegs.map(x=>`<div class="transfer-row"><strong>${esc(x.from)}</strong><span>${esc(x.duration)}</span><em>${esc(x.detail)}</em></div>`).join('');
+ document.getElementById('transferLegs').innerHTML=transferLegs.map(x=>`<div class="transfer-row"><strong>${esc(x.from)}</strong><span>${esc(x.duration)} · ${formatExactCny(x.price||0)} ¥</span><em>${esc(x.detail)}</em></div>`).join('')+`<div class="transfer-row transfer-total"><strong>Tổng 6 chặng đã hỏi giá</strong><span>~${formatExactCny(transferLegs.reduce((a,x)=>a+(x.price||0),0))} ¥/xe</span><em>Tham khảo, chưa chốt. Chưa gồm: chạy nội đô mỗi ngày, sáng 8/4 trung tâm → Disney, overtime đêm Disney → PVG và chỗ nghỉ cho tài xế.</em></div>`;
  document.getElementById('quoteText').textContent=quoteText();
  const mapModes=document.getElementById('mapModes');if(mapModes)mapModes.innerHTML=transferLegs.map((x,i)=>`<div class="mode-line"><span>${esc(x.from)}</span><span>${state.mode==='private'?'🚐 Xe riêng · '+x.duration:i===0?'🚄 Tàu + trung chuyển':'🚐 Xe trung chuyển · '+x.duration}</span></div>`).join('');
 }
@@ -157,7 +158,8 @@ function renderBudget(){
  const hotelRange=selectedHotelCost();const recommendation=recommendVehicle(n,b);
  let transport={low:0,high:0,hint:''};
  if(state.mode==='private'){
-   if(recommendation){transport={low:recommendation.low/n,high:recommendation.high/n,hint:`Thuê ${recommendation.name} 6 ngày · tổng ${formatCny(recommendation.low)}–${formatCny(recommendation.high)} CNY/xe (dự toán chưa báo giá; chưa gồm overtime buổi tối ngày 8/4 đưa đoàn Disney → PVG)`}}
+   const legTotal=transferLegs.reduce((a,x)=>a+(x.price||0),0);
+   if(recommendation){transport={low:legTotal/n,high:(legTotal+3600)/n,hint:`6 chặng giữa thành phố & sân bay đã hỏi giá ~${formatCny(legTotal)} CNY/xe (tham khảo, chưa chốt; ${recommendation.name}); cộng ước ~1.500–3.600 CNY/xe cho chạy nội đô các ngày + sáng 8/4 ra Disney + overtime đêm 8/4`}}
    else transport={low:22000/n,high:38500/n,hint:'KHÔNG ĐỦ CHỖ/VALI với cấu hình đơn: phải xin báo giá xe lớn/xe hành lý, con số này chỉ là mức sàn tham khảo'};
  }else transport={low:300,high:750,hint:'Tàu 1 chặng + xe trung chuyển các ngày còn lại (ước lượng/người, chưa có vé)'};
  const cats=[
