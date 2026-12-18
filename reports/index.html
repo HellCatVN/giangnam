@@ -1,0 +1,1357 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f8f4">
+<meta name="description" content="Sổ tay ăn ở tiết kiệm 4 thành phố Giang Nam: Thượng Hải – Hàng Châu – Tô Châu – Ô Trấn. 33 khách sạn trong ngân sách, 42 quán ăn ngon rẻ và 45 món/quán ăn vặt tổng hợp từ Threads (VI · EN · ZH) + web du lịch.">
+<title>Giang Nam 4 thành phố · Sổ tay ăn ở ngân sách</title>
+<style>
+:root{--paper:#f6f8f4;--white:#fff;--ink:#173b36;--ink2:#375b55;--muted:#78918a;--evergreen:#0e554b;--deep:#082f2a;--green:#208774;--mint:#e5f2ec;--lime:#e9f3db;--line:#e2e9e3;--gold:#b89b60;--goldbg:#f6efdf;--red:#b65c4b;--shadow:0 13px 46px rgba(18,57,48,.055);--radius:22px;--radii:14px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Arial,"PingFang SC","Microsoft YaHei",sans-serif;font-size:14px;line-height:1.55;-webkit-font-smoothing:antialiased}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
+a{color:inherit}
+svg{display:block}
+::-webkit-scrollbar{width:8px;height:8px}
+::-webkit-scrollbar-thumb{background:#b5c6be;border-radius:20px}
+
+.app{max-width:1580px;margin:auto;display:grid;grid-template-columns:250px minmax(0,1fr);min-height:100vh}
+.sidebar{position:sticky;top:0;height:100vh;background:#fbfcf9;border-right:1px solid var(--line);padding:29px 19px 22px;display:flex;flex-direction:column;z-index:8}
+.brand{display:flex;align-items:center;gap:12px;padding:0 10px 30px}
+.brand-symbol{height:42px;width:42px;background:var(--deep);color:#dcefe4;display:grid;place-items:center;border-radius:14px;box-shadow:0 8px 22px #0c57471b}
+.brand-top{font-size:16px;font-weight:850;letter-spacing:.6px}
+.brand-sub{font-size:10px;letter-spacing:2px;color:var(--muted);font-weight:800;text-transform:uppercase}
+.group-label{padding:0 12px;margin:17px 0 10px;color:#9baaa3;font-size:10px;font-weight:850;letter-spacing:1.8px;text-transform:uppercase}
+.nav{display:flex;flex-direction:column;gap:5px}
+.nav-btn{border:0;background:transparent;color:#5b7a70;display:flex;align-items:center;gap:11px;padding:11px 13px;border-radius:12px;font-size:13px;font-weight:720;text-align:left;transition:.16s}
+.nav-btn svg{height:18px;width:18px}
+.nav-btn:hover{background:#f0f6f0;color:var(--evergreen)}
+.nav-btn.active{background:var(--mint);color:var(--evergreen);font-weight:820;box-shadow:inset 0 0 0 1px #d5e9dd}
+.sidebar-bottom{margin-top:auto}
+.mini-progress{background:linear-gradient(135deg,#0f4f45,#1c7a67);color:#fff;padding:16px 16px 15px;border-radius:18px;box-shadow:0 12px 26px #0d54451f}
+.mini-progress .micro{font-size:9px;letter-spacing:1.6px;color:#b9dccb;font-weight:850;text-transform:uppercase}
+.mini-progress h4{margin:5px 0 3px;font-size:14px;font-weight:800}
+.mini-progress p{margin:0 0 10px;font-size:11px;color:#cfe7d9}
+.progress-bar{height:6px;background:#ffffff2e;border-radius:99px;overflow:hidden}
+.progress-fill{height:100%;width:0;background:#d7f0b9;border-radius:99px;transition:width .35s ease}
+.sidebar-sign{margin-top:14px;text-align:center;color:#9aa9a1;font-size:9.5px;letter-spacing:.6px}
+
+.main{min-width:0;padding:25px clamp(22px,4vw,63px) 70px}
+.topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;gap:20px}
+.breadcrumb{display:flex;align-items:center;gap:8px;color:#81958d;font-size:12px;letter-spacing:.25px}
+.breadcrumb strong{color:var(--ink2)}
+.top-actions{display:flex;gap:9px;align-items:center}
+.icon-btn,.secondary-btn{border:1px solid var(--line);background:white;color:var(--ink2);padding:9px 13px;border-radius:11px;display:inline-flex;gap:8px;align-items:center;justify-content:center;font-size:12px;font-weight:800;box-shadow:0 3px 10px #143b3307;text-decoration:none}
+.icon-btn svg,.secondary-btn svg{height:15px;width:15px}
+.icon-btn:hover,.secondary-btn:hover{border-color:#adcdbd;background:#f7fbf8}
+.top-status{font-size:10.5px;font-weight:760;letter-spacing:.4px;color:#6d8b7f;background:#eef5ee;border:1px solid #dbe9dd;padding:7px 11px;border-radius:99px;white-space:nowrap}
+
+.view{display:none;animation:enter .32s both}
+.view.active{display:block}
+@keyframes enter{from{opacity:.45;transform:translateY(6px)}to{opacity:1;transform:none}}
+.overline{font-size:11px;text-transform:uppercase;color:var(--green);letter-spacing:2.4px;font-weight:850;margin:0 0 10px}
+.heading{font-size:clamp(27px,3vw,37px);line-height:1.2;letter-spacing:-1.2px;font-weight:850;margin:0}
+.subtitle{color:#70877e;font-size:14px;margin:12px 0 0;max-width:760px}
+.section-heading{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:34px 0 17px}
+.section-heading h2{font-size:19px;letter-spacing:-.45px;margin:0}
+.section-heading p{margin:4px 0 0;font-size:12px;color:#83978e}
+.section-heading .eyebrow{font-size:11px;color:var(--green);font-weight:800}
+.surface{background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow)}
+
+.hero{background:linear-gradient(114deg,#0d433a 2%,#155c51 54%,#216e61 100%);border-radius:26px;min-height:340px;position:relative;overflow:hidden;display:grid;grid-template-columns:1.1fr .9fr;box-shadow:0 20px 40px #0a5e4b1d}
+.hero-content{position:relative;z-index:2;padding:40px 0 35px 41px;align-self:center}
+.hero-over{color:#b8d8c6;font-size:10px;font-weight:900;letter-spacing:2.4px;margin-bottom:15px}
+.hero h1{color:white;font-size:clamp(32px,4.2vw,54px);letter-spacing:-2px;line-height:1.17;font-weight:780;margin:0 0 14px}
+.hero h1 em{font-style:normal;color:#c8e6ba}
+.hero p{color:#d4e8dc;font-size:13px;max-width:410px;line-height:1.75;margin:0}
+.hero-attrs{margin-top:27px;display:flex;flex-wrap:wrap;gap:10px}
+.hero-attr{color:#e1f5e7;font-size:11px;font-weight:720;background:#ffffff17;border:1px solid #ffffff26;padding:7px 11px;border-radius:99px}
+.hero-graphic{position:relative;min-height:100%;overflow:hidden}
+.hero-real-img{width:100%;height:100%;min-height:340px;object-fit:cover;object-position:center;display:block;opacity:.98}
+.hero-graphic:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#155c51 0%,transparent 45%)}
+.hero-source{position:absolute;right:20px;top:16px;z-index:4;color:#fff;font-weight:700;font-size:10px;background:#082e2acc;padding:5px 9px;border-radius:8px;text-decoration:none}
+
+.kpi-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin-top:18px}
+.kpi{background:var(--white);border:1px solid var(--line);border-radius:17px;padding:17px 18px;box-shadow:var(--shadow)}
+.kpi .label{font-size:12px;color:#82978e}
+.kpi .value{margin-top:7px;font-size:26px;font-weight:850;letter-spacing:-.8px;line-height:1.2}
+.kpi .hint{margin-top:5px;font-size:11px;color:#90a198}
+.kpi .value small{font-size:12px;font-weight:700;color:var(--green)}
+
+.overview-layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(290px,1fr);gap:17px;margin-top:18px}
+.route-card{padding:21px 23px}
+.route-card h3,.details-card h3{margin:0;font-size:15px;letter-spacing:-.15px}
+.route-track{margin-top:22px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+.route-stop{text-align:center;position:relative;min-width:0}
+.route-stop:not(:last-child):after{content:"";height:1px;background:#b4d2c1;position:absolute;top:26px;left:calc(50% + 30px);width:calc(100% - 53px)}
+.route-circle{width:52px;height:52px;border-radius:17px;background:#eaf4eb;border:1px solid #d9e9dd;display:grid;place-items:center;margin:auto;color:var(--evergreen);font-weight:850;font-size:20px}
+.route-stop .city{font-size:12.5px;font-weight:800;margin-top:9px}
+.route-stop .time{font-size:10.5px;color:#8aa095;margin-top:2px}
+.route-foot{margin-top:20px;padding-top:14px;border-top:1px dashed #d5e3d8;font-size:12px;color:#668274;line-height:1.65}
+.route-foot b{color:var(--evergreen)}
+.details-card{padding:21px 22px;display:flex;flex-direction:column}
+.details-card .eyebrow{font-size:10.5px;letter-spacing:1.4px;text-transform:uppercase;color:var(--green);font-weight:850;margin-bottom:8px}
+.stay-row{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid #eef3ee;font-size:12.5px}
+.stay-row:last-of-type{border-bottom:0}
+.stay-row .k{font-weight:820;color:var(--ink2);width:86px;flex:none}
+.stay-row .v{flex:1;min-width:0;color:#5d7b6e;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.stay-row .v.empty{color:#a0b2a8;font-style:italic}
+.stay-card-btn{margin-top:auto;padding-top:14px}
+.pill-button{border:1px solid #cfe3d7;background:#eaf5ee;color:#176249;border-radius:11px;padding:9px 13px;font-size:12px;font-weight:820;display:inline-flex;align-items:center;gap:7px}
+.pill-button:hover{background:#dff0e5;border-color:#b9d8c6}
+
+.city-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.city-card{background:#fff;border:1px solid var(--line);border-radius:19px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.city-art{height:128px;position:relative;overflow:hidden;background:#346e61;isolation:isolate}
+.city-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.city-art:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,23,28,.76),rgba(5,23,28,.05) 80%);z-index:-1}
+.city-art .zh{position:absolute;top:13px;left:15px;color:#fff;font-size:11px;font-weight:850;letter-spacing:1.6px;text-shadow:0 1px 8px #081d1866}
+.city-art .place{position:absolute;left:15px;bottom:11px;color:#fff;font-size:18px;font-weight:850;letter-spacing:-.3px;text-shadow:0 1px 8px #081d1866}
+.city-body{padding:14px 15px 15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.city-body p{margin:0;font-size:12px;color:#6c857a;line-height:1.6;flex:1}
+.city-stats{display:flex;flex-wrap:wrap;gap:6px}
+.city-stat{font-size:10.5px;font-weight:780;color:#3d6e5d;background:#eff6f0;border-radius:8px;padding:4px 7px}
+.city-links{display:flex;flex-wrap:wrap;gap:7px}
+.city-links button{flex:1 1 calc(50% - 4px);border:1px solid #d9e9df;background:#fff;color:#1d6b54;border-radius:10px;padding:7px 8px;font-size:11px;font-weight:820}
+.city-links button:hover{background:#eaf5ed}
+
+/* toolbars */
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:13px 15px;margin:20px 0 16px;border-radius:18px}
+.pills{display:flex;flex-wrap:wrap;gap:7px}
+.pill{border:1px solid #dbe7dc;background:white;color:#607f6f;border-radius:100px;padding:7px 13px;font-size:11.5px;font-weight:810;transition:.16s;white-space:nowrap}
+.pill:hover{border-color:#1d6c56;color:#155947}
+.pill.active{border-color:#155947;background:#155947;color:white}
+.pill .n{opacity:.68;font-weight:650;margin-left:2px}
+.toolbar-right{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.search-input{border:1px solid #dce9e0;background:#fbfdfb;border-radius:11px;padding:8px 11px;color:var(--ink);font-size:12px;min-width:190px;outline:none}
+.search-input:focus{border-color:#7fb59e;background:#fff}
+
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.place-card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 6px 20px rgba(15,63,40,.04);display:flex;flex-direction:column;min-width:0}
+.place-card.avoid{border-color:#efd6cf;background:#fffaf8}
+.place-card.selected{border-color:#7db89d;box-shadow:0 0 0 1px #7db89d,0 10px 24px rgba(15,63,40,.07)}
+.card-media{position:relative;aspect-ratio:16/10;background:#eef3ef;overflow:hidden;cursor:zoom-in;border:0;padding:0;display:block;width:100%}
+.card-media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+.card-media:hover img{transform:scale(1.04)}
+.media-credit{position:absolute;right:9px;top:9px;background:#0d2e2ab8;color:#fff;font-size:10px;font-weight:800;padding:4px 7px;border-radius:8px}
+.media-count{position:absolute;left:9px;bottom:9px;background:#0d2e2ad9;color:#fff;font-size:10px;font-weight:800;padding:4px 8px;border-radius:8px;display:inline-flex;align-items:center;gap:4px}
+.media-count svg{width:11px;height:11px}
+.place-card.has-gallery{cursor:pointer}
+.place-body{padding:14px 15px 15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.place-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tag{font-size:10px;font-weight:820;border-radius:7px;padding:4px 7px;background:#eef5f0;color:#2f6d59}
+.tag.price{background:#fbf5e8;color:#917139}
+.tag.muted{background:#eef1ee;color:#7d9187}
+.tag.avoid{background:#fbe9e4;color:#a4483a}
+.tag.selected{background:#195f4c;color:white}
+.save-btn{border:1px solid #d9e9df;background:#fff;color:#226e56;border-radius:10px;padding:5px 8px;font-size:10.5px;font-weight:800;display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.save-btn svg{width:13px;height:13px}
+.save-btn:hover{background:#eaf5ed}
+.save-btn.saved{background:#165f4d;border-color:#165f4d;color:white}
+.place-body h3{margin:0;font-size:15.5px;line-height:1.35;letter-spacing:-.2px;font-weight:800}
+.place-area{display:flex;gap:5px;align-items:flex-start;font-size:11.5px;color:#7d9388;line-height:1.5}
+.place-area svg{width:13px;height:13px;flex-shrink:0;margin-top:1px}
+.place-note{margin:0;font-size:12.5px;line-height:1.65;color:#5c766b;flex:1}
+.price-src{font-size:10.5px;line-height:1.55;color:#7a9185;background:#f7faf7;border:1px solid #e6efe7;border-radius:9px;padding:6px 8px}
+.place-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:9px;border-top:1px dashed #e2eae2;font-size:11px;color:#8ba095}
+.place-foot .by{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.place-foot a{flex-shrink:0;color:var(--green);font-weight:780;text-decoration:none}
+.place-foot a:hover{text-decoration:underline}
+.choose-btn{border:1px solid #d3e6da;background:#f4faf6;color:#1a6650;border-radius:11px;padding:9px 10px;font-size:11.5px;font-weight:820;width:100%}
+.choose-btn:hover{background:#e8f4ec}
+.choose-btn.selected{background:#195f4c;border-color:#195f4c;color:#fff}
+
+.hotel-city-group{margin-bottom:26px}
+.hotel-city-title{display:flex;justify-content:space-between;gap:14px;align-items:baseline;margin:6px 0 12px}
+.hotel-city-title h2{font-size:19px;margin:0;letter-spacing:-.4px}
+.hotel-city-title h2 small{font-weight:600;font-size:12px;color:#8ba095;margin-left:6px;letter-spacing:0}
+.hotel-city-title span{color:var(--muted);font-size:12px}
+.selected-strip{font-size:12px;color:#5f7c70;background:#eef6ef;border:1px solid #dbe9dd;border-radius:12px;padding:10px 13px;margin-bottom:16px;line-height:1.7}
+.selected-strip b{color:var(--evergreen)}
+.info-banner{display:flex;align-items:flex-start;gap:10px;border:1px solid #e9dcc5;background:#faf6ee;color:#7a6749;border-radius:14px;padding:13px 15px;margin-bottom:16px;font-size:12px;line-height:1.65}
+.info-banner strong{color:#5a4628}
+.info-banner svg{width:16px;height:16px;flex-shrink:0;margin-top:1px;color:#b08a4c}
+.empty{background:white;border:1px dashed #c7dcce;color:#748e7b;padding:36px 16px;border-radius:16px;text-align:center;grid-column:1/-1;font-size:12px}
+
+/* prep view */
+.prepare-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(260px,.8fr);gap:16px;align-items:start}
+.check-group{margin-bottom:15px;padding:19px 22px}
+.check-group h3{font-size:14px;margin:0 0 3px}
+.check-group .muted{font-size:11px;color:#90a398;margin:0 0 12px}
+.check-line{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px solid #eef2ed;cursor:pointer}
+.check-line:last-child{border-bottom:0}
+.check-line input{accent-color:#207f68;width:17px;height:17px;flex-shrink:0;margin:1px 0 0}
+.check-line span{color:#435b50;font-size:12.5px;line-height:1.6}
+.check-line input:checked+span{color:#9bafa4;text-decoration:line-through}
+.info-column{display:flex;flex-direction:column;gap:15px}
+.progress-card{padding:23px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px}
+.progress-ring{width:132px;height:132px;border-radius:50%;background:conic-gradient(#228c75 calc(var(--p,0)*1%),#e3efe8 0);display:grid;place-items:center;margin:4px 0 8px}
+.progress-ring .inner{width:102px;height:102px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.progress-ring strong{font-size:24px;font-weight:850;letter-spacing:-.5px;line-height:1}
+.progress-ring small{font-size:10px;color:var(--muted);font-weight:700}
+.progress-card h3{margin:0;font-size:15px}
+.progress-card p{margin:0;font-size:12px;color:#7c9388}
+.notes-card{padding:20px}
+.notes-card h3{margin:0 0 4px;font-size:15px}
+.notes-card .muted{font-size:11.5px;color:#8ba095;margin:0 0 10px}
+.notes-field{display:block;width:100%;min-height:110px;border:1px solid #e2e9e3;background:#fbfdfb;border-radius:12px;padding:11px;resize:vertical;color:var(--ink);font-size:12.5px;line-height:1.6;outline:none}
+.notes-field:focus{border-color:#8abca6;background:#fff}
+.tips-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.tip-card{padding:19px 21px;border-radius:19px}
+.tip-card h3{margin:0 0 10px;font-size:15px;display:flex;align-items:baseline;gap:8px}
+.tip-card h3 small{font-size:11px;color:#8ba095;font-weight:600}
+.tip-card h4{margin:13px 0 6px;font-size:11px;text-transform:uppercase;letter-spacing:1.2px;color:var(--green);font-weight:850}
+.tip-card ul{margin:0;padding-left:18px}
+.tip-card li{font-size:12.3px;color:#5f7a6e;line-height:1.65;margin:0 0 6px}
+.avoid-box{padding:17px 20px;border-radius:17px;background:#fffaf8;border:1px solid #efd6cf;margin-top:15px}
+.avoid-box h4{margin:0 0 6px;font-size:13px;color:#a4483a}
+.avoid-box ul{margin:0;padding-left:18px}
+.avoid-box li{font-size:12.3px;color:#7d665f;line-height:1.65;margin-bottom:4px}
+.bottom-note{margin-top:22px;color:#70887d;background:#eaf3ea;border-radius:14px;padding:14px 16px;font-size:12px;line-height:1.7}
+.bottom-note a{color:var(--green);font-weight:780;text-decoration:none}
+.bottom-note a:hover{text-decoration:underline}
+
+.mobile-nav{display:none;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fffffff2;backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:6px 8px calc(6px + env(safe-area-inset-bottom));justify-content:space-around;gap:4px}
+.mobile-button{border:0;background:transparent;color:#6b877b;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10px;font-weight:780;padding:7px 10px;border-radius:12px;flex:1;position:relative}
+.mobile-button svg{height:20px;width:20px}
+.mobile-button.active{color:var(--evergreen);background:var(--mint)}
+
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,14px);background:#0d3b33;color:#fff;font-size:12px;font-weight:700;padding:10px 16px;border-radius:99px;box-shadow:0 12px 30px #0a2d2766;opacity:0;pointer-events:none;transition:.22s;z-index:80;max-width:90vw;text-align:center}
+.toast.visible{opacity:1;transform:translate(-50%,0)}
+
+.lightbox{position:fixed;inset:0;background:#041512ee;z-index:100;display:grid;place-items:center;padding:24px;cursor:zoom-out}
+.lightbox[hidden]{display:none}
+.lightbox figure{margin:0;max-width:min(980px,94vw);display:flex;flex-direction:column;gap:10px;cursor:default}
+.lightbox-stage{position:relative;display:flex;align-items:center;justify-content:center}
+.lightbox img{max-width:100%;max-height:72vh;object-fit:contain;border-radius:14px;display:block;margin:auto}
+.lightbox-nav{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:1px solid #ffffff33;background:#0c2828d9;color:#fff;font-size:20px;font-weight:800;display:grid;place-items:center;z-index:2;line-height:1}
+.lightbox-nav:hover{background:#155c51}
+.lightbox-nav.prev{left:10px}
+.lightbox-nav.next{right:10px}
+.lightbox-nav[hidden]{display:none}
+.lightbox-thumbs{display:flex;gap:7px;overflow-x:auto;padding:2px}
+.lightbox-thumbs:empty{display:none}
+.lightbox-thumbs button{flex:none;width:64px;height:46px;border-radius:8px;overflow:hidden;border:2px solid transparent;padding:0;background:#0e2a27;opacity:.62}
+.lightbox-thumbs button.active{border-color:#c8e6ba;opacity:1}
+.lightbox-thumbs img{width:100%;height:100%;object-fit:cover;border-radius:6px;display:block;max-width:none;max-height:none;margin:0}
+.gallery-counter{color:#b8d8c6;font-weight:800;margin-right:8px}
+.lightbox figcaption{color:#e4f1e9;font-size:12.5px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;line-height:1.5}
+.lightbox figcaption a{color:#c8e6ba;font-weight:780;text-decoration:none}
+.lightbox figcaption a:hover{text-decoration:underline}
+.lightbox-close{position:absolute;right:18px;top:16px;background:#ffffff1c;border:1px solid #ffffff33;color:#fff;border-radius:10px;padding:6px 10px;font-size:12px;font-weight:800}
+
+@media(max-width:1180px){.app{grid-template-columns:215px minmax(0,1fr)}.sidebar{padding:25px 12px}.main{padding:22px 24px 65px}.hero h1{font-size:39px}.hero-content{padding:32px 0 32px 30px}.kpi{padding:15px}.kpi .value{font-size:23px}.card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.city-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:980px){.overview-layout,.prepare-grid{grid-template-columns:1fr}.kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:1fr .75fr}.hero h1{font-size:36px}.hero-graphic .hero-real-img{min-height:280px}.tips-grid{grid-template-columns:1fr}}
+@media(max-width:730px){
+ .app{display:block}
+ .sidebar{display:none}
+ .main{padding:14px 14px calc(94px + env(safe-area-inset-bottom))}
+ .mobile-nav{display:flex}
+ .topbar{margin-bottom:18px}
+ .topbar .secondary-btn,.top-status{display:none}
+ .breadcrumb{font-size:10px;min-width:0;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .hero{display:block;min-height:360px}
+ .hero-content{padding:28px 24px 110px}
+ .hero h1{font-size:clamp(32px,8vw,42px);letter-spacing:-1.3px}
+ .hero p{font-size:12px}
+ .hero-over{font-size:10px;margin-bottom:13px}
+ .hero-attrs{margin-top:18px;gap:6px}
+ .hero-attr{font-size:10px;padding:6px 8px}
+ .hero-graphic{position:absolute;inset:auto 0 0 0;height:190px;opacity:.42;min-height:0}
+ .hero-graphic .hero-real-img{min-height:0}
+ .hero-graphic:after{background:linear-gradient(0deg,#0d433a 0%,transparent 75%)}
+ .hero-source{display:none}
+ .hero-graphic .hero-real-img{opacity:.9}
+ .kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .kpi{padding:13px 14px}
+ .kpi .value{font-size:21px}
+ .overview-layout{margin-top:14px}
+ .route-track{margin-top:16px}
+ .route-circle{width:44px;height:44px;border-radius:14px;font-size:17px}
+ .route-stop:not(:last-child):after{top:22px;left:calc(50% + 26px);width:calc(100% - 45px)}
+ .city-grid,.card-grid{grid-template-columns:1fr;gap:11px}
+ .toolbar{padding:11px;gap:10px}
+ .toolbar-right{width:100%}
+ .search-input{flex:1;min-width:0}
+ .section-heading{margin:24px 0 13px}
+ .bottom-note{margin-top:16px}
+ .toast{bottom:84px}
+}
+@media print{
+ body{background:#fff}
+ .sidebar,.mobile-nav,.topbar,.toolbar,.toast,.lightbox,.save-btn,.choose-btn,.city-links{display:none!important}
+ .main{padding:0}
+ .app{display:block}
+ .view{display:block!important;margin-bottom:24px}
+ .hero{min-height:250px}
+ .surface,.place-card,.city-card,.kpi{box-shadow:none}
+ .place-card,.city-card{break-inside:avoid}
+ .card-grid{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-symbol"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="13" cy="13" r="9"/><path d="M5 17c5-7 11-8 16-8M8 22c2-5 5-11 10-17"/><path d="M13 11l2 4-4-2 2-2Z" fill="currentColor"/></svg></div>
+      <div><div class="brand-top">GIANG NAM</div><div class="brand-sub">Travel Pocketbook</div></div>
+    </div>
+    <div class="group-label">Khám phá chuyến đi</div>
+    <div class="nav" id="desktopNav"></div>
+    <div class="sidebar-bottom">
+      <div class="mini-progress"><div class="micro">TRƯỚC CHUYẾN ĐI</div><h4>Chuẩn bị hành lý</h4><p id="sidebarProgressText">0 mục đã hoàn thành</p><div class="progress-bar"><div class="progress-fill" id="sidebarProgressBar"></div></div></div>
+      <div class="sidebar-sign">Threads research · VI · EN · ZH · 16–17/12/2026</div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="breadcrumb">TRAVEL COLLECTION <span> / </span> <strong>Giang Nam · Ăn ở ngân sách</strong></div>
+      <div class="top-actions">
+        <span class="top-status">Threads research · 16–17/12/2026</span>
+        <button class="secondary-btn" id="printBtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="7" rx="1"/></svg>In cẩm nang</button>
+        <button class="icon-btn" id="exportBtn" type="button" title="Tải bản sao dữ liệu (JSON)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 19h16"/></svg><span>Sao lưu</span></button>
+      </div>
+    </header>
+
+    <!-- ================= OVERVIEW ================= -->
+    <section id="view-overview" class="view active">
+      <div class="hero">
+        <div class="hero-content">
+          <div class="hero-over">THREADS RESEARCH / 江南四城 · ĂN Ở TIẾT KIỆM</div>
+          <h1>Đi qua miền<br><em>Giang Nam.</em></h1>
+          <p>33 khách sạn trong / sát ngân sách, 42 quán ăn ngon – rẻ và 45 món/quán ăn vặt ở Thượng Hải, Hàng Châu, Tô Châu, Ô Trấn — tổng hợp từ review người Việt, expat và dân địa phương trên Threads.</p>
+          <div class="hero-attrs">
+            <span class="hero-attr">4 điểm đến</span>
+            <span class="hero-attr">33 KS trong ngân sách</span>
+            <span class="hero-attr">42 quán ăn</span>
+            <span class="hero-attr">45 món ăn vặt</span>
+            <span class="hero-attr">~1–1,5 triệu VND/đêm</span>
+          </div>
+        </div>
+        <div class="hero-graphic">
+          <img class="hero-real-img" loading="lazy" src="assets/hotels/wuzhen-homestay.jpg" alt="Homestay khu Tây Sách, Ô Trấn — ảnh từ bài review @ngyenphuongg">
+          <a class="hero-source" href="https://www.threads.com/@ngyenphuongg/post/DHxw7bfhXuJ" target="_blank" rel="noopener noreferrer">Ảnh: @ngyenphuongg ↗</a>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi"><div class="label">Khách sạn trong / sát ngân sách</div><div class="value">33</div><div class="hint">Vàng &lt; 1tr (SH · HZ · SZ) · Ô Trấn ngang tầm SH · KS cao cấp đã lược bỏ</div></div>
+        <div class="kpi"><div class="label">Quán ăn &amp; nước uống</div><div class="value">42</div><div class="hint">Ngon – rẻ · 2 mục nên tránh</div></div>
+        <div class="kpi"><div class="label">KS rẻ nhất được review rõ</div><div class="value">~900k <small>/đêm</small></div><div class="hint">Jinjiang Inn (Thượng Hải) · KS trung tâm Hàng Châu</div></div>
+        <div class="kpi"><div class="label">早茶客 — bữa sáng Ô Trấn</div><div class="value">30 <small>tệ/người</small></div><div class="hint">~105k · chỉ khách ngủ trong khu Tây Sách</div></div>
+      </div>
+
+      <div class="overview-layout">
+        <div class="surface route-card">
+          <h3>Lộ trình 4 thành phố</h3>
+          <div class="route-track">
+            <div class="route-stop"><div class="route-circle">沪</div><div class="city">Thượng Hải</div><div class="time">8 KS · 18 quán</div></div>
+            <div class="route-stop"><div class="route-circle">苏</div><div class="city">Tô Châu</div><div class="time">7 KS · 4 quán</div></div>
+            <div class="route-stop"><div class="route-circle">乌</div><div class="city">Ô Trấn</div><div class="time">8 KS · 5 quán</div></div>
+            <div class="route-stop"><div class="route-circle">杭</div><div class="city">Hàng Châu</div><div class="time">10 KS · 15 quán</div></div>
+          </div>
+          <div class="route-foot"><b>Gợi ý đi lại:</b> tàu cao tốc Hàng Châu ↔ Thượng Hải (ga Hồng Kiều); từ ga Hồng Kiều tới Tongxiang rồi taxi ~65 tệ vào Ô Trấn — đặt vé trước vì cháy nhanh (<a href="https://www.threads.com/@meom.imon/post/DZY47bnHTo3" target="_blank" rel="noopener noreferrer" style="color:var(--green);font-weight:780;text-decoration:none">@meom.imon ↗</a>).<br><b>Ăn vặt:</b> <a href="mon-an-vat-trung-quoc.html" style="color:var(--green);font-weight:780;text-decoration:none">báo cáo 45 món &amp; quán ăn vặt theo 4 thành phố ↗</a></div>
+        </div>
+        <div class="surface details-card">
+          <div class="eyebrow">LỰA CHỌN CỦA BẠN</div>
+          <h3>Chỗ ở đã chọn</h3>
+          <div id="selectedStays"></div>
+          <div class="stay-card-btn"><button type="button" class="pill-button" id="goHotelsBtn">Chọn khách sạn →</button></div>
+        </div>
+      </div>
+
+      <div class="section-heading">
+        <div><h2>4 thành phố</h2><p>Bấm để xem khách sạn hoặc quán ăn theo từng thành phố</p></div>
+      </div>
+      <div class="city-grid">
+        <article class="city-card">
+          <div class="city-art"><img loading="lazy" src="assets/hotels/jinjiang-inn.jpg" alt="Jinjiang Inn Thượng Hải"><span class="zh">上海</span><span class="place">Thượng Hải</span></div>
+          <div class="city-body"><p>Jinjiang Inn, Homeinn, Tianhua, Weiting R, Century Asia Island… quán local ngon rẻ và quầy halal mở tới 4h sáng.</p><div class="city-stats"><span class="city-stat">8 KS</span><span class="city-stat">18 quán</span><span class="city-stat">15 ăn vặt</span></div><div class="city-links"><button type="button" data-goto-hotel="sh">Xem KS →</button><button type="button" data-goto-food="sh">Xem quán →</button><button type="button" data-goto-snack="sh">Xem ăn vặt →</button></div></div>
+        </article>
+        <article class="city-card">
+          <div class="city-art"><img loading="lazy" src="assets/hotels/hangzhou-900k.jpg" alt="Khách sạn ~900k/đêm ở Hàng Châu"><span class="zh">杭州</span><span class="place">Hàng Châu</span></div>
+          <div class="city-body"><p>KS ~900k/đêm, Five-star Bay, Homeinn Plus 700–800k, Cheeinn 850–900k, Hefang cinema 219–240 CNY, Homeinn Plus Hubin Hefang 152–222 CNY; Green Tea (4 người 246 tệ), 大油边, bữa sáng ngõ Daomao.</p><div class="city-stats"><span class="city-stat">10 KS</span><span class="city-stat">15 quán</span><span class="city-stat">12 ăn vặt</span></div><div class="city-links"><button type="button" data-goto-hotel="hz">Xem KS →</button><button type="button" data-goto-food="hz">Xem quán →</button><button type="button" data-goto-snack="hz">Xem ăn vặt →</button></div></div>
+        </article>
+        <article class="city-card">
+          <div class="city-art"><img loading="lazy" src="assets/hotels/suzhou-phuong-hoang.jpg" alt="Khách sạn phố Phượng Hoàng, Tô Châu"><span class="zh">苏州</span><span class="place">Tô Châu</span></div>
+          <div class="city-body"><p>vchill hotel (review Threads) + 4 KS &lt; 1tr gần Shantang/Shilu &amp; Guanqian/Pingjiang: Yinxiang Yisu Inn, THE HUMBLE, ANXUAN, Shantang Hepan; 蟹东家 &amp; 稻山村 ở Bình Giang lộ.</p><div class="city-stats"><span class="city-stat">7 KS</span><span class="city-stat">4 quán</span><span class="city-stat">10 ăn vặt</span></div><div class="city-links"><button type="button" data-goto-hotel="sz">Xem KS →</button><button type="button" data-goto-food="sz">Xem quán →</button><button type="button" data-goto-snack="sz">Xem ăn vặt →</button></div></div>
+        </article>
+        <article class="city-card">
+          <div class="city-art"><img loading="lazy" src="assets/hotels/wuzhen-8hotels.jpg" alt="Review 8 khách sạn khu Tây Sách, Ô Trấn"><span class="zh">乌镇</span><span class="place">Ô Trấn</span></div>
+          <div class="city-body"><p>Liangfu Inn, Wuzhen Guest House, homestay Tây Sách, Tong'an Inn, Jiayuan Hotel; 早茶客 30 tệ/người chỉ dành cho khách ở lại trong khu.</p><div class="city-stats"><span class="city-stat">8 KS</span><span class="city-stat">5 quán</span><span class="city-stat">8 ăn vặt</span></div><div class="city-links"><button type="button" data-goto-hotel="wz">Xem KS →</button><button type="button" data-goto-food="wz">Xem quán →</button><button type="button" data-goto-snack="wz">Xem ăn vặt →</button></div></div>
+        </article>
+      </div>
+
+      <div class="bottom-note">Nguồn: Threads (VI · EN · ZH) + web du lịch/TripAdvisor/Ctrip, thu thập 16–17/12/2026. Ảnh lưu cục bộ trong <code>reports/assets/</code> — bấm vào thẻ KS/quán để xem toàn bộ bộ ảnh, chuyển ảnh bằng nút hoặc phím ←/→. Báo cáo đầy đủ: <a href="khach-san-trung-quoc.html">Khách sạn</a> · <a href="quan-an-trung-quoc.html">Quán ăn</a> · <a href="mon-an-vat-trung-quoc.html">Món ăn vặt</a>. Dữ liệu lựa chọn, checklist và ghi chú được lưu trên thiết bị này.</div>
+    </section>
+
+    <!-- ================= HOTELS ================= -->
+    <section id="view-hotels" class="view">
+      <div class="page-header">
+        <p class="overline">NƠI Ở · TRONG / SÁT NGÂN SÁCH</p>
+        <h2 class="heading">Khách sạn</h2>
+        <p class="subtitle">Ngân sách vàng <b>&lt; 1 triệu VND/đêm</b> cho Tô Châu, Thượng Hải &amp; Hàng Châu; Ô Trấn có thể nhỉnh ngang tầm Thượng Hải. Các KS cao cấp 800–1.500 tệ đã được lược bỏ. Giá VND là con số người review Threads nêu tại thời điểm đi; giá CNY là giá Trip.com tham khảo cho 1 đêm 12→13/01/2027, 1 khách, đã gồm thuế &amp; phí (quy đổi ≈ 3.500đ/tệ) — bấm vào thẻ để xem bộ ảnh (link nguồn ở chân ảnh), giá thay đổi theo ngày. KS ghi "Trip.com (chưa có review Threads)" là gợi ý bổ sung vì Threads chưa có review.</p>
+      </div>
+      <div class="toolbar surface">
+        <div class="pills" id="hotelCityPills"></div>
+        <div class="toolbar-right">
+          <div class="pills" id="hotelFilterPills"></div>
+          <input class="search-input" id="hotelSearch" type="search" placeholder="Tìm KS, khu vực, ghi chú…" aria-label="Tìm khách sạn">
+        </div>
+      </div>
+      <div class="selected-strip" id="hotelSelectedStrip"></div>
+      <div id="hotelCatalog"></div>
+      <div class="bottom-note">Mẹo: bấm <b>Lưu</b> để giữ lại KS quan tâm, bấm <b>Chọn KS này</b> để gán lựa chọn cho từng thành phố — lựa chọn hiện ở trang Tổng quan và được lưu trên thiết bị. Bấm vào thẻ hoặc ảnh để xem <b>bộ ảnh</b> của KS (ảnh bìa + ảnh Trip.com/Threads, mũi tên hoặc phím ←/→ để chuyển ảnh). Nhãn xám <b>(tham khảo)</b>: 5 KS không nêu tên/giá trong bài gốc — khoảng giá là KS tương đương cùng khu vực lấy trên Trip.com 12→13/01/2027 (ghi rõ trong dòng nguồn giá).</div>
+    </section>
+
+    <!-- ================= FOOD ================= -->
+    <section id="view-food" class="view">
+      <div class="page-header">
+        <p class="overline">ĂN UỐNG · NGON – RẺ</p>
+        <h2 class="heading">Quán ăn</h2>
+        <p class="subtitle">42 quán, món và đồ uống được nhắc trong các thread review. Tiêu chí: ngon, hợp khẩu vị, sạch sẽ, giá hợp lý (1 tệ ≈ 3.500 VND). Bấm vào thẻ/ảnh để xem thêm ảnh trong bài gốc.</p>
+      </div>
+      <div class="toolbar surface">
+        <div class="pills" id="foodCityPills"></div>
+        <div class="toolbar-right">
+          <div class="pills" id="foodFilterPills"></div>
+          <input class="search-input" id="foodSearch" type="search" placeholder="Tìm quán, món, khu vực…" aria-label="Tìm quán ăn">
+        </div>
+      </div>
+      <div id="foodBanner"></div>
+      <div class="card-grid" id="foodGrid"></div>
+      <div class="bottom-note">Search API của Threads cắt text ~500 ký tự và không đọc được ảnh — nhiều list quán (đặc biệt Tô Châu, Ô Trấn) nằm trong ảnh carousel. Báo cáo đầy đủ: <a href="quan-an-trung-quoc.html">quan-an-trung-quoc.html</a> · <a href="mon-an-vat-trung-quoc.html">mon-an-vat-trung-quoc.html</a>.</div>
+    </section>
+
+    <!-- ================= SNACKS ================= -->
+    <section id="view-snacks" class="view">
+      <div class="page-header">
+        <p class="overline">ĂN VẶT · 45 MÓN &amp; QUÁN</p>
+        <h2 class="heading">Món ăn vặt</h2>
+        <p class="subtitle">45 món và quán ăn vặt ở Thượng Hải, Hàng Châu, Tô Châu, Ô Trấn — tổng hợp từ Threads (VI · EN · ZH) + website du lịch, TripAdvisor, Ctrip. Bấm vào thẻ để xem ảnh lớn; giá tham khảo, kiểm tra tại quầy.</p>
+      </div>
+      <div class="toolbar surface">
+        <div class="pills" id="snackCityPills"></div>
+        <div class="toolbar-right">
+          <div class="pills" id="snackFilterPills"></div>
+          <input class="search-input" id="snackSearch" type="search" placeholder="Tìm món, quán, khu vực…" aria-label="Tìm món ăn vặt">
+        </div>
+      </div>
+      <div id="snackBanner"></div>
+      <div class="card-grid" id="snackGrid"></div>
+      <div class="bottom-note">Báo cáo đầy đủ kèm bảng giá, giờ mở cửa &amp; nguồn: <a href="mon-an-vat-trung-quoc.html">mon-an-vat-trung-quoc.html</a>. Ghi chú: ảnh web là ảnh minh họa món/quán; ảnh Threads bấm để mở bài gốc. Ô Trấn: giá niêm yết theo khu; 大壶春 四川中路 có thể đã đóng — kiểm tra trước.</div>
+    </section>
+
+    <!-- ================= PREP ================= -->
+    <section id="view-prep" class="view">
+      <div class="page-header">
+        <p class="overline">CHECKLIST &amp; MẸO</p>
+        <h2 class="heading">Chuẩn bị trước chuyến đi</h2>
+        <p class="subtitle">Đánh dấu từng việc đã làm — tiến độ được lưu trên thiết bị này. Mẹo theo từng thành phố tổng hợp từ các bài nguồn.</p>
+      </div>
+      <div class="prepare-grid">
+        <div id="checklists"></div>
+        <div class="info-column">
+          <div class="surface progress-card">
+            <div class="progress-ring" id="progressRing" style="--p:0"><div class="inner"><div><strong id="ringPct">0%</strong><br><small id="ringCount">0/0 mục</small></div></div></div>
+            <h3>Tiến độ chuẩn bị</h3>
+            <p id="progressCaption">Bắt đầu bằng việc xác nhận vé vào khu Ô Trấn khi đặt KS.</p>
+          </div>
+          <div class="surface notes-card">
+            <h3>Ghi chú của tôi</h3>
+            <p class="muted">Tự lưu trên thiết bị này — dùng để ghi ngày đi, giá đã hỏi, tên KS/quán cần nhớ.</p>
+            <textarea class="notes-field" id="notesField" placeholder="VD: đi tháng 4, Hàng Châu 2 đêm, hỏi giá Liangfu Inn qua Trip…"></textarea>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-heading">
+        <div><h2>Mẹo theo thành phố</h2><p>Tổng hợp từ các thread nguồn — nơi ở, đi lại, ăn uống</p></div>
+      </div>
+      <div class="tips-grid" id="tipsGrid"></div>
+      <div class="avoid-box">
+        <h4>Mục nên tránh</h4>
+        <ul>
+          <li><b>Grandma (Hàng Châu)</b> — @meimeihihi11: “gọi món nào cũng thấy dở, gà vừa nhạt vừa bở, đừng ăn mất thời gian”; @itsjasonnguyen: “có món ngon có món rất ẹ, không recommend lắm”.</li>
+          <li><b>Trà sữa ống tre (Tô Châu)</b> — “đắt mà uống dở ẹc”, chỉ để check-in.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <nav class="mobile-nav" id="mobileNav" aria-label="Điều hướng"></nav>
+  <div class="toast" id="toast"></div>
+  <div class="lightbox" id="lightbox" hidden>
+    <button type="button" class="lightbox-close" id="lightboxClose">✕ Đóng</button>
+    <figure>
+      <div class="lightbox-stage">
+        <button type="button" class="lightbox-nav prev" id="lightboxPrev" aria-label="Ảnh trước">‹</button>
+        <img id="lightboxImg" alt="">
+        <button type="button" class="lightbox-nav next" id="lightboxNext" aria-label="Ảnh sau">›</button>
+      </div>
+      <div class="lightbox-thumbs" id="lightboxThumbs"></div>
+      <figcaption><span><span class="gallery-counter" id="lightboxCount"></span><span id="lightboxCap"></span></span><a id="lightboxLink" target="_blank" rel="noopener noreferrer" href="#">Nguồn ảnh ↗</a></figcaption>
+    </figure>
+  </div>
+</div>
+
+<script>
+'use strict';
+const CITIES = {
+  sh: { name: 'Thượng Hải', zh: '上海', char: '沪' },
+  hz: { name: 'Hàng Châu', zh: '杭州', char: '杭' },
+  sz: { name: 'Tô Châu', zh: '苏州', char: '苏' },
+  wz: { name: 'Ô Trấn', zh: '乌镇', char: '乌' },
+};
+const CITY_ORDER = ['sh', 'hz', 'sz', 'wz'];
+
+const HOTELS = [
+  // ---- Thượng Hải ----
+  { city: 'sh', name: 'Jinjiang Inn', price: '~900k/đêm', priceSrc: 'Theo review @arya._xx0 trên Threads (ở 3 đêm liền).', area: 'Chuỗi · gần 2 ga metro · ~1km tới Bến Thượng Hải',
+    note: 'Uy tín với khách nước ngoài; có máy phiên dịch; thay dép trong nhà mỗi ngày. Lựa chọn được review rõ nhất trong nhóm ngân sách.',
+    by: '@arya._xx0', url: 'https://www.threads.com/@arya._xx0/post/DelVPEtmTvF', img: 'assets/hotels/jinjiang-inn.jpg' , gallery: ["assets/gallery/t-DelVPEtmTvF-2.jpg","assets/gallery/t-DelVPEtmTvF-3.jpg"] },
+  { city: 'sh', name: 'Homeinn', price: 'từ 391 CNY (~1,37tr)', priceSrc: 'Chuỗi nhiều chi nhánh — giá tuỳ chi nhánh; review chỉ nói "giá mềm". Ví dụ Homeinn Selected Nanjing Road: 391–455 CNY (≈ 1,37–1,59tr) trên Trip.com 12→13/01/2027, 1 khách, gồm thuế.', area: 'Nhiều chi nhánh — chọn chi nhánh gần metro',
+    note: 'Phòng nhỏ nhưng mới, sạch.',
+    by: '@anniee.doann', url: 'https://www.threads.com/@anniee.doann/post/De8gYhAmY6H', img: 'assets/hotels/hangzhou-anniee-3hotels.jpg' , gallery: ["assets/gallery/t-De8gYhAmY6H-2.jpg","assets/gallery/t-De8gYhAmY6H-3.jpg"] },
+  { city: 'sh', name: 'Tianhua Hotel', price: '374–571 CNY', priceSrc: '≈ 1,31–2,00tr VND · Trip.com 12→13/01/2027, 1 khách, gồm thuế & phí.', area: 'Nanjing Road · 天华酒店 (上海人民广场长征医院店)',
+    note: '5 phút đi bộ tới quán jianbing rice cake nổi tiếng trong hẻm; gần MRT, gần tiệm bakery nổi tiếng; có bidet.',
+    by: '@lili_febrina (reply)', img: 'assets/hotels/sh-tianhua.jpg', imgPage: 'https://www.trip.com/hotels/shanghai-hotel-detail-6738656/tianhua-hotel-shanghai-people-s-square-nanjing-road-walkway' , gallery: ["assets/gallery/tp-6738656-1.jpg","assets/gallery/tp-6738656-2.jpg","assets/gallery/tp-6738656-3.jpg","assets/gallery/tp-6738656-4.jpg"] },
+  { city: 'sh', name: 'Weiting R Hotel', price: '528–898 CNY', priceSrc: '≈ 1,85–3,14tr VND · Trip.com 12→13/01/2027, 1 khách, gồm thuế — cao hơn ngân sách 1–1,5tr vào ngày này, giá đổi theo ngày.', area: 'Nanjing Road · 唯庭R酒店 (南京路步行街人民广场站店)',
+    note: 'Quanh khu có supermarket + quán ăn ngon.',
+    by: '@kellyhermanto (reply)', img: 'assets/hotels/sh-weiting-r.jpg', imgPage: 'https://www.trip.com/hotels/detail/?hotelId=135243084' , gallery: ["assets/gallery/tp-135243084-1.jpg","assets/gallery/tp-135243084-2.jpg","assets/gallery/tp-135243084-3.jpg","assets/gallery/tp-135243084-4.jpg"] },
+  { city: 'sh', name: 'Century Asia Island Hotel', price: '407–628 CNY', priceSrc: '≈ 1,42–2,20tr VND · Trip.com 12→13/01/2027, 1 khách, gồm thuế & phí.', area: 'Có máy giặt · quầy halal 3 phút đi bộ · 世纪亚岛酒店',
+    note: '"Not fantastic but decent"; trước cửa có Manner Coffee, dưới có FamilyMart & Starbucks; phải xin phòng có cửa sổ.',
+    by: '@thekikievans (reply)', img: 'assets/hotels/sh-century-asia-island.jpg', imgPage: 'https://www.trip.com/hotels/shanghai-hotel-detail-133580854/century-asia-island-hotel' , gallery: ["assets/gallery/tp-133580854-1.jpg","assets/gallery/tp-133580854-2.jpg","assets/gallery/tp-133580854-3.jpg","assets/gallery/tp-133580854-4.jpg"] },
+  { city: 'sh', name: 'KS khu Lujiazui', price: '~273–401 CNY (tham khảo)', priceMuted: true, priceSrc: 'Reply không nêu tên/giá KS. Khoảng giá tham khảo KS tương đương khu Lujiazui trên Trip.com 12→13/01/2027: Homeinn·neo (Lujiazui Area Babai Ban) 273–401 CNY (≈ 956k–1,40tr), 1 khách, gồm thuế.', area: 'Lujiazui · cách ga metro 150m',
+    note: 'Gần Lawson, KFC, Chagee, Luckin; phòng rộng. Tên KS không có trong reply — ảnh chỉ mang tính minh họa khu vực.',
+    by: '@yuhuyuhuuuu1459 (reply)', img: 'assets/hotels/sh-lujiazui-area.jpg', imgNote: 'Ảnh minh họa khu vực Lujiazui — chưa có ảnh KS', imgPage: 'https://commons.wikimedia.org/wiki/File:Shanghai_skyline_from_the_bund.jpg' },
+  { city: 'sh', name: 'Home Inn Plus (Xintiandi · Madang Road)', price: '518–611 CNY', priceSrc: '≈ 1,81–2,14tr VND · Trip.com 12→13/01/2027, 1 khách, gồm thuế — cao hơn ngân sách vào ngày này.', area: 'Sinan Rd · Xintiandi · 如家精选酒店 (上海新天地马当路地铁站店)',
+    note: 'Free self-laundry, dọn phòng mỗi ngày, bổ sung nước miễn phí, late checkout; trước KS có 7-Eleven & Luckin Coffee; trừ: không có bidet.',
+    by: '@andoraaah (reply)', img: 'assets/hotels/sh-sinan-xintiandi.jpg', imgPage: 'https://www.trip.com/hotels/detail/?hotelId=134858467' , gallery: ["assets/gallery/tp-134858467-1.jpg","assets/gallery/tp-134858467-2.jpg","assets/gallery/tp-134858467-3.jpg","assets/gallery/tp-134858467-4.jpg"] },
+  { city: 'sh', name: 'SUSHI Light Luxury Hotel (Yu Garden)', price: '267–402 CNY', priceSrc: '≈ 935k–1,41tr VND · Trip.com 12→13/01/2027, 1 khách, gồm thuế & phí.', area: 'Ngay khu Dự Viên (Yu Garden) · 宿适轻奢酒店 (上海外滩豫园店)',
+    note: 'Cạnh metro, đông vui hàng quán.',
+    by: '@nothreadsaccount.20 (reply)', img: 'assets/hotels/sh-sushi-light.jpg', imgPage: 'https://www.trip.com/hotels/shanghai-hotel-detail-5599985/sushi-light-luxury-hotel' , gallery: ["assets/gallery/tp-5599985-1.jpg","assets/gallery/tp-5599985-2.jpg","assets/gallery/tp-5599985-3.jpg","assets/gallery/tp-5599985-4.jpg"] },
+  // ---- Hàng Châu ----
+  { city: 'hz', name: 'KS trung tâm (đặt trên Trip)', price: '~900k/đêm', priceSrc: 'Theo review @ngyenphuongg: ~900k/đêm, ~940k cả thuế (hạng rẻ nhất, ~20m²).', area: 'Trung tâm · tên KS trong video bài · ~940k cả thuế',
+    note: 'Phòng ~20m² sạch, thơm, có máy lọc không khí; WC khô sạch; lễ tân nice, dùng app dịch; giữ hành lý miễn phí; trừ: bồn rửa mặt nằm ngoài khu vệ sinh, nhân viên không nói tiếng Anh.',
+    by: '@ngyenphuongg', url: 'https://www.threads.com/@ngyenphuongg/post/DIoHw_tBNUW', img: 'assets/hotels/hangzhou-900k.jpg' , gallery: ["assets/gallery/t-DIoHw_tBNUW-1.jpg","assets/gallery/t-DIoHw_tBNUW-2.jpg","assets/gallery/t-DIoHw_tBNUW-3.jpg","assets/gallery/t-DIoHw_tBNUW-4.jpg"] },
+  { city: 'hz', name: 'Five-star Bay Hotel (Wushan · Tây Hồ)', price: '173–258 CNY', priceSrc: '≈ 606k–903k VND · Trip.com 12→13/01/2027, 1 khách, gồm thuế. Review: giá ổn, phòng hơi nhỏ (12m²), có sưởi; phụ thu check-in sớm tuỳ lễ tân.', area: 'Gần Tây Hồ — đi bộ 2 phút · Five-star Bay Hotel (Wushan Square Branch, West Lakeside) · 五星湾酒店',
+    note: 'Cạnh Hadilao, gần Grand\'s mother; phòng sạch, view đẹp; có phòng giặt ủi lớn; nhân viên nice — trừ: sóng wifi kém.',
+    by: '@anniee.doann', url: 'https://www.threads.com/@anniee.doann/post/De8gYhAmY6H', img: 'assets/hotels/hz-five-star-bay.jpg', imgPage: 'https://www.trip.com/hotels/detail/?hotelId=112997021' , gallery: ["assets/gallery/tp-112997021-1.jpg","assets/gallery/tp-112997021-2.jpg","assets/gallery/tp-112997021-3.jpg","assets/gallery/tp-112997021-4.jpg","assets/gallery/t-De8gYhAmY6H-2.jpg","assets/gallery/t-De8gYhAmY6H-3.jpg"] },
+  { city: 'hz', name: 'Homeinn Plus (Yintai in77 · Tây Hồ)', price: '700–800k/đêm', priceSrc: 'Theo review @i.ammicha (transcript): 700–800k/đêm. Trip.com 12→13/01/2027: 182–362 CNY (≈ 637k–1,27tr), 1 khách, gồm thuế.', area: 'Hồ Tây 500m · ga tàu 630m · ngay Yintai in77 · 如家精选酒店 (杭州西湖湖滨银泰in77店)',
+    note: 'Ra Hồ Tây 500m, ga tàu ~630m, ngay Yintai in77; cùng chuỗi Homeinn/Ji hotels được đánh giá ổn.',
+    by: '@i.ammicha (transcript)', img: 'assets/hotels/hz-homeinnplus-yintai.jpg', imgPage: 'https://www.trip.com/hotels/detail/?hotelId=120817991' , gallery: ["assets/gallery/tp-120817991-1.jpg","assets/gallery/tp-120817991-2.jpg","assets/gallery/tp-120817991-3.jpg","assets/gallery/tp-120817991-4.jpg"] },
+  { city: 'hz', name: 'Cheeinn 祈居 (Hồ Tây · Longxiangqiao)', price: '850–900k/đêm', priceSrc: 'Theo review @dattui.boutique (transcript): 850–900k/đêm. Trip.com 12→13/01/2027: 192–299 CNY (≈ 672k–1,05tr), 1 khách, gồm thuế.', area: 'Gần Tây Hồ & in77 (đạp xe ~5p) · 祈居酒店 (杭州西湖湖滨龙翔桥地铁站店)',
+    note: 'KS tone tím; phòng đặt 850–900k được nâng lên phòng to hơn; có ăn sáng, nhân viên nhiệt tình; gần Tây Hồ + in77, đi xe đạp ~5p.',
+    by: '@dattui.boutique (transcript)', img: 'assets/hotels/hz-cheeinn.jpg', imgPage: 'https://www.trip.com/hotels/detail/?hotelId=117701876' , gallery: ["assets/gallery/tp-117701876-1.jpg","assets/gallery/tp-117701876-2.jpg","assets/gallery/tp-117701876-3.jpg","assets/gallery/tp-117701876-4.jpg"] },
+  { city: 'hz', name: 'Homeinn Plus (Wushan · Hefang)', price: '174–239 CNY', priceSrc: '≈ 609k–837k VND · Trip.com 12→13/01/2027, 1 khách, gồm thuế. Review @i.ammicha: rẻ hơn Homeinn Plus Yintai một tẹo.', area: 'Cạnh Thanh Hà Phường · metro 200m · Hồ Tây ~900m · 如家精选酒店 (吴山广场河坊街店)',
+    note: 'Cách metro 200m, ra Hồ Tây khoảng 900m; ngay phố đêm đồ Thanh Hà Phường.',
+    by: '@i.ammicha (transcript)', img: 'assets/hotels/hz-homeinnplus-hefang.jpg', imgPage: 'https://www.trip.com/hotels/detail/?hotelId=427907' , gallery: ["assets/gallery/tp-427907-1.jpg","assets/gallery/tp-427907-2.jpg","assets/gallery/tp-427907-3.jpg","assets/gallery/tp-427907-4.jpg"] },
+  { city: 'hz', name: 'KS gần 湖滨 (~10 phút đi bộ)', price: '~152–240 CNY (tham khảo)', priceMuted: true, priceSrc: 'Reply không nêu tên KS (chỉ nói "Rẻ", sạch, đa số phòng không cửa sổ). Khoảng giá tham khảo KS khu 湖滨 trên Trip.com 12→13/01/2027: Homeinn Plus Hubin Hefang 152–222 · Zprime 177–221 · Hefang cinema 219–240 CNY (≈ 532k–840k), 1 khách, gồm thuế.', area: '湖滨',
+    note: 'Sạch; giường king thoải mái; đa số phòng không cửa sổ. Tên KS không có trong reply — ảnh chỉ mang tính minh họa khu vực.',
+    by: '@u2e_iag4n (reply)', img: 'assets/hotels/hz-hubin-area.jpg', imgNote: 'Ảnh minh họa khu vực 湖滨 — chưa có ảnh KS', imgPage: 'https://commons.wikimedia.org/wiki/File:West_Lake,_Hangzhou.jpg' },
+  { city: 'hz', name: 'Zprime 智尚臻选 (湖滨 · ga 凤起路)', price: '177–221 CNY', priceSrc: '≈ 620k–774k VND · Trip.com 12→13/01/2027, 1 khách, gồm thuế & phí.', area: '湖滨 · 1 phút tới ga 凤起路 · 智尚臻选飯店 (西湖湖滨鳳起路地鐵站店)',
+    note: 'Lễ tân nhiệt tình; đi bộ ~1 phút tới ga 凤起路 (link Trip trong reply của @h9room99).',
+    by: '@h9room99 (reply)', img: 'assets/hotels/hz-zprime.jpg', imgPage: 'https://www.trip.com/hotels/detail/?hotelId=28370834' , gallery: ["assets/gallery/tp-28370834-1.jpg","assets/gallery/tp-28370834-2.jpg","assets/gallery/tp-28370834-3.jpg","assets/gallery/tp-28370834-4.jpg"] },
+  { city: 'hz', name: 'Yitel Collection (Tây Hồ · in77)', price: '214–408 CNY', priceSrc: '≈ 749k–1,43tr VND · Trip.com 12→13/01/2027, 1 khách, gồm thuế & phí.', area: 'Ngã tư gần metro & Tây Hồ · Yitel Collection Hotel (Hangzhou West Lake Scenic Area Intime in77)',
+    note: 'Vị trí "100 điểm", đi bộ ra Hồ Tây và Thanh Hà phường tiện; link Trip trong reply (@em_boc_oi).',
+    by: '@em_boc_oi (reply)', img: 'assets/hotels/hz-yitel-collection.jpg', imgPage: 'https://www.trip.com/hotels/detail/?hotelId=66865641' , gallery: ["assets/gallery/tp-66865641-1.jpg","assets/gallery/tp-66865641-2.jpg","assets/gallery/tp-66865641-3.jpg","assets/gallery/tp-66865641-4.jpg"] },
+  { city: 'hz', name: 'Hefang Hotel (和昉巨幕影院 · Longxiangqiao)', price: '219–240 CNY', priceSrc: '≈ 767k–840k VND · Trip.com 12→13/01/2027, 1 khách, gồm thuế. Review Threads @ithechiz: free bỏng nước, kem, đồ ăn vặt; màn hình siêu to trong phòng; cạnh Tây Hồ & in77.', area: 'Cạnh Hồ Tây & TTTM in77 · ga Longxiangqiao · 和昉巨幕影院酒店 (龙翔桥地铁站店)',
+    note: 'KS màn hình chiếu phim cỡ lớn trong phòng, có đồ ăn vặt/nước/kem miễn phí; vị trí sát Hồ Tây và in77 (review @ithechiz trong thread @pomelo.sg).',
+    by: '@ithechiz (Threads)', url: 'https://www.threads.com/@pomelo.sg/post/Dd5q71bEpu4', img: 'assets/hotels/hz-hefang-cinema.jpg', imgPage: 'https://www.trip.com/hotels/detail/?hotelId=987338' , gallery: ["assets/gallery/tp-987338-1.jpg","assets/gallery/tp-987338-2.jpg","assets/gallery/tp-987338-3.jpg","assets/gallery/tp-987338-4.jpg"] },
+  { city: 'hz', name: 'Homeinn Plus (Hubin · Hefang Street)', price: '152–222 CNY', priceSrc: '≈ 532k–777k VND · Trip.com 12→13/01/2027, 1 khách, gồm thuế. Review Threads @tramthuytienn: ngay Thanh Hà Phường (phố đêm đồ), mua gì cũng tiện, quanh đó nhiều quán ăn/uống.', area: 'Ngay Thanh Hà Phường · 如家精选酒店 (杭州西湖湖滨河坊街步行街店)',
+    note: 'Ngay phố đêm đồ Thanh Hà Phường, tối dạo chơi tiện; xung quanh đa dạng quán ăn/uống (review @tramthuytienn).',
+    by: '@tramthuytienn (Threads)', url: 'https://www.threads.com/@pomelo.sg/post/Dd5q71bEpu4', img: 'assets/hotels/hz-homeinnplus-hubin-hefang.jpg', imgPage: 'https://www.trip.com/hotels/detail/?hotelId=998309' , gallery: ["assets/gallery/tp-998309-1.jpg","assets/gallery/tp-998309-2.jpg","assets/gallery/tp-998309-3.jpg","assets/gallery/tp-998309-4.jpg"] },
+  // ---- Tô Châu ----
+  { city: 'sz', name: 'vchill hotel (奇遇派空中庭院)', price: '199–338 CNY', priceSrc: '≈ 696k–1,18tr VND · Trip.com 12→13/01/2027, 1 khách, gồm thuế. Review Threads @powennn_: 2 người ở NT$596 (~477k VND) kèm 2 bữa sáng, phòng mới翻新 sạch & rộng; ⚠️ reply @yen_lin___ (ở tháng 11): không có sưởi, phòng không cửa sổ, không còn bữa sáng — hỏi kỹ khi đặt.', area: 'Gần Shantang Street & MixC 万象天地 · 奇遇派空中庭院度假酒店 (苏州山塘街万象天地店)',
+    note: 'KS 4 sao (9.4/10 · 6.636 đánh giá Trip): phòng kiểu Nhật có bồn tắm riêng, smart toilet, TV 65 inch, sân vườn trên không; gần khu Shantang.',
+    by: '@powennn_ (Threads)', url: 'https://www.threads.com/@powennn_/post/DasyjIkExAT', img: 'assets/hotels/sz-vchill.jpg', imgPage: 'https://www.trip.com/hotels/detail/?hotelId=128126309' , gallery: ["assets/gallery/tp-128126309-1.jpg","assets/gallery/tp-128126309-2.jpg","assets/gallery/tp-128126309-3.jpg","assets/gallery/tp-128126309-4.jpg","assets/gallery/t-DasyjIkExAT-1.jpg","assets/gallery/t-DasyjIkExAT-2.jpg","assets/gallery/t-DasyjIkExAT-3.jpg","assets/gallery/t-DasyjIkExAT-4.jpg","assets/gallery/t-DasyjIkExAT-5.jpg"] },
+  { city: 'sz', name: 'Suzhou Yinxiang Yisu Inn (Guanqian · Pingjiang Road)', price: '165–211 CNY', priceSrc: '≈ 578k–739k VND · Trip.com 12→13/01/2027, 1 khách, gồm thuế — chưa có review Threads (tìm theo tên không thấy).', area: 'Guanqian Street · Pingjiang Road · 苏州隐巷艺宿客栈 (观前街平江路店)',
+    note: 'Nhà nghỉ thiết kế trong ngõ, gần Guanqian/Pingjiang; phòng có TV chiếu phim, nệm cao su non, có hạng phòng bồn tắm.',
+    by: 'Trip.com (chưa có review Threads)', img: 'assets/hotels/sz-yinxiang-yisu.jpg', imgPage: 'https://www.trip.com/hotels/detail/?hotelId=110191058' , gallery: ["assets/gallery/tp-110191058-1.jpg","assets/gallery/tp-110191058-2.jpg","assets/gallery/tp-110191058-3.jpg","assets/gallery/tp-110191058-4.jpg"] },
+  { city: 'sz', name: 'THE HUMBLE Suzhou Shantang Courtyard', price: '167–251 CNY', priceSrc: '≈ 585k–879k VND · Trip.com 12→13/01/2027, 1 khách, gồm thuế — chưa có review Threads.', area: 'Shantang Street · ga metro Shilu · 苏州山塘街上城门厚居庭院设计酒店',
+    note: 'KS thiết kế sân vườn mở 2025, ngay khu Shilu/Shantang; phòng máy chiếu, hạng phòng có view thành phố.',
+    by: 'Trip.com (chưa có review Threads)', img: 'assets/hotels/sz-humble-houju.jpg', imgPage: 'https://www.trip.com/hotels/detail/?hotelId=128565528' , gallery: ["assets/gallery/tp-128565528-1.jpg","assets/gallery/tp-128565528-2.jpg","assets/gallery/tp-128565528-3.jpg","assets/gallery/tp-128565528-4.jpg"] },
+  { city: 'sz', name: 'ANXUAN HOTEL (Shantang · Shilu Metro)', price: '203–287 CNY', priceSrc: '≈ 711k–1,00tr VND · Trip.com 12→13/01/2027, 1 khách, gồm thuế — chưa có review Threads.', area: 'Khu Shantang · ga metro Shilu · 安轩空中花园 AN XUAN·HOTEL (山塘街景区石路地铁站店)',
+    note: 'Sân vườn trên không, phòng smart home, máy chiếu; review Trip: sạch, gần Shantang ~100m, quanh khu nhiều quán ăn, có bàn bóng bàn.',
+    by: 'Trip.com (chưa có review Threads)', img: 'assets/hotels/sz-anxuan.jpg', imgPage: 'https://www.trip.com/hotels/detail/?hotelId=127420690' , gallery: ["assets/gallery/tp-127420690-1.jpg","assets/gallery/tp-127420690-2.jpg","assets/gallery/tp-127420690-3.jpg","assets/gallery/tp-127420690-4.jpg"] },
+  { city: 'sz', name: 'Suzhou Shantang Hepan Hotel (Shantang · Shilu)', price: '226–286 CNY', priceSrc: '≈ 791k–1,00tr VND · Trip.com 12→13/01/2027, 1 khách, gồm thuế — chưa có review Threads.', area: 'Shantang Street · ga metro Shilu · 苏州山塘河畔酒店 (山塘街石路地铁站店)',
+    note: 'Ngay khu Shantang/ga Shilu; nệm cao su non, gối ngủ sâu; hạng phòng view thành phố nhìn tường thành.',
+    by: 'Trip.com (chưa có review Threads)', img: 'assets/hotels/sz-shantang-hepan.jpg', imgPage: 'https://www.trip.com/hotels/detail/?hotelId=134304396' , gallery: ["assets/gallery/tp-134304396-1.jpg","assets/gallery/tp-134304396-2.jpg","assets/gallery/tp-134304396-3.jpg","assets/gallery/tp-134304396-4.jpg"] },
+  { city: 'sz', name: 'KS cạnh ga metro 石路 (cửa số 12)', price: '~159–251 CNY (tham khảo)', priceMuted: true, priceSrc: 'Bài Threads @milukoo00 không nêu tên/giá KS (tên nằm trong ảnh). Khoảng giá tham khảo KS khu Shilu/Shantang trên Trip.com 12→13/01/2027: Wassim R 159–182 · THE HUMBLE 167–251 · ANXUAN 203–287 CNY (≈ 557k–1,00tr), 1 khách, gồm thuế.', area: 'Cửa 12 · đi bộ ~2 phút · metro 2 trạm từ ga Tô Châu',
+    note: 'Tối đi bộ ra 山塘街; phòng rộng mở vali thoải mái; smart home; giặt miễn phí. @peiipeiiwu xác nhận ở 3 đêm, rộng, tiện, rẻ.',
+    by: '@milukoo00 + @peiipeiiwu (Threads)', url: 'https://www.threads.com/@milukoo00/post/DgkgKqwE97Z', img: 'assets/hotels/suzhou-shilu.webp' , gallery: ["assets/gallery/t-DgkgKqwE97Z-2.webp","assets/gallery/t-DgkgKqwE97Z-3.webp","assets/gallery/t-DgkgKqwE97Z-4.webp","assets/gallery/t-DgkgKqwE97Z-5.webp"] },
+  { city: 'sz', name: 'KS trên phố Phượng Hoàng', price: '~165–251 CNY (tham khảo)', priceMuted: true, priceSrc: 'Bài Threads @wesleetr không nêu tên/giá KS. Khoảng giá tham khảo KS gần Bình Giang/Pingjiang trên Trip.com 12→13/01/2027: Yinxiang Yisu Inn 165–211 · THE HUMBLE 167–251 CNY (≈ 578k–879k), 1 khách, gồm thuế.', area: 'Gần phố đi bộ Bình Giang',
+    note: 'Đi bộ ra hầu hết quán ăn & điểm chơi; tác giả ở đây nên đi bộ tới khu ăn Bình Giang lộ.',
+    by: '@wesleetr (Threads)', url: 'https://www.threads.com/@wesleetr/post/DAAoXhyMeae', img: 'assets/hotels/suzhou-phuong-hoang.jpg' , gallery: ["assets/gallery/t-DAAoXhyMeae-1.jpg","assets/gallery/t-DAAoXhyMeae-2.jpg","assets/gallery/t-DAAoXhyMeae-3.jpg","assets/gallery/t-DAAoXhyMeae-4.jpg","assets/gallery/t-DAAoXhyMeae-5.jpg"] },
+  // ---- Ô Trấn ----
+  { city: 'wz', name: 'Wuzhen Guest House', price: '320–539 CNY', priceSrc: '≈ 1,12–1,89tr VND · Trip.com 12→13/01/2027, 1 khách, gồm thuế (cùng cơ sở 乌镇民宿 / Wuzhen Homestay).', area: 'Trong trấn Tây Sách · giá đã gồm vé vào khu (theo reply)',
+    note: 'Lựa chọn phổ biến nhất: ở trong trấn, chụp ảnh lúc vắng khách, không giới hạn lượt ra vào. Góc nhìn khác (@low_chinchoon.s4c): 4–5h sáng đã bị chim/cá "đánh thức".',
+    by: '@kt.changg + @low_chinchoon.s4c', url: 'https://www.threads.com/@kt.changg/post/Dc8OHxLmIgB', img: 'assets/hotels/wuzhen-guesthouse.jpg', imgPage: 'https://www.trip.com/hotels/tongxiang-hotel-detail-1647104/wuzhen-homestay' , gallery: ["assets/gallery/tp-1647104-1.jpg","assets/gallery/tp-1647104-2.jpg","assets/gallery/tp-1647104-3.jpg","assets/gallery/tp-1647104-4.jpg","assets/gallery/t-Dc8OHxLmIgB-1.jpg","assets/gallery/t-Dc8OHxLmIgB-2.jpg","assets/gallery/t-Dc8OHxLmIgB-3.jpg","assets/gallery/t-Dc8OHxLmIgB-4.jpg","assets/gallery/t-Dc8OHxLmIgB-5.jpg"] },
+  { city: 'wz', name: 'Liangfu Inn Hotel', price: '210–599 CNY', priceSrc: '≈ 735k–2,10tr VND · Trip.com 12→13/01/2027, 1 khách, gồm thuế. Review @kt.changg: rẻ hơn Wuzhen Guest House ~1tr.', area: 'Ngay cổng khu Tây Sách · chỗ xe bus',
+    note: 'Theo review vẫn được vào trấn trước 9h sáng / ra vào nhiều lần như homestay trong trấn. Lưu ý: reply @callmecat.912 check Trip thấy vẫn phải mua vé riêng (vé vào nhiều lần) → cần xác nhận lại khi đặt.',
+    by: '@kt.changg', url: 'https://www.threads.com/@kt.changg/post/Dc8OHxLmIgB', img: 'assets/hotels/wuzhen-liangfu.jpg', imgPage: 'https://www.trip.com/hotels/tongxiang-hotel-detail-1582211/liangfu-inn' , gallery: ["assets/gallery/tp-1582211-1.jpg","assets/gallery/tp-1582211-2.jpg","assets/gallery/tp-1582211-3.jpg","assets/gallery/tp-1582211-4.jpg","assets/gallery/t-Dc8OHxLmIgB-1.jpg","assets/gallery/t-Dc8OHxLmIgB-2.jpg","assets/gallery/t-Dc8OHxLmIgB-3.jpg","assets/gallery/t-Dc8OHxLmIgB-4.jpg","assets/gallery/t-Dc8OHxLmIgB-5.jpg"] },
+  { city: 'wz', name: 'Dockside Boutique Hotel', price: '531–1.360 CNY', priceSrc: '≈ 1,86–4,76tr VND · Trip.com 12→13/01/2027, 1 khách, gồm thuế — cao hơn ngân sách vào ngày này.', area: 'Khu Tây Sách · 乌镇望津里精品酒店',
+    note: 'Chất lượng tốt hơn Wuzhen Homestay, "same same" Wuzhen Homestay.',
+    by: '@noha.chuche (reply)', img: 'assets/hotels/wz-dockside.jpg', imgPage: 'https://www.trip.com/hotels/tongxiang-hotel-detail-436546/dockside-boutique-hotel' , gallery: ["assets/gallery/tp-436546-1.jpg","assets/gallery/tp-436546-2.jpg","assets/gallery/tp-436546-3.jpg","assets/gallery/tp-436546-4.jpg"] },
+  { city: 'wz', name: "Wuzhen Tong'an Hotel (乌镇通安客栈)", price: '590–899 CNY', priceSrc: '≈ 2,07–3,15tr VND · Trip.com 12→13/01/2027, 1 khách, gồm thuế — ngang tầm KS Thượng Hải. Review Threads @trangtrangbackinh (bài "Review 8 khách sạn đẹp nhất khu Tây Sách", ảnh bìa collage Wuzhen Tong\'an Inn).', area: 'Trong khu Tây Sách · 西栅大街129号 · 乌镇通安客栈',
+    note: 'KS 5 sao trong khu Xizha (9.5/10 · 5.014 đánh giá Trip); nằm ngay phố Xizha, thuận tiện ngắm đèn buổi tối.',
+    by: '@trangtrangbackinh (Threads)', url: 'https://www.threads.com/@trangtrangbackinh/post/DbLh8jXj5hj', img: 'assets/hotels/wz-tongan-inn.jpg', imgPage: 'https://www.trip.com/hotels/tongxiang-hotel-detail-436547/wuzhen-tong-an-hotel' , gallery: ["assets/gallery/tp-436547-1.jpg","assets/gallery/tp-436547-2.jpg","assets/gallery/tp-436547-3.jpg","assets/gallery/tp-436547-4.jpg","assets/gallery/t-DbLh8jXj5hj-2.jpg","assets/gallery/t-DbLh8jXj5hj-3.jpg","assets/gallery/t-DbLh8jXj5hj-4.jpg","assets/gallery/t-DbLh8jXj5hj-5.jpg"] },
+  { city: 'wz', name: 'Jiayuan Hotel (怡致酒店 · 乌镇西栅景区店)', price: '297–480 CNY', priceSrc: '≈ 1,04–1,68tr VND · Trip.com 12→13/01/2027, 1 khách, gồm thuế — chưa có review Threads (tìm theo tên không thấy).', area: 'Cách khu Tây Sách ~160m · 怡致酒店 (乌镇西栅景区店)',
+    note: '9.5/10 · 1.950 đánh giá Trip; chỉ cách Xizha ~0,16km — lựa chọn sát cổng khu, giá mềm hơn KS bên trong.',
+    by: 'Trip.com (chưa có review Threads)', img: 'assets/hotels/wz-jiayuan.jpg', imgPage: 'https://www.trip.com/hotels/detail/?hotelId=83322960' , gallery: ["assets/gallery/tp-83322960-1.jpg","assets/gallery/tp-83322960-2.jpg","assets/gallery/tp-83322960-3.jpg","assets/gallery/tp-83322960-4.jpg"] },
+  { city: 'wz', name: 'Homestay khu Tây Sách', price: '~1.000k/đêm', priceSrc: 'Theo review @anniee.doann & @ngyenphuongg (transcript): ~1.000k/đêm. Trip.com 12→13/01/2027: 320–539 CNY (≈ 1,12–1,89tr), 1 khách, gồm thuế.', area: 'Trong khu Tây Sách · đặt trên Trip',
+    note: 'Phân nhà theo mã (vd nhà 55); xe & nhân viên chở hành lý tận home; tối chủ đặt bảng sáng ghi số nhà; chủ mời tào phớ, hỏi trước bữa sáng & giờ ăn; trả phòng có xe chở hành lý ra; ~18h lên đèn; sáng sớm chợ rất vắng, ~12h mới đông.',
+    by: '@ngyenphuongg', url: 'https://www.threads.com/@ngyenphuongg/post/DHxw7bfhXuJ', img: 'assets/hotels/wuzhen-homestay.jpg' , gallery: ["assets/gallery/t-DHxw7bfhXuJ-2.jpg","assets/gallery/t-DHxw7bfhXuJ-3.jpg","assets/gallery/t-DHxw7bfhXuJ-4.jpg","assets/gallery/t-DHxw7bfhXuJ-5.jpg"] },
+  { city: 'wz', name: '乌镇民宿 15幢 — phòng nhìn mặt nước', price: '320–539 CNY', priceSrc: 'Cùng hệ 乌镇民宿 (Wuzhen Homestay) · Trip.com 12→13/01/2027: 320–539 CNY (≈ 1,12–1,89tr), 1 khách, gồm thuế.', area: '临水房 · ven nước',
+    note: 'Phòng nhìn mặt nước; tối khách ra hết thì yên tĩnh.',
+    by: '@sunnytravellog', url: 'https://www.threads.com/@sunnytravellog/post/DTuXxNoAP5X', img: 'assets/hotels/wuzhen-15.jpg', imgPage: 'https://www.trip.com/hotels/tongxiang-hotel-detail-1647104/wuzhen-homestay' , gallery: ["assets/gallery/tp-1647104-1.jpg","assets/gallery/tp-1647104-2.jpg","assets/gallery/tp-1647104-3.jpg","assets/gallery/tp-1647104-4.jpg","assets/gallery/t-DTuXxNoAP5X-1.jpg"] },
+  { city: 'wz', name: 'KS trong khu Tây Sách (review ZH)', price: '~320–539 CNY (tham khảo)', priceMuted: true, priceSrc: 'Review ZH (@clorischang0214) không nêu tên KS. Khoảng giá tham khảo 乌镇民宿 / Wuzhen Homestay (trong khu Tây Sách) trên Trip.com 12→13/01/2027: 320–539 CNY (≈ 1,12–1,89tr), 1 khách, gồm thuế.', area: 'Trong khu · sau lưng là phố bar',
+    note: 'Service tốt, có dép trẻ em, minibar nước free, xe điện khu đón ngay cửa, bus đi 乌村 ở cửa, gần thuyền 摇橹船.',
+    by: '@clorischang0214', url: 'https://www.threads.com/@clorischang0214/post/DGYDmkDSqD-', img: 'assets/hotels/wuzhen-khuvuc.jpg' , gallery: ["assets/gallery/t-DGYDmkDSqD--1.jpg"] },
+];
+
+const FOODS = [
+  // ---- Thượng Hải ----
+  { city: 'sh', name: '沪西老弄堂面馆', price: '36 tệ/tô', area: 'Mì gan · nhiều chi nhánh',
+    note: 'Mì gan (本帮面); free thêm mì, canh, hành chiên; cao điểm phải xếp hàng. ZH reply gọi là "最最好吃的上海本帮面馆".',
+    by: '@ngocanhh.2012 (reply của @alextuan.1202)', url: 'https://www.threads.com/@alextuan.1202/post/DgcqnmykfA7', img: 'assets/food/food-huxi.avif', imgNote: 'Ảnh minh họa (web)', imgPage: 'https://you.ctrip.com/food/shanghai2/17597552.html' },
+  { city: 'sh', name: '西环肥仔', price: 'Bình dân', area: 'Hoàng Phố',
+    note: '鸳鸯螺狮粉 — 1 phần khô + 1 phần nước; đặc biệt cay; ăn kèm trứng chiên + trứng kho. Reply xác nhận tên quán.',
+    by: '@cccchris001', url: 'https://www.threads.com/@cccchris001/post/DgXdapGG1do', img: 'assets/food/food-xihuan.jpg' , gallery: ["assets/gallery/t-DgXdapGG1do-2.jpg"] },
+  { city: 'sh', name: '炙香', price: '26 tệ/tô', area: 'Tào Hà Kính',
+    note: '番茄牛肋条汤面 — nước dùng chua ngọt đậm, thơm thịt bò, mì mềm dai thấm vị; 拌面 cũng nổi.',
+    by: '@silly___siri', url: 'https://www.threads.com/@silly___siri/post/Dfm3OYyo1kB', img: 'assets/food/food-zhixiang.jpg' , gallery: ["assets/gallery/t-Dfm3OYyo1kB-2.jpg","assets/gallery/t-Dfm3OYyo1kB-3.jpg","assets/gallery/t-Dfm3OYyo1kB-4.jpg"] },
+  { city: 'sh', name: '袁记云饺', area: 'Mì bò · viral',
+    note: '酸菜牛腩面 — nhớ đổi sang 竹升面; nhiều reply xác nhận ăn thật ngon; 酸汤饺子 cũng được nhắc. Vài nơi không có 竹升面; một reply chê "hơi đắt".',
+    by: '@lynchzero7, @richjia1002', url: 'https://www.threads.com/@lynchzero7/post/Dgy1dBxFC8B', img: 'assets/food/food-yuanji.jpg' },
+  { city: 'sh', name: '蟹三宝 (Xiesanbao)', area: 'Mì cua',
+    note: 'Mì cua — "must not miss".',
+    by: '@yoelmilo_', url: 'https://www.threads.com/@yoelmilo_/post/DhAM7mBkZWD', img: 'assets/food/food-xiesanbao.jpg' , gallery: ["assets/gallery/t-DhAM7mBkZWD-2.jpg"] },
+  { city: 'sh', name: '蚝红天虾·羊蝎子火锅·热气涮羊肉·小龙虾·烧烤', price: '~100 tệ/người', area: '上南路总店',
+    note: 'Tôm hùm đất, lẩu, BBQ.',
+    by: '@lita__china (reply của @alextuan.1202)', url: 'https://www.threads.com/@alextuan.1202/post/DgcqnmykfA7', img: 'assets/food/food-haohong.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'sh', name: '崇明胡式土菜·黑金冠', price: '~100 tệ/người', area: '陈家镇店',
+    note: 'Cơm gọi món kiểu local.',
+    by: '@lita__china', url: 'https://www.threads.com/@alextuan.1202/post/DgcqnmykfA7', img: 'assets/food/food-chongming.jpg', imgNote: 'Ảnh minh họa (web)', imgPage: 'https://www.thepaper.cn/newsDetail_forward_1741366' },
+  { city: 'sh', name: '李百蟹·蟹黄面·临江餐厅', price: '~100 tệ/người', area: '外滩·豫园店',
+    note: 'Mì cua gạch.',
+    by: '@lita__china', url: 'https://www.threads.com/@alextuan.1202/post/DgcqnmykfA7', img: 'assets/food/food-libaixie.avif', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'sh', name: 'Yaxin Square 亚新生活广场', area: 'Quán local',
+    note: 'Lẩu gà hải sản, lẩu xiên que dầu ớt kiểu TQ, cơm chiên ngon (không nhớ tên quán).',
+    by: '@ngocanhh.2012', img: 'assets/food/food-yaxin.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'sh', name: 'Chinese Beef Noodles (Qingchengli Shop)', price: 'Rẻ', area: 'Halal · mở tới 4h sáng',
+    note: 'Set gồm món chính + side + đồ uống hoặc gọi lẻ; "super affordable"; tìm trên Amap với mốc Popeyes đường Huahai.',
+    by: '@nik.syak', url: 'https://www.threads.com/@nik.syak/post/DgNFNzEj0nJ' , img: "assets/gallery/t-DgNFNzEj0nJ-1.jpg", gallery: ["assets/gallery/t-DgNFNzEj0nJ-2.jpg","assets/gallery/t-DgNFNzEj0nJ-3.jpg","assets/gallery/t-DgNFNzEj0nJ-4.jpg","assets/gallery/t-DgNFNzEj0nJ-5.jpg","assets/gallery/t-DgNFNzEj0nJ-6.jpg"] },
+  { city: 'sh', name: '小陶面馆 & 麻布屋 (gelato)', area: 'Gần 嘉善路',
+    note: 'Gelato vị hạt dẻ cười (开心果) được khen hết lời.',
+    by: '@enbrbeig, @hideonmar1n, @cozecha_qhz (replies của @seeeemefly)', url: 'https://www.threads.com/@seeeemefly/post/Dgr_R8IE2Xq', img: 'assets/food/food-taomian-gelato.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'sh', name: '鼎级冒菜', area: 'Reply được hô rất mạnh',
+    note: 'Được hô rất mạnh trong reply.',
+    by: '@ronisol.vance', img: 'assets/food/food-dingji.jpg', imgNote: 'Ảnh minh họa (web)', imgPage: 'https://www.bilibili.com/video/BV11MUwBvEcg/' },
+  { city: 'sh', name: '金玡居拌面', area: '环贸',
+    note: 'Mì trộn ngon; tầng 3 có nhà hàng Tây Ban Nha 巴斯克.',
+    by: '@cino_rui', img: 'assets/food/food-jinyaju.png', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'sh', name: '阿嬷手作 · 红茶公司 · 米仓pop', area: 'Trà & trà sữa',
+    note: 'Đồ uống phải thử, nhất là trà sữa 阿嬷手作; 米仓pop là 茶泡饭.',
+    by: '@bluee_.raspie', img: 'assets/food/food-amashouzuo.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'sh', name: '满来', area: 'Sukiyaki',
+    note: '"Ngon tới mức hàng xóm chết cũng không biết".',
+    by: '@yyumii_324', img: 'assets/food/food-manlai.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'sh', name: 'spoooon · ycy-同款 bkk', area: 'Sữa chua / đồ ăn vặt',
+    note: 'Đồ ăn vặt, tráng miệng.',
+    by: '@shdbej9, @hideonmar1n', img: 'assets/food/food-spoooon.png', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'sh', name: 'Nhà hàng 3D Warehouse', area: 'Gợi ý chung cho Thượng Hải',
+    note: 'Gợi ý chung cho Thượng Hải.',
+    by: '@na_tarot_house (reply của @jessi.cameili)', url: 'https://www.threads.com/@jessi.cameili/post/Dg2TUh_Hd7l', img: 'assets/food/food-3dwarehouse.jpg', imgNote: 'Ảnh minh họa (web)', imgPage: 'https://www.trip.com/restaurant/china/shanghai/detail/3warehouse-131941940' },
+  { city: 'sh', name: '新白鹿 · 禾穰三黄鸡 · 潇湘阁 · makihouse · 晓平饭店 · 贾温柔川菜', price: 'Bình dân', area: 'Thread "穷鬼友好型"',
+    note: '潇湘阁 hơi cay (金钱蛋, 酸萝卜牛肉); makihouse Nhật bình dân; 晓平饭店 红烧肉; 贾温柔川菜.',
+    by: '@ildildild_dao (replies)', url: 'https://www.threads.com/@ildildild_dao/post/Dg9qSjKhc14', img: 'assets/food/food-xinbailu.jpg', imgNote: 'Ảnh minh họa (web)' },
+  // ---- Hàng Châu ----
+  { city: 'hz', name: 'Green Tea (greentea)', price: '4 người 246 tệ', area: 'Vote nhiều nhất · voucher Dianping -120k/bữa',
+    note: 'Nhà 3 ngày ăn 4 bữa. Món ngon nhất: canh cá dưa chua, gà nướng trà, bánh mì kem, miến tôm, gà xé lá sen. Chi nhánh Long Đỉnh đẹp, book được bàn trên thuyền. Vị không quá Trung Quốc, ít dầu mỡ (ít rau).',
+    by: '@alextuan.1202', url: 'https://www.threads.com/@alextuan.1202/post/DgVN7bXj0K_', img: 'assets/food/food-sh-thread.jpg' },
+  { city: 'hz', name: '影西湖', area: 'in77',
+    note: '"Nhất định phải ăn".',
+    by: '@thisismngd (reply)', img: 'assets/food/food-yingxihu.jpg', imgNote: 'Ảnh minh họa (web)', imgPage: 'https://k.sina.com.cn/article_6445155063_1802942f7001004ilb.html' },
+  { city: 'hz', name: 'Bailan Roll', area: 'in77',
+    note: 'Bánh kem trà — nhẹ, kem thơm trà dịu, như tan trong miệng.',
+    by: '@tnguyyen_ (reply)', img: 'assets/food/food-bailanroll.jpg', imgNote: 'Ảnh minh họa (web)', imgPage: 'https://www.bilibili.com/video/BV1SP41137Gw/' },
+  { city: 'hz', name: 'Panfangchun', price: 'Rẻ', area: 'Ăn sáng',
+    note: 'Đồ ăn sáng rất rẻ mà ngon.',
+    by: '@whitedogabouttosnap (reply)', img: 'assets/food/food-panfangchun.avif', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'hz', name: 'Xinbailu', area: 'West Lake Intime Branch',
+    note: 'Trong TTTM, đợi bàn 10–15 phút; quét mã đăng bài tặng tráng miệng; pudding hơi ngấy, món khác ngon. Một reply khác thấy "bình thường".',
+    by: '@flavourofthesouth + @whitedogabouttosnap', url: 'https://www.threads.com/@flavourofthesouth/post/DO8jxzujyFe' , img: "assets/gallery/t-DO8jxzujyFe-1.webp", gallery: ["assets/gallery/t-DO8jxzujyFe-2.webp","assets/gallery/t-DO8jxzujyFe-3.webp","assets/gallery/t-DO8jxzujyFe-4.webp","assets/gallery/t-DO8jxzujyFe-5.webp","assets/gallery/t-DO8jxzujyFe-6.webp"] },
+  { city: 'hz', name: '齐心老弄堂面馆', area: '湖滨店',
+    note: 'Trong list tổng hợp.',
+    by: '@huyyfam (reply)', img: 'assets/food/food-qixin.jpg', imgNote: 'Ảnh minh họa (web)', imgPage: 'https://zhuanlan.zhihu.com/p/1923740650446260205' },
+  { city: 'hz', name: '大酒·烧鸟·居酒屋·Bistro', area: '百年历史老街国货路店',
+    note: 'Trong list tổng hợp.',
+    by: '@huyyfam', img: 'assets/food/food-dajiu.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'hz', name: '八合里潮汕鲜牛肉火锅', area: '杭州湖滨 in77 E区',
+    note: 'Lẩu bò Triều Châu.',
+    by: '@huyyfam', img: 'assets/food/food-baheli.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'hz', name: "Bao's pastry · Xinzhouji", area: 'Bánh ngọt',
+    note: 'Trong list tổng hợp.',
+    by: '@huyyfam', img: 'assets/food/food-baospastry.jpg', imgNote: 'Ảnh minh họa (web)', imgPage: 'https://www.zhihu.com/question/303780689' },
+  { city: 'hz', name: '大油边', area: '烤串 · quán vỉa hè',
+    note: '烤串 — "杭州数一数二", dù quán vỉa hè "环境很屌丝".',
+    by: '@shinyuuynis', url: 'https://www.threads.com/@shinyuuynis/post/DhAlaLJHs3z', img: 'assets/food/food-hz-bbq.jpg' , gallery: ["assets/gallery/t-DhAlaLJHs3z-2.jpg"] },
+  { city: 'hz', name: 'Đông Pha thịt (东坡肉)', area: 'Món nổi tiếng Hàng Châu',
+    note: 'Thịt kho chậm lửa, ít nước; bài blog có guide ăn uống Hàng Châu.',
+    by: '@greatwideopen.blog', url: 'https://www.threads.com/@greatwideopen.blog/post/Dg-4fdAjNeK', img: 'assets/food/food-dongpo.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'hz', name: 'China National Tea Museum', area: 'Shuangfeng branch · 88 Longjing Road',
+    note: 'Trưng bày Longjing Tây Hồ + thử trà.',
+    by: '@eugenbeg (reply)', img: 'assets/food/food-teamuseum.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'hz', name: 'Quán gần cf nổi tiếng Tây Hồ', area: 'View Tây Hồ',
+    note: 'Cần đi 3–4 người, vừa ăn vừa nghe đàn.',
+    by: '@tramm.29 (reply)', img: 'assets/food/food-westlakecafe.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'hz', name: 'Bữa sáng local kiểu Michelin (quẩy + sữa đậu nành)', price: 'Rẻ', area: 'Số 96, ngõ Daomao, phố Chaoming',
+    note: '7/10; quẩy ngon như Hà Nội, sữa đậu nành ổn, hơi nhiều dầu mỡ; có chi nhánh Thượng Hải.',
+    by: '@graciebymyway', url: 'https://www.threads.com/@graciebymyway/post/Df_ogvwOnFO', img: 'assets/food/food-daomao.jpg' },
+  { city: 'hz', name: 'Grandma', avoid: true, area: 'Nên tránh',
+    note: '@meimeihihi11: "gọi món nào cũng thấy dở, gà vừa nhạt vừa bở, đừng ăn mất thời gian"; @itsjasonnguyen: "có món ngon có món rất ẹ, không recommend lắm".',
+    by: 'replies của @alextuan.1202', url: 'https://www.threads.com/@alextuan.1202/post/DgVN7bXj0K_', img: 'assets/food/food-grandma.jpg', imgNote: 'Ảnh minh họa (web)', imgPage: 'https://www.sohodd.com/archives/123120' },
+  // ---- Tô Châu ----
+  { city: 'sz', name: '蟹东家', area: 'Bình Giang lộ · biểu diễn bình đàn 12h / 2h',
+    note: 'Có biểu diễn bình đàn lúc 12h / 2h.',
+    by: '@chinanext_1402', url: 'https://www.threads.com/@chinanext_1402/post/DaIw88pCTzn', img: 'assets/food/food-suzhou.jpg' , gallery: ["assets/gallery/t-DaIw88pCTzn-2.jpg","assets/gallery/t-DaIw88pCTzn-3.jpg","assets/gallery/t-DaIw88pCTzn-4.jpg","assets/gallery/t-DaIw88pCTzn-5.jpg","assets/gallery/t-DaIw88pCTzn-6.jpg"] },
+  { city: 'sz', name: '稻山村', area: '平江路店 · Bình Giang lộ',
+    note: 'Cùng cụm, có biểu diễn bình đàn 12h / 2h; từ đây đi bộ ra phố Phượng Hoàng.',
+    by: '@chinanext_1402', url: 'https://www.threads.com/@chinanext_1402/post/DaIw88pCTzn' , img: "assets/gallery/t-DaIw88pCTzn-2.jpg", gallery: ["assets/gallery/t-DaIw88pCTzn-3.jpg","assets/gallery/t-DaIw88pCTzn-4.jpg","assets/gallery/t-DaIw88pCTzn-5.jpg","assets/gallery/t-DaIw88pCTzn-6.jpg"] },
+  { city: 'sz', name: 'List quán ngon rẻ của @wesleetr', price: 'Giá hợp lý', area: 'Bình Giang lộ / phố Phượng Hoàng',
+    note: '10/10, giá hợp lý, đáng tiền; tên quán + địa chỉ tiếng Trung nằm trong ảnh/bình luận → copy sang Baidu Maps / Dianping.',
+    by: '@wesleetr', url: 'https://www.threads.com/@wesleetr/post/DAAoXhyMeae' , img: "assets/gallery/t-DAAoXhyMeae-1.jpg", gallery: ["assets/gallery/t-DAAoXhyMeae-2.jpg","assets/gallery/t-DAAoXhyMeae-3.jpg","assets/gallery/t-DAAoXhyMeae-4.jpg","assets/gallery/t-DAAoXhyMeae-5.jpg"] },
+  { city: 'sz', name: 'Trà sữa ống tre', avoid: true, area: 'Nên tránh',
+    note: '"Đắt mà uống dở ẹc" — chỉ để check-in.',
+    by: '@chinanext_1402', url: 'https://www.threads.com/@chinanext_1402/post/DaIw88pCTzn' , img: "assets/gallery/t-DaIw88pCTzn-2.jpg", gallery: ["assets/gallery/t-DaIw88pCTzn-3.jpg","assets/gallery/t-DaIw88pCTzn-4.jpg","assets/gallery/t-DaIw88pCTzn-5.jpg","assets/gallery/t-DaIw88pCTzn-6.jpg"] },
+  // ---- Ô Trấn ----
+  { city: 'wz', name: '早茶客', price: '30 tệ/người', area: 'Bữa sáng chọn món trong khu景区',
+    note: 'Ăn rất no, phải đặt sớm; chỉ khách ở lại trong khu景区 mới được vào.',
+    by: '@azu58790', img: 'assets/snacks/wz-zaochake.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'wz', name: 'Bữa sáng tại homestay trong trấn', area: 'Homestay Tây Sách',
+    note: 'Chủ home mời tào phớ, đưa menu cho chọn món + giờ ăn; "siêu to siêu nhiều".',
+    by: '@ngyenphuongg', url: 'https://www.threads.com/@ngyenphuongg/post/DHxw7bfhXuJ' , img: "assets/gallery/t-DHxw7bfhXuJ-2.jpg", gallery: ["assets/gallery/t-DHxw7bfhXuJ-3.jpg","assets/gallery/t-DHxw7bfhXuJ-4.jpg","assets/gallery/t-DHxw7bfhXuJ-5.jpg"] },
+  { city: 'wz', name: 'Chợ sáng', area: 'Đi sớm trong trấn',
+    note: 'Rất đông vui, y như cảnh phim cổ trang TQ.',
+    by: '@ngyenphuongg; @aisim9198', url: 'https://www.threads.com/@aisim9198/post/Dfi3RgGGbts' , img: "assets/gallery/t-Dfi3RgGGbts-1.jpg", gallery: ["assets/gallery/t-Dfi3RgGGbts-2.jpg","assets/gallery/t-Dfi3RgGGbts-3.jpg","assets/gallery/t-Dfi3RgGGbts-4.jpg","assets/gallery/t-Dfi3RgGGbts-5.jpg","assets/gallery/t-Dfi3RgGGbts-6.jpg"] },
+  { city: 'wz', name: 'Ẩm thực khu景区 (gián tiếp)', area: 'Bài bán tour',
+    note: 'Nhắc "江南菜系, 苏式糕点" nhưng là bài bán tour, không có tên quán.',
+    by: '@chinalvxing', url: 'https://www.threads.com/@chinalvxing/post/Dg1J288jcLd' , img: "assets/gallery/t-Dg1J288jcLd-1.jpg" },
+  { city: 'wz', name: 'Danh sách đầy đủ (ảnh carousel)', area: 'Ảnh carousel',
+    note: 'Tên quán nằm trong ảnh carousel của @minhaaaaaaya ("1 tuần Thượng Hải–Ô Trấn đã ăn những gì") và @meom.imon (review Ô Trấn) — text caption không có tên quán.',
+    by: '@minhaaaaaaya, @meom.imon', url: 'https://www.threads.com/@meom.imon/post/DZY47bnHTo3', img: 'assets/food/food-wuzhen.jpg' , gallery: ["assets/gallery/t-DZY47bnHTo3-2.jpg","assets/gallery/t-DZY47bnHTo3-3.jpg"] },
+];
+
+const SNACKS = [
+  // ---- Thượng Hải (15) ----
+  { city: 'sh', name: '大壶春 — 生煎', area: '四川中路136号 / 云南南路89号', price: '11 tệ/4 cái',
+    note: '生煎 style không nước dùng: vỏ bột lên men dày, ít dầu, nhân thịt nhiều; 07:30–19:30. ⚠️ TripAdvisor ghi chi nhánh 四川中路 đã đóng — kiểm tra trước; 云南南路 89号 vẫn có review (4.1/5).',
+    by: '上海市文旅局 · TripAdvisor', img: 'assets/snacks/sh-dahuchun.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'sh', name: '生煎 — 小杨生煎', area: '黄河路97号 (flagship)', price: '13 tệ/4 cái',
+    note: 'Style có nước dùng. Threads gợi ý gọi 生煎 + 干拌面 + 牛肉汤; @jessica1001_ 4★, @kimi.gua1997 khen皮薄汁多; vài reply chê thịt heo hôi.',
+    by: '@savvysave_, @jessica1001_, @kimi.gua1997', img: 'assets/snacks/sh-shengjian.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'sh', name: '生煎 trong chảo', area: '6 quán 生煎 Thượng Hải', price: '9–13 tệ/4 cái',
+    note: 'Ảnh minh họa cách chiên 生煎. List 6 quán của @savvysave_: 大壶春 (11 tệ), 东泰祥 (13 tệ), 萝春阁 (9 tệ), 舒蔡记 (10 tệ), 小杨 (13 tệ), 老正和 (11 tệ — reply chê vị thường).',
+    by: '@savvysave_', img: 'assets/snacks/sh-shengjian-pan.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'sh', name: '佳家汤包 — 黄河路', area: '黄河路127号', price: 'Theo giỏ',
+    note: '30+ năm, 蟹粉汤包 vỏ mỏng nước dùng trong; dân địa phương ăn kèm 鸡鸭血汤; 07:30–20:30; TripAdvisor d1015824.',
+    by: '上海市文旅局 · TripAdvisor', img: 'assets/snacks/sh-jiajia.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'sh', name: '小笼 佳家汤包', area: '黄河路127号', price: 'Theo giỏ',
+    note: 'Ảnh minh họa 小笼/汤包. Reply @nicwayne2025: "佳家汤包才是本上海土著的最爱"; @nikohuangisme gọi "汤包天花板".',
+    by: '@nicwayne2025, @nikohuangisme', img: 'assets/snacks/sh-jiajia-xiaolong.webp', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'sh', name: '南翔馒头店 — 豫园', area: '豫园路85号 (豫园)', price: 'Theo giỏ',
+    note: 'Quán lâu đời ở khu du lịch 豫园; đông, giá cao hơn mặt bằng chung; TripAdvisor d1024911 / 必比登.',
+    by: '上海市文旅局 · TripAdvisor', img: 'assets/snacks/sh-nanxiang.webp', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'sh', name: '蝴蝶酥 — 国际饭店', area: '黄河路28号 (国际饭店西饼屋)', price: 'Bán theo hộp',
+    note: 'Quà mang về số 1; @staf0951 khuyên mua 国际饭店蝴蝶酥 + 大白兔; @monguemily nói bản ở 豫园老街 cũng ngon.',
+    by: '@staf0951, @monguemily', img: 'assets/snacks/sh-palmier.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'sh', name: '鲜肉月饼 — 光明邨', area: '淮海中路588号', price: 'Bán theo hộp',
+    note: 'Bánh trung thu nhân thịt tươi nướng; nổi tiếng xếp hàng dài (1–2 giờ, giới hạn hộp/người cao điểm); vỏ bánh nướng lớp, nhân mặn ngọt.',
+    by: 'Web food guide', img: 'assets/snacks/sh-pork-mooncake.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'sh', name: '沈大成 — 糕团', area: '南京东路636号', price: '10–30 tệ/phần',
+    note: 'Từ 1875; 青团, 双酿团, 桂花条头糕, 寿桃/寿糕, 蟹粉小笼, 馄饨.',
+    by: 'Web food guide', img: 'assets/snacks/sh-shendacheng.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'sh', name: '鲜得来 — 排骨年糕', area: '云南南路 (gần ga 大世界)', price: '~20 tệ/phần',
+    note: 'Từ 1921; sườn heo vàng giòn + bánh gạo nếp mềm; 07:00–22:00 (上海市文旅局).',
+    by: '上海市文旅局', img: 'assets/snacks/sh-xiandelai.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'sh', name: '小笼包必吃榜 10 家', area: 'Thượng Hải',
+    note: '10 quán: 屋有鲜 (Michelin 1 sao), 莱莱小笼·乔艾 (必比登), 南翔馒头店 (必比登), 佳家汤包, 曼曼汤包 (mở tới khuya), 麟笼坊, 富春小笼 (1885), 富麦包子·吴苑, 万寿斋 (山阴路), 上味馆南翔小笼 (曹杨 06:30–19:30).',
+    by: '@savvysave_', url: 'https://www.threads.com/@savvysave_/post/DfzUWT0FQLN', img: 'assets/snacks/t-DfzUWT0FQLN.jpg' },
+  { city: 'sh', name: '生煎包特輯評比 (Threads)', area: 'Thượng Hải / Tô Châu',
+    note: '@jessica1001_: 小杨生煎 4★ ("皮适中刚好, 汤很多会喷"), 大壶春 2★ ("皮太厚, 没有汤...但虾肉鲜甜"), 苏州 鑫震源 4.5★ (七里山塘, "皮适中, 汤鲜, 虾超大"); 小笼推 莱莱小笼 ("爆蟹粉鲜肉小笼包 No.1"), 裕兴记大蟹黄汤包 "可以pass".',
+    by: '@jessica1001_', url: 'https://www.threads.com/@jessica1001_/post/DfUQjY3HzSa', img: 'assets/snacks/t-DfUQjY3HzSa.jpg' },
+  { city: 'sh', name: '蝴蝶酥 — 第一食品 老香斋', area: '第一食品 南京路步行街',
+    note: '@lilian740701: 第一食品 bán nhiều hãng; 老香斋 蝴蝶酥 bán theo cân, vị bơ thơm giòn.',
+    by: '@lilian740701', url: 'https://www.threads.com/@lilian740701/post/DIG3-V8zqyM', img: 'assets/snacks/t-DIG3-V8zqyM.webp' },
+  { city: 'sh', name: '东泰祥生煎包 (必比登)', area: '重庆北路188号', price: '13 tệ/4 cái (9/2026)',
+    note: '@olivia_food_blog: nhân nhỏ nhưng tươi, ít nước dùng, đáy giòn; 小杨 tổng thể hơn. Reply khác khen 东泰祥 mở 24h, ngọt hơn.',
+    by: '@olivia_food_blog, @savvysave_', url: 'https://www.threads.com/@olivia_food_blog/post/DdWaL_sk37E', img: 'assets/snacks/t-DdWaL_sk37E.jpg' },
+  { city: 'sh', name: '9 quán Thượng Hải', area: 'Thượng Hải',
+    note: '@kimi.gua1997: 大壶春 三拼生煎, 小杨生煎 "皮薄汁多", 莱莱小笼 蟹粉小笼 + 鲜肉小馄饨, 味香斋 "点麻酱拌面就好" (炸猪排 có mùi dầu cũ — không khuyến khích).',
+    by: '@kimi.gua1997', url: 'https://www.threads.com/@kimi.gua1997/post/DRtMRPLD76W', img: 'assets/snacks/t-DRtMRPLD76W.jpg' },
+  // ---- Hàng Châu (12) ----
+  { city: 'hz', name: '葱包桧', area: 'Hàng Châu — quầy truyền thống 大马弄 / 后市街 / 学士路', price: '3–5 tệ/cái',
+    note: 'Bánh cuộn hành + dầu chá quẩy; quầy truyền thống rẻ hơn bản 孙奶奶 có 素烧鹅 (10 tệ/cặp, bị chê "không truyền thống").',
+    by: '杭州网', img: 'assets/snacks/hz-congbaohui-1.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'hz', name: '葱包桧 — 中山南路', area: '孙奶奶葱包桧 — 中山南路391号 · 吴阿姨 sát bên', price: '10 tệ/cặp (bản có 素烧鹅)',
+    note: 'Nổi tiếng nhất; 2026-07 hai quầy "đấu biển" đều ghi đã lên CCTV (杭州网).',
+    by: '杭州网', img: 'assets/snacks/hz-congbaohui-2.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'hz', name: '葱包桧 (greentourasia) — 1', area: 'Hàng Châu',
+    note: 'Ảnh minh họa món 葱包桧 từ greentourasia; bánh mỏng cuộn hành, dầu chá quẩy, nướng trên chảo.',
+    by: 'greentourasia (ảnh minh họa)', img: 'assets/snacks/hz-greentour-congbaohui-1.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'hz', name: '葱包桧 (greentourasia) — 2', area: 'Hàng Châu',
+    note: 'Ảnh minh họa món 葱包桧 (góc khác).',
+    by: 'greentourasia (ảnh minh họa)', img: 'assets/snacks/hz-greentour-congbaohui-2.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'hz', name: '定胜糕', area: '蒋顺发定胜糕 — 河坊街 (đầu phố, gần 吴山广场)', price: '~7–8 tệ/người',
+    note: '定胜糕 nhân đậu đỏ, 咸定胜糕, 糖桂花定胜糕, 梅花糕, 荷花糕, 麻糍.',
+    by: 'Dianping / web', img: 'assets/snacks/hz-greentour-dingshenggao.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'hz', name: 'Phố ẩm thực Hàng Châu', area: '河坊街 / 中山南路 / 吴山',
+    note: 'Ảnh minh họa phố ẩm thực Hàng Châu — khu vực nên đi bộ buổi sáng/tối ở Hàng Châu.',
+    by: 'greentourasia (ảnh minh họa)', img: 'assets/snacks/hz-greentour-street.png', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'hz', name: '条头糕', area: 'Hàng Châu — 知味观 / 糕团店',
+    note: 'Bánh gạo nếp dài, nhân đậu đỏ; thuộc nhóm 糕团 kiểu Hàng Châu (知味观, 沈大成...).',
+    by: 'Ảnh minh họa (web)', img: 'assets/snacks/hz-greentour-tiaotougao.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'hz', name: '知味观 — baozi', area: '知味观 (湖滨总店) — 仁和路83号', price: '~84 tệ/người (bữa đầy đủ)',
+    note: '10:30–21:00; gọi lẻ: 虾肉小笼, 素烧鹅, 猫耳朵, 片儿川, 桂花糖藕.',
+    by: 'Ctrip', img: 'assets/snacks/hz-greentour-zhiweiguan-baozi.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'hz', name: 'Phố ẩm thực 中山南路 — 1', area: '中山南路 (đoạn 鼓楼 – 南宋御街)',
+    note: 'Trục ẩm thực: 孙奶奶/吴阿姨葱包桧, 王日顺号烧饼 (418号), 泮芳春煎饺; 杭州网 2026-07.',
+    by: '杭州网', img: 'assets/snacks/hz-zhongshannan-1.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'hz', name: 'Phố ẩm thực 中山南路 — 2', area: '中山南路',
+    note: 'Ảnh minh họa khác của phố ẩm thực 中山南路.',
+    by: '杭州网', img: 'assets/snacks/hz-zhongshannan-2.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'hz', name: '杭州 4 個出名夜市 — 武林夜市', area: '拱墅区 凤起路地铁站 E口步行 320m',
+    note: '@phoebelam1007: 周一至周五 17:00–23:00, 周六日 14:00–23:00; ~200 摊位; món đáng thử: 潘老板炸鸡, 大肠包小肠, 葱包烩, 伟伟冰酒酿, 杭三姐妹, 金猪.',
+    by: '@phoebelam1007', url: 'https://www.threads.com/@phoebelam1007/post/DGeaIcEzN2I', img: 'assets/snacks/t-DGeaIcEzN2I.jpg' },
+  { city: 'hz', name: '游埠豆浆 + 韭菜盒子', area: '湖墅南路488号', price: '~14 tệ/người',
+    note: 'Mở từ 5:00; bộ 烧饼 + 油条 + 豆浆; @relax_shih khen 冰豆浆 thơm mịn + 韭菜盒子 chiên vàng giòn; cửa hàng từ 1992.',
+    by: '@relax_shih', url: 'https://www.threads.com/@relax_shih/post/DbpWVsFktzd', img: 'assets/snacks/t-DbpWVsFktzd.webp' },
+  // ---- Tô Châu (10) ----
+  { city: 'sz', name: '哑巴生煎 — 温家岸12号', area: '平江街道临顿路温家岸12号', price: '~24 tệ/người',
+    note: '06:30–19:30; vỏ mỏng, đáy giòn, nhiều nước dùng, nhân đầy & hơi ngọt; gần metro 6号线 悬桥巷站 (244m); TripAdvisor d3786853; gọi thêm 净素生煎, 泡泡小馄饨, 豆腐花.',
+    by: 'Ctrip / TripAdvisor', img: 'assets/snacks/sz-yaba-shengjian.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'sz', name: '荣阳楼 — 山塘街329号', area: '山塘街329号', price: '油氽团子 4 tệ/cái',
+    note: 'Quán trăm năm trên 山塘街; 06:00–17:30; còn 糍毛团, 桂花糖年糕, 生煎, 焖肉面.',
+    by: 'Ctrip / web', img: 'assets/snacks/sz-rongyanglou.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'sz', name: '油氽团子', area: '荣阳楼 — 山塘街329号', price: '4 tệ/cái',
+    note: 'Bánh nếp chiên giòn bên ngoài, ăn nóng; món đặc trưng của 荣阳楼.',
+    by: 'Ctrip / web', img: 'assets/snacks/sz-youtuanzi.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'sz', name: '潘玉麟糖粥摊 — 皮市街', area: '皮市街 (gần chợ hoa chim)', price: '~10 tệ',
+    note: 'Sạp vỉa hè ~12:00 ra hàng, hết hàng (~200 suất) là nghỉ; 鸳鸯糖粥 (nửa đậu đỏ nửa cháo trắng), 桂花赤豆糊圆子; nghỉ khi mưa / nghỉ hè.',
+    by: 'Web food guide', img: 'assets/snacks/sz-tangzhou.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'sz', name: '黄天源 — 观前街', area: '观前街86、88号', price: '~32 tệ/người',
+    note: '07:30–21:30; từ 1821; 梅花糕, 海棠糕, 薄荷糕, 糖年糕, 酒酿饼, 赤豆猪油松糕, 八宝饭, 青团 (mùa xuân, hộp 6 cái).',
+    by: 'Ctrip 4925286', img: 'assets/snacks/sz-huangtianyuan.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'sz', name: '采芝斋 — 观前街', area: '观前街91号', price: '~39 tệ/người',
+    note: '08:30–21:30; từ 1870; 松子糖 (kẹo hạt thông), 松子麻饼, 桂花拉糕, 绿豆糕, 薄荷糕 — quà mang về.',
+    by: 'Ctrip 4925294', img: 'assets/snacks/sz-caizhizhai.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'sz', name: '梅花糕', area: '梅月轩 (平江路店) — 平江路', price: '~6–10 tệ/cái',
+    note: 'Bánh đúc khuôn hình hoa mai, nhân đậu đỏ + hạt, làm nóng tại chỗ; Threads ZH: "现做梅花糕不能不吃吧".',
+    by: '@kyyyyyy0114 / @probe-zh2', img: 'assets/snacks/sz-meihuagao.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'sz', name: '海棠糕', area: '黄天源 / 梅月轩 · 观前街 / 平江路', price: '~6–10 tệ/cái',
+    note: 'Bánh đúc khuôn hình hải đường, vỏ giòn, nhân đậu đỏ; món ngọt truyền thống Tô Châu.',
+    by: 'Web food guide', img: 'assets/snacks/sz-haitanggao.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'sz', name: '鸡脚旮旯 — 平江路', area: '平江路 (trong ngõ)', price: 'Rẻ',
+    note: '卤鸡爪 mềm rụng xương, ăn dọc đường; thuộc khu ăn vặt đi bộ 平江路 (@li_enxin).',
+    by: '@li_enxin', img: 'assets/snacks/sz-jijiaogala.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'sz', name: '蟹壳黄', area: 'Quán bánh nướng kiểu Tô quanh 观前 / 平江', price: 'Vài tệ/cái',
+    note: 'Bánh nhỏ vỏ giòn rụm, nhân hành/mặn hoặc ngọt; ăn nóng.',
+    by: 'Web food guide', img: 'assets/snacks/sz-xiehuangbao.jpg', imgNote: 'Ảnh minh họa (web)' },
+  // ---- Ô Trấn (8) ----
+  { city: 'wz', name: '定胜糕 — 锦记糕点铺 318', area: '西栅大街318号', price: '3 tệ/个',
+    note: '08:00–21:00; giá niêm yết thống nhất theo khu (乌镇旅游 2026); ăn khi còn nóng.',
+    by: '乌镇旅游官网', img: 'assets/snacks/wz-dingshenggao.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'wz', name: '萝卜丝饼 — 滋啦啦油煎铺 499', area: '西栅大街499号', price: '3 tệ/个',
+    note: '10:30–20:30; còn gọi 小麻子萝卜丝饼店; bánh củ cải chiên giòn.',
+    by: '乌镇旅游官网', img: 'assets/snacks/wz-luobosibing.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'wz', name: '桥里桥烧饼 — 658', area: '西栅大街658号', price: '5 tệ/个',
+    note: '13:00–20:30; giá niêm yết thống nhất theo khu.',
+    by: '乌镇旅游官网', img: 'assets/snacks/wz-qiaoliqiao.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'wz', name: '杂巷弄包子铺 — 652', area: '西大街652号', price: '—',
+    note: '13:00–20:30; 灌汤肉包, 蟹黄汤包, 土猪肉黑包, 笋肉灌汤烧麦.',
+    by: '乌镇旅游官网', img: 'assets/snacks/wz-baozi.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'wz', name: '吴妈馄饨 — 425', area: '西大街425号 (cạnh 恒益码头)', price: '—',
+    note: '13:00–21:00; 合三鲜馄饨 (tôm, măng, thịt cua), 野菜素馄饨, 鲜肉大馄饨.',
+    by: '乌镇旅游官网', img: 'assets/snacks/wz-huntun.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'wz', name: '姑嫂饼', area: '林家铺子 / 鼎升号糕铺 (trong khu)', price: '~20 tệ/hộp',
+    note: 'Bánh mặn ngọt giòn, mua hộp về làm quà.',
+    by: '乌镇旅游官网', img: 'assets/snacks/wz-gusaobing.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'wz', name: '书生羊肉面 — 216–220', area: '乌镇书生羊肉面馆 — 西栅大街216–220号', price: '~50 tệ/người',
+    note: '10:00–22:00; 红烧羊肉面, 湖羊 nồi đất củi lửa.',
+    by: '乌镇旅游官网', img: 'assets/snacks/wz-yangroumian.jpg', imgNote: 'Ảnh minh họa (web)' },
+  { city: 'wz', name: '早茶客 — 水上集市', area: '西栅 水上集市', price: '30 tệ/người',
+    note: '07:00–09:00 (hè) / 07:00–09:30 (đông); chỉ khách lưu trú trong khu, đặt trước; @azu58790: ăn rất no.',
+    by: '@azu58790', img: 'assets/snacks/wz-zaochake.jpg', imgNote: 'Ảnh minh họa (web)' },
+];
+
+const TIPS = {
+  hotel: {
+    sh: ['Cài Alipay (gộp Trip đặt KS, Didi, xe đạp, thanh toán), WeChat, Amap, Xiaohongshu, Google Dịch + VPN; liên kết Visa/VCB vào Alipay hoặc Zalopay/Momo.', 'Xe đạp công cộng ~1,5 tệ/lần, tiện đi 1–2km ngắm phố.', 'DiDi/taxi hạng standard là đủ, đón tận nơi nhưng không hỗ trợ bê vali.', 'Tàu cao tốc Hàng Châu ↔ Thượng Hải: ga Hồng Kiều; hạng thương gia ~1,2–1,3tr/vé nếu muốn ghế rộng, êm.', 'Sân bay Phố Đông: metro/taxi; nên ở gần tuyến metro để tiện đi lại.'],
+    hz: ['Ưu tiên khu 湖滨 / gần Tây Hồ hoặc gần ga tàu cao tốc.', 'Tham quan: Tây Hồ, Lôi Phong Tháp, Tây Khê Wetland, Hà Phường, Hubin Yintai, Xiaohe Zhijie; chùa Linh Ẩn rất đông; Wulin Night Market & Hà Phường cuối tuần cũng đông.', 'Hàng Châu rất thân thiện xe đạp: thuê xe xanh trên Alipay.', '"Matcha lake" (Qingshan lake) không phải lúc nào cũng xanh; có người khuyên thay bằng luye sengu.'],
+    sz: ['Tô Châu đẹp cả ban ngày lẫn ban đêm — kênh rạch, đèn đêm.', 'Nếu muốn đi bộ nhiều: chọn KS quanh Bình Giang lộ / phố Phượng Hoàng.'],
+    wz: ['Nên ở lại 1 đêm trong khu Tây Sách: sáng và tối đẹp kiểu khác nhau; trưa mới đông.', 'Homestay trong trấn hơi ồn.', 'Ở trong khu là điều kiện để ăn 早茶客 — 30 tệ/người, phải đặt sớm.', 'Đi lại: nên xe riêng + cao tốc sắt; từ ga Hồng Kiều đi tàu tới Tongxiang rồi taxi ~65 tệ vào Ô Trấn — đặt vé trước vì cháy nhanh; hoặc coach từ bến xe phía Nam Thượng Hải.', 'Chụp Hán phục: gói full combo tóc + makeup + phụ kiện + 30 ảnh gốc + 5 ảnh chỉnh = 260 tệ ngay cổng Tây Sách.'],
+  },
+  food: {
+    sh: ['Halal: tìm biển 清真 và quán Lanzhou beef noodle; nhiều quán gần các thánh đường chính & People\'s Square; có quầy halal cách Century Asia Island Hotel 3 phút đi bộ.', 'Lost Plate — Shanghai breakfast food tour: tour ẩm thực bữa sáng Thượng Hải.'],
+    hz: ['Mua voucher Dianping trước khi ăn ở Green Tea để giảm ~120k/bữa.', 'Ăn sáng kiểu local (quẩy, sữa đậu nành) ở ngõ Daomao — rẻ, đông dân địa phương.', 'Tránh Grandma (bị chê nhiều).'],
+    sz: ['Khu vực ăn uống: quanh Bình Giang lộ và phố Phượng Hoàng; đi bộ được giữa các điểm.', 'Chuyết Chính Viên (vườn cổ nổi bật nhất Tô Châu) — đi kèm ẩm thực địa phương cùng cụm.'],
+    wz: ['Muốn ăn 早茶客: phải ngủ lại trong khu景区 và đặt trước.', 'Không có tên quán cụ thể trong text Threads — mở permalink xem ảnh, hoặc tra thêm Dianping/Xiaohongshu khi tới nơi.'],
+  },
+};
+
+const CHECKS = [
+  { key: 'book', name: 'Đặt chỗ & vé', desc: 'Xác nhận trước khi trả tiền — vài điểm dễ nhầm phí', items: [
+    'Ô Trấn: xác nhận KS có bao gồm vé vào khu Tây Sách không (Liangfu Inn có thể vẫn phải mua vé riêng)',
+    'Hàng Châu: đặt KS ~900k trên Trip — tên KS nằm trong video bài @ngyenphuongg',
+    'Tô Châu: đặt KS cạnh ga metro 石路 cửa 12 — kiểm tra giá theo ngày đi',
+    'Mua vé tàu cao tốc Hàng Châu ↔ Thượng Hải (ga Hồng Kiều) trước — cháy nhanh',
+    'Nếu muốn ăn 早茶客: ngủ lại trong khu Tây Sách và đặt sớm',
+  ]},
+  { key: 'food', name: 'Ăn uống', desc: 'Mẹo tiết kiệm & gọi món đúng', items: [
+    'Mua voucher Dianping cho Green Tea (giảm ~120k/bữa)',
+    '袁记云饺: nhớ đổi 酸菜牛腩面 sang 竹升面',
+    'Cần halal: tìm biển 清真 / Lanzhou beef noodle; mốc Popeyes đường Huahai cho Chinese Beef Noodles',
+    'Copy list quán Tô Châu từ ảnh @wesleetr sang Baidu Maps / Dianping',
+  ]},
+  { key: 'apps', name: 'Ứng dụng & tiện ích', desc: 'Cài trước khi bay', items: [
+    'Cài Alipay (liên kết Visa/VCB hoặc Zalopay/Momo), WeChat, Amap, Xiaohongshu',
+    'Cài Google Dịch + VPN; tải gói dịch offline tiếng Trung',
+    'Thuê xe đạp xanh trên Alipay khi ở Hàng Châu',
+    'Chuẩn bị tiền mặt lẻ cho taxi (Tongxiang → Ô Trấn ~65 tệ)',
+  ]},
+];
+
+const PAGES = [
+  { id: 'overview', name: 'Tổng quan', ic: 'home' },
+  { id: 'hotels', name: 'Khách sạn', ic: 'bed' },
+  { id: 'food', name: 'Quán ăn', ic: 'food' },
+  { id: 'snacks', name: 'Ăn vặt', ic: 'snack' },
+  { id: 'prep', name: 'Chuẩn bị', ic: 'check' },
+];
+
+const ICONS = {
+  home: '<path d="m3 11 9-8 9 8v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-8h6v8"/>',
+  bed: '<path d="M3 19V7m0 8h18v4M3 15h4a2 2 0 0 0 2-2v-1a2 2 0 0 1 2-2h4a4 4 0 0 1 4 4v1"/><circle cx="7" cy="9.5" r="1.6"/>',
+  food: '<path d="M4 11h16a8 8 0 0 1-16 0Z"/><path d="M9 7c0-1.4 1-1.6 1-3M13 7c0-1.4 1-1.6 1-3"/><path d="M3 20h18"/>',
+  snack: '<path d="M5 9c0-3 3-5 7-5s7 2 7 5"/><path d="M4 9h16l-2 9a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L4 9Z"/><path d="M9 13h.01M12 16h.01M15 12h.01"/>',
+  check: '<path d="m5 12 4 4L19 6"/><path d="M12 2a10 10 0 1 0 10 10"/>',
+  pin: '<path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/>',
+  bookmark: '<path d="M6 3h12v18l-6-4.5L6 21z"/>',
+  bookmarkFill: '<path d="M6 3h12v18l-6-4.5L6 21z" fill="currentColor"/>',
+  alert: '<path d="M12 3 2 21h20L12 3Z"/><path d="M12 10v5m0 3h.01"/>',
+  photo: '<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.5"/><path d="m21 15-5-5L5 19"/>',
+};
+const icon = (name, size = 18) => `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name] || ICONS.pin}</svg>`;
+
+const STORAGE_KEY = 'giangnam-foodstay-pocketbook-v1';
+const state = { page: 'overview', hotelCity: 'all', hotelFilter: 'all', hotelQ: '', foodCity: 'all', foodFilter: 'all', foodQ: '', snackCity: 'all', snackFilter: 'all', snackQ: '', selectedHotels: {}, saved: {}, checks: {}, notes: '' };
+
+try {
+  const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+  if (saved && typeof saved === 'object') {
+    state.selectedHotels = { ...(saved.selectedHotels || {}) };
+    state.saved = { ...(saved.saved || {}) };
+    state.checks = { ...(saved.checks || {}) };
+    state.notes = typeof saved.notes === 'string' ? saved.notes : '';
+  }
+} catch (e) {}
+
+function save() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ selectedHotels: state.selectedHotels, saved: state.saved, checks: state.checks, notes: state.notes })); } catch (e) {}
+}
+
+const esc = (s) => String(s ?? '').replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&#39;');
+const norm = (s) => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
+const $ = (id) => document.getElementById(id);
+const keyOf = (it) => it.city + ':' + it.name;
+
+let toastTimer = null;
+function notify(msg) {
+  const el = $('toast');
+  el.textContent = msg;
+  el.classList.add('visible');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove('visible'), 2400);
+}
+
+/* ---------- navigation ---------- */
+function createNav() {
+  const nav = (mobile) => PAGES.map((p) => `<button type="button" class="${mobile ? 'mobile-button' : 'nav-btn'}${state.page === p.id ? ' active' : ''}" data-page="${p.id}" aria-label="${esc(p.name)}">${icon(p.ic, 18)}<span>${esc(p.name)}</span></button>`).join('');
+  $('desktopNav').innerHTML = nav(false);
+  $('mobileNav').innerHTML = nav(true);
+  document.querySelectorAll('[data-page]').forEach((b) => b.addEventListener('click', () => show(b.dataset.page)));
+}
+
+function show(page) {
+  state.page = page;
+  document.querySelectorAll('.view').forEach((v) => v.classList.toggle('active', v.id === 'view-' + page));
+  createNav();
+  if (page === 'overview') renderSelectedStays();
+  if (page === 'hotels') renderHotels();
+  if (page === 'food') renderFood();
+  if (page === 'snacks') renderSnacks();
+  if (page === 'prep') renderPrep();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+/* ---------- overview ---------- */
+function renderSelectedStays() {
+  const rows = CITY_ORDER.map((city) => {
+    const chosen = state.selectedHotels[city] || null;
+    const h = chosen ? HOTELS.find((it) => it.city === city && it.name === chosen) : null;
+    return `<div class="stay-row"><span class="k">${esc(CITIES[city].name)}</span><span class="v${h ? '' : ' empty'}">${h ? esc(h.name) : 'Chưa chọn'}</span></div>`;
+  }).join('');
+  const card = $('selectedStays');
+  if (card) card.innerHTML = rows;
+}
+
+/* ---------- gallery lightbox ---------- */
+const picturesOf = (it) => [it.img, ...(it.gallery || [])].filter(Boolean);
+const galleryIndex = {};
+HOTELS.forEach((h) => { if (h.img) galleryIndex['h:' + keyOf(h)] = { title: h.name + ' · ' + CITIES[h.city].name + (h.imgNote ? ' · ' + h.imgNote : ''), credit: h.imgPage || h.url || '', pics: picturesOf(h) }; });
+FOODS.forEach((f) => { if (f.img) galleryIndex['f:' + keyOf(f)] = { title: f.name + ' · ' + CITIES[f.city].name + (f.imgNote ? ' · ' + f.imgNote : ''), credit: f.imgPage || f.url || '', pics: picturesOf(f) }; });
+SNACKS.forEach((s) => { if (s.img) galleryIndex['s:' + keyOf(s)] = { title: s.name + ' · ' + CITIES[s.city].name + (s.imgNote ? ' · ' + s.imgNote : ''), credit: s.imgPage || s.url || '', pics: picturesOf(s) }; });
+let gallery = { pics: [], idx: 0, title: '', credit: '' };
+function openGalleryByKey(k) {
+  const g = galleryIndex[k];
+  if (!g || !g.pics.length) return;
+  gallery = { pics: g.pics, idx: 0, title: g.title, credit: g.credit };
+  showGallery();
+}
+function showGallery() {
+  const n = gallery.pics.length;
+  $('lightboxImg').src = gallery.pics[gallery.idx];
+  $('lightboxImg').alt = gallery.title || '';
+  $('lightboxCap').textContent = gallery.title || '';
+  $('lightboxCount').textContent = n > 1 ? `${gallery.idx + 1}/${n}` : '';
+  const link = $('lightboxLink');
+  if (gallery.credit) { link.href = gallery.credit; link.style.display = 'inline'; } else { link.style.display = 'none'; }
+  $('lightboxPrev').hidden = n < 2;
+  $('lightboxNext').hidden = n < 2;
+  $('lightboxThumbs').innerHTML = n > 1 ? gallery.pics.map((p, i) => `<button type="button" class="${i === gallery.idx ? 'active' : ''}" data-thumb="${i}" aria-label="Ảnh ${i + 1}"><img src="${esc(p)}" alt=""></button>`).join('') : '';
+  const active = $('lightboxThumbs').querySelector('button.active');
+  if (active) active.scrollIntoView({ inline: 'center', block: 'nearest' });
+  $('lightbox').hidden = false;
+  document.body.style.overflow = 'hidden';
+}
+function stepGallery(d) {
+  const n = gallery.pics.length;
+  if (n < 2) return;
+  gallery.idx = (gallery.idx + d + n) % n;
+  showGallery();
+}
+function closeLightbox() {
+  if ($('lightbox').hidden) return;
+  $('lightbox').hidden = true;
+  document.body.style.overflow = '';
+}
+
+/* ---------- hotels ---------- */
+function hotelCard(h, selectedCityName) {
+  const key = keyOf(h);
+  const saved = !!state.saved['h:' + key];
+  const selected = state.selectedHotels[h.city] === h.name;
+  const cityLabel = CITIES[h.city].name;
+  const pics = picturesOf(h);
+  return `<article class="place-card${selected ? ' selected' : ''}${pics.length > 1 ? ' has-gallery' : ''}"${pics.length ? ` data-gallery="${esc('h:' + key)}"` : ''}>
+    ${h.img ? `<button type="button" class="card-media" aria-label="Xem ${pics.length} ảnh ${esc(h.name)}"><img loading="lazy" decoding="async" src="${esc(h.img)}" alt="${esc(h.name)}"><span class="media-credit">${h.imgNote ? 'Ảnh minh họa' : 'Nguồn ảnh ↗'}</span>${pics.length > 1 ? `<span class="media-count">${icon('photo', 11)} ${pics.length} ảnh</span>` : ''}</button>` : ''}
+    <div class="place-body">
+      <div class="place-top">
+        <div class="tags"><span class="tag">${esc(cityLabel)}</span>${h.price ? `<span class="tag ${h.priceMuted ? 'muted' : 'price'}">${esc(h.price)}</span>` : ''}${selected ? '<span class="tag selected">✓ Đã chọn</span>' : ''}</div>
+        <button type="button" class="save-btn${saved ? ' saved' : ''}" data-save="h:${esc(key)}" aria-pressed="${saved}">${icon(saved ? 'bookmarkFill' : 'bookmark', 13)}<span>${saved ? 'Đã lưu' : 'Lưu'}</span></button>
+      </div>
+      <h3>${esc(h.name)}</h3>
+      ${h.area ? `<div class="place-area">${icon('pin', 13)}<span>${esc(h.area)}</span></div>` : ''}
+      <p class="place-note">${esc(h.note)}</p>
+      ${h.priceSrc ? `<div class="price-src">${esc(h.priceSrc)}</div>` : ''}
+      <div class="place-foot"><span class="by">${esc(h.by)}</span>${h.url ? `<a href="${esc(h.url)}" target="_blank" rel="noopener noreferrer">Bài gốc ↗</a>` : ''}</div>
+      <button type="button" class="choose-btn${selected ? ' selected' : ''}" data-choose="${esc(key)}">${selected ? '✓ Đã chọn cho ' + esc(cityLabel) : 'Chọn KS này cho ' + esc(cityLabel)}</button>
+    </div>
+  </article>`;
+}
+
+function renderHotels() {
+  const q = norm(state.hotelQ.trim());
+  const savedCount = HOTELS.filter((h) => state.saved['h:' + keyOf(h)]).length;
+  const cityCounts = { all: HOTELS.length };
+  HOTELS.forEach((h) => { cityCounts[h.city] = (cityCounts[h.city] || 0) + 1; });
+
+  const passFilter = (h) => {
+    const key = keyOf(h);
+    if (state.hotelFilter === 'img' && !h.img) return false;
+    if (state.hotelFilter === 'saved' && !state.saved['h:' + key]) return false;
+    if (q && !norm([h.name, h.area || '', h.note, h.by, h.price || '', CITIES[h.city].name].join(' ')).includes(q)) return false;
+    return true;
+  };
+
+  $('hotelCityPills').innerHTML = [['all', 'Tất cả', HOTELS.length], ...CITY_ORDER.map((c) => [c, CITIES[c].name, cityCounts[c] || 0])]
+    .map(([k, label, n]) => `<button type="button" class="pill${state.hotelCity === k ? ' active' : ''}" data-hcity="${k}" aria-pressed="${state.hotelCity === k}">${esc(label)} <span class="n">${n}</span></button>`).join('');
+  $('hotelFilterPills').innerHTML = [['all', 'Tất cả', HOTELS.length], ['img', 'Có ảnh', HOTELS.filter((h) => h.img).length], ['saved', 'Đã lưu', savedCount]]
+    .map(([k, label, n]) => `<button type="button" class="pill${state.hotelFilter === k ? ' active' : ''}" data-hfilter="${k}" aria-pressed="${state.hotelFilter === k}">${esc(label)}${k === 'saved' ? ` <span class="n">${n}</span>` : ''}</button>`).join('');
+
+  const chosen = CITY_ORDER.filter((c) => state.selectedHotels[c]).map((c) => `<b>${esc(CITIES[c].name)}</b>: ${esc(state.selectedHotels[c])}`).join(' · ');
+  $('hotelSelectedStrip').innerHTML = `Đã chọn ${CITY_ORDER.filter((c) => state.selectedHotels[c]).length}/4 thành phố${chosen ? ' — ' + chosen : ' — bấm “Chọn KS này” trên thẻ để gán lựa chọn cho từng thành phố.'}`;
+
+  const groups = [];
+  for (const city of CITY_ORDER) {
+    if (state.hotelCity !== 'all' && state.hotelCity !== city) continue;
+    const list = HOTELS.filter((h) => h.city === city).filter(passFilter);
+    if (!list.length) continue;
+    groups.push(`<section class="hotel-city-group">
+      <div class="hotel-city-title"><h2>${esc(CITIES[city].name)} <small>${esc(CITIES[city].zh)}</small></h2><span>${list.length} lựa chọn</span></div>
+      <div class="card-grid">${list.map((h) => hotelCard(h)).join('')}</div>
+    </section>`);
+  }
+  $('hotelCatalog').innerHTML = groups.length ? groups.join('') : '<div class="empty">Không tìm thấy khách sạn phù hợp. Thử từ khóa khác hoặc bỏ lọc “Đã lưu”.</div>';
+}
+
+/* ---------- food ---------- */
+function foodCard(f) {
+  const key = keyOf(f);
+  const saved = !!state.saved['f:' + key];
+  const cityLabel = CITIES[f.city].name;
+  const pics = picturesOf(f);
+  return `<article class="place-card${f.avoid ? ' avoid' : ''}${pics.length > 1 ? ' has-gallery' : ''}"${pics.length ? ` data-gallery="${esc('f:' + key)}"` : ''}>
+    ${f.img ? `<button type="button" class="card-media" aria-label="Xem ${pics.length} ảnh ${esc(f.name)}"><img loading="lazy" decoding="async" src="${esc(f.img)}" alt="${esc(f.name)}"><span class="media-credit">${f.imgNote ? 'Ảnh minh họa' : (f.imgPage ? 'Nguồn ảnh ↗' : 'Threads ↗')}</span>${pics.length > 1 ? `<span class="media-count">${icon('photo', 11)} ${pics.length} ảnh</span>` : ''}</button>` : ''}
+    <div class="place-body">
+      <div class="place-top">
+        <div class="tags"><span class="tag">${esc(cityLabel)}</span>${f.avoid ? '<span class="tag avoid">Tránh</span>' : (f.price ? `<span class="tag price">${esc(f.price)}</span>` : '')}</div>
+        <button type="button" class="save-btn${saved ? ' saved' : ''}" data-save="f:${esc(key)}" aria-pressed="${saved}">${icon(saved ? 'bookmarkFill' : 'bookmark', 13)}<span>${saved ? 'Đã lưu' : 'Lưu'}</span></button>
+      </div>
+      <h3>${esc(f.name)}</h3>
+      ${f.area ? `<div class="place-area">${icon('pin', 13)}<span>${esc(f.area)}</span></div>` : ''}
+      <p class="place-note">${esc(f.note)}</p>
+      <div class="place-foot"><span class="by">${esc(f.by)}</span>${f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">Bài gốc ↗</a>` : ''}</div>
+    </div>
+  </article>`;
+}
+
+function renderFood() {
+  const q = norm(state.foodQ.trim());
+  const savedCount = FOODS.filter((f) => state.saved['f:' + keyOf(f)]).length;
+  const cityCounts = { all: FOODS.length };
+  FOODS.forEach((f) => { cityCounts[f.city] = (cityCounts[f.city] || 0) + 1; });
+
+  const filtered = FOODS.filter((f) => {
+    if (state.foodCity !== 'all' && f.city !== state.foodCity) return false;
+    const key = keyOf(f);
+    if (state.foodFilter === 'try' && f.avoid) return false;
+    if (state.foodFilter === 'avoid' && !f.avoid) return false;
+    if (state.foodFilter === 'saved' && !state.saved['f:' + key]) return false;
+    if (q && !norm([f.name, f.area || '', f.note, f.by, f.price || '', CITIES[f.city].name].join(' ')).includes(q)) return false;
+    return true;
+  });
+
+  $('foodCityPills').innerHTML = [['all', 'Tất cả', FOODS.length], ...CITY_ORDER.map((c) => [c, CITIES[c].name, cityCounts[c] || 0])]
+    .map(([k, label, n]) => `<button type="button" class="pill${state.foodCity === k ? ' active' : ''}" data-fcity="${k}" aria-pressed="${state.foodCity === k}">${esc(label)} <span class="n">${n}</span></button>`).join('');
+  $('foodFilterPills').innerHTML = [['all', 'Tất cả'], ['try', 'Nên thử'], ['avoid', 'Tránh'], ['saved', `Đã lưu (${savedCount})`]]
+    .map(([k, label]) => `<button type="button" class="pill${state.foodFilter === k ? ' active' : ''}" data-ffilter="${k}" aria-pressed="${state.foodFilter === k}">${esc(label)}</button>`).join('');
+
+  $('foodBanner').innerHTML = (state.foodCity === 'all' || state.foodCity === 'wz')
+    ? `<div class="info-banner">${icon('alert', 16)}<div><strong>Ô Trấn — giới hạn nguồn:</strong> cả VI, EN và ZH đều không ra được tên quán ăn cụ thể ở Ô Trấn; danh sách nằm trong ảnh carousel (@minhaaaaaaya, @meom.imon). Ngoài ra <strong>Grandma</strong> (Hàng Châu) và <strong>Trà sữa ống tre</strong> (Tô Châu) bị chê — lọc “Tránh” để xem.</div></div>`
+    : '';
+
+  $('foodGrid').innerHTML = filtered.length ? filtered.map(foodCard).join('') : '<div class="empty">Không tìm thấy quán hay món phù hợp. Thử từ khóa khác hoặc đổi bộ lọc.</div>';
+}
+
+/* ---------- snacks ---------- */
+function snackCard(s) {
+  const key = keyOf(s);
+  const saved = !!state.saved['s:' + key];
+  const cityLabel = CITIES[s.city].name;
+  const pics = picturesOf(s);
+  const isThreads = !!(s.url && s.url.includes('threads.com'));
+  const credit = s.imgNote ? 'Ảnh minh họa' : (isThreads ? 'Threads ↗' : 'Nguồn ảnh ↗');
+  return `<article class="place-card${pics.length > 1 ? ' has-gallery' : ''}"${pics.length ? ` data-gallery="${esc('s:' + key)}"` : ''}>
+    ${s.img ? `<button type="button" class="card-media" aria-label="Xem ${pics.length} ảnh ${esc(s.name)}"><img loading="lazy" decoding="async" src="${esc(s.img)}" alt="${esc(s.name)}"><span class="media-credit">${credit}</span>${pics.length > 1 ? `<span class="media-count">${icon('photo', 11)} ${pics.length} ảnh</span>` : ''}</button>` : ''}
+    <div class="place-body">
+      <div class="place-top">
+        <div class="tags"><span class="tag">${esc(cityLabel)}</span>${s.price ? `<span class="tag price">${esc(s.price)}</span>` : ''}</div>
+        <button type="button" class="save-btn${saved ? ' saved' : ''}" data-save="s:${esc(key)}" aria-pressed="${saved}">${icon(saved ? 'bookmarkFill' : 'bookmark', 13)}<span>${saved ? 'Đã lưu' : 'Lưu'}</span></button>
+      </div>
+      <h3>${esc(s.name)}</h3>
+      ${s.area ? `<div class="place-area">${icon('pin', 13)}<span>${esc(s.area)}</span></div>` : ''}
+      <p class="place-note">${esc(s.note)}</p>
+      <div class="place-foot"><span class="by">${esc(s.by)}</span>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${isThreads ? 'Bài gốc ↗' : 'Nguồn ↗'}</a>` : (s.imgPage ? `<a href="${esc(s.imgPage)}" target="_blank" rel="noopener noreferrer">Nguồn ảnh ↗</a>` : '')}</div>
+    </div>
+  </article>`;
+}
+
+function renderSnacks() {
+  const q = norm(state.snackQ.trim());
+  const savedCount = SNACKS.filter((s) => state.saved['s:' + keyOf(s)]).length;
+  const cityCounts = { all: SNACKS.length };
+  SNACKS.forEach((s) => { cityCounts[s.city] = (cityCounts[s.city] || 0) + 1; });
+
+  const filtered = SNACKS.filter((s) => {
+    if (state.snackCity !== 'all' && s.city !== state.snackCity) return false;
+    const key = keyOf(s);
+    if (state.snackFilter === 'saved' && !state.saved['s:' + key]) return false;
+    if (q && !norm([s.name, s.area || '', s.note, s.by, s.price || '', CITIES[s.city].name].join(' ')).includes(q)) return false;
+    return true;
+  });
+
+  $('snackCityPills').innerHTML = [['all', 'Tất cả', SNACKS.length], ...CITY_ORDER.map((c) => [c, CITIES[c].name, cityCounts[c] || 0])]
+    .map(([k, label, n]) => `<button type="button" class="pill${state.snackCity === k ? ' active' : ''}" data-sncity="${k}" aria-pressed="${state.snackCity === k}">${esc(label)} <span class="n">${n}</span></button>`).join('');
+  $('snackFilterPills').innerHTML = [['all', 'Tất cả'], ['saved', `Đã lưu (${savedCount})`]]
+    .map(([k, label]) => `<button type="button" class="pill${state.snackFilter === k ? ' active' : ''}" data-snfilter="${k}" aria-pressed="${state.snackFilter === k}">${esc(label)}</button>`).join('');
+
+  $('snackBanner').innerHTML = (state.snackCity === 'all' || state.snackCity === 'wz')
+    ? `<div class="info-banner">${icon('alert', 16)}<div><strong>Lưu ý nguồn:</strong> ảnh web là ảnh minh họa món/quán (không phải ảnh chụp tại quán); ảnh Threads bấm để mở bài gốc. <strong>大壶春 四川中路</strong> có thể đã đóng (TripAdvisor) — kiểm tra trước; <strong>Ô Trấn</strong> giá niêm yết thống nhất theo khu; <strong>葱包桧</strong> quầy truyền thống rẻ hơn bản 孙奶奶.</div></div>`
+    : '';
+
+  $('snackGrid').innerHTML = filtered.length ? filtered.map(snackCard).join('') : '<div class="empty">Không tìm thấy món ăn vặt phù hợp. Thử từ khóa khác hoặc bỏ lọc “Đã lưu”.</div>';
+}
+
+/* ---------- prep ---------- */
+function renderChecks() {
+  $('checklists').innerHTML = CHECKS.map((g) => `<div class="surface check-group"><h3>${esc(g.name)}</h3><p class="muted">${esc(g.desc)}</p>${g.items.map((x, i) => {
+    const k = g.key + ':' + i;
+    return `<label class="check-line"><input type="checkbox" data-check="${esc(k)}"${state.checks[k] ? ' checked' : ''}><span>${esc(x)}</span></label>`;
+  }).join('')}</div>`).join('');
+  document.querySelectorAll('[data-check]').forEach((el) => el.addEventListener('change', () => {
+    state.checks[el.dataset.check] = el.checked;
+    save();
+    calcProgress();
+  }));
+  calcProgress();
+}
+
+function calcProgress() {
+  const total = CHECKS.reduce((n, g) => n + g.items.length, 0);
+  const done = CHECKS.reduce((n, g) => n + g.items.filter((_x, i) => state.checks[g.key + ':' + i]).length, 0);
+  const pct = total ? Math.round((done / total) * 100) : 0;
+  $('sidebarProgressText').textContent = `${done}/${total} mục đã hoàn thành`;
+  $('sidebarProgressBar').style.width = pct + '%';
+  $('progressRing').style.setProperty('--p', pct);
+  $('ringPct').textContent = pct + '%';
+  $('ringCount').textContent = `${done}/${total} mục`;
+  $('progressCaption').textContent = pct === 0 ? 'Bắt đầu bằng việc xác nhận vé vào khu Ô Trấn khi đặt KS.' : (pct === 100 ? 'Đã chuẩn bị xong — chúc chuyến đi vui vẻ!' : 'Tiếp tục đánh dấu các mục còn lại trước khi lên đường.');
+}
+
+function renderTips() {
+  $('tipsGrid').innerHTML = CITY_ORDER.map((city) => {
+    const h = TIPS.hotel[city] || [];
+    const f = TIPS.food[city] || [];
+    return `<div class="surface tip-card">
+      <h3>${esc(CITIES[city].char)} ${esc(CITIES[city].name)} <small>${esc(CITIES[city].zh)}</small></h3>
+      <h4>Nơi ở &amp; đi lại</h4>
+      <ul>${h.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
+      <h4>Ăn uống</h4>
+      <ul>${f.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
+    </div>`;
+  }).join('');
+}
+
+function renderPrep() {
+  renderChecks();
+  renderTips();
+  const nf = $('notesField');
+  nf.value = state.notes;
+  nf.oninput = () => { state.notes = nf.value; save(); };
+}
+
+/* ---------- events ---------- */
+document.addEventListener('click', (e) => {
+  const card = e.target.closest('.place-card[data-gallery]');
+  if (card && !e.target.closest('a[href], [data-save], [data-choose]')) {
+    openGalleryByKey(card.dataset.gallery);
+    return;
+  }
+  const hc = e.target.closest('[data-hcity]');
+  if (hc) { state.hotelCity = hc.dataset.hcity; renderHotels(); return; }
+  const hf = e.target.closest('[data-hfilter]');
+  if (hf) { state.hotelFilter = hf.dataset.hfilter; renderHotels(); return; }
+  const fc = e.target.closest('[data-fcity]');
+  if (fc) { state.foodCity = fc.dataset.fcity; renderFood(); return; }
+  const ff = e.target.closest('[data-ffilter]');
+  if (ff) { state.foodFilter = ff.dataset.ffilter; renderFood(); return; }
+  const sc = e.target.closest('[data-sncity]');
+  if (sc) { state.snackCity = sc.dataset.sncity; renderSnacks(); return; }
+  const sf = e.target.closest('[data-snfilter]');
+  if (sf) { state.snackFilter = sf.dataset.snfilter; renderSnacks(); return; }
+
+  const saveBtn = e.target.closest('[data-save]');
+  if (saveBtn) {
+    const k = saveBtn.dataset.save;
+    state.saved[k] = !state.saved[k];
+    save();
+    if (state.page === 'hotels') renderHotels();
+    if (state.page === 'food') renderFood();
+    if (state.page === 'snacks') renderSnacks();
+    notify(state.saved[k] ? 'Đã lưu vào danh sách quan tâm' : 'Đã bỏ khỏi danh sách quan tâm');
+    return;
+  }
+
+  const chooseBtn = e.target.closest('[data-choose]');
+  if (chooseBtn) {
+    const h = HOTELS.find((it) => keyOf(it) === chooseBtn.dataset.choose);
+    if (!h) return;
+    if (state.selectedHotels[h.city] === h.name) {
+      delete state.selectedHotels[h.city];
+      save(); renderHotels(); renderSelectedStays();
+      notify('Đã bỏ chọn KS cho ' + CITIES[h.city].name);
+    } else {
+      state.selectedHotels[h.city] = h.name;
+      save(); renderHotels(); renderSelectedStays();
+      notify('Đã chọn ' + h.name + ' cho ' + CITIES[h.city].name);
+    }
+    return;
+  }
+
+  const gh = e.target.closest('[data-goto-hotel]');
+  if (gh) { state.hotelCity = gh.dataset.gotoHotel; state.hotelFilter = 'all'; show('hotels'); return; }
+  const gf = e.target.closest('[data-goto-food]');
+  if (gf) { state.foodCity = gf.dataset.gotoFood; state.foodFilter = 'all'; show('food'); return; }
+  const gs = e.target.closest('[data-goto-snack]');
+  if (gs) { state.snackCity = gs.dataset.gotoSnack; state.snackFilter = 'all'; show('snacks'); return; }
+});
+
+$('hotelSearch').addEventListener('input', (e) => { state.hotelQ = e.target.value; renderHotels(); });
+$('foodSearch').addEventListener('input', (e) => { state.foodQ = e.target.value; renderFood(); });
+$('snackSearch').addEventListener('input', (e) => { state.snackQ = e.target.value; renderSnacks(); });
+$('goHotelsBtn').addEventListener('click', () => show('hotels'));
+$('printBtn').addEventListener('click', () => window.print());
+$('exportBtn').addEventListener('click', () => {
+  const payload = {
+    title: 'Giang Nam 4 thành phố · Sổ tay ăn ở ngân sách',
+    createdAt: new Date().toISOString(),
+    personal: { selectedHotels: state.selectedHotels, saved: state.saved, checks: state.checks, notes: state.notes },
+  };
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'giangnam-pocketbook-backup.json';
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+  notify('Đã tải bản sao dữ liệu (JSON)');
+});
+$('lightbox').addEventListener('click', (e) => {
+  if (e.target === $('lightbox') || e.target.closest('#lightboxClose')) { closeLightbox(); return; }
+  if (e.target.closest('#lightboxPrev')) { stepGallery(-1); return; }
+  if (e.target.closest('#lightboxNext')) { stepGallery(1); return; }
+  const th = e.target.closest('[data-thumb]');
+  if (th) { gallery.idx = Number(th.dataset.thumb); showGallery(); }
+});
+document.addEventListener('keydown', (e) => {
+  if ($('lightbox').hidden) return;
+  if (e.key === 'Escape') closeLightbox();
+  else if (e.key === 'ArrowLeft') stepGallery(-1);
+  else if (e.key === 'ArrowRight') stepGallery(1);
+});
+
+/* ---------- init ---------- */
+createNav();
+renderSelectedStays();
+renderTips();
+</script>
+</body>
+</html>

@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khách sạn Thượng Hải – Hàng Châu – Tô Châu – Ô Trấn</title>
+<style>
+:root {
+  --bg: #f7f5f0;
+  --surface: #ffffff;
+  --ink: #1c1917;
+  --muted: #6b645c;
+  --line: #e3ddd3;
+  --accent: #b45309;
+  --accent-soft: #b4530914;
+  --radius: 14px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141210;
+    --surface: #1d1a17;
+    --ink: #f1ede6;
+    --muted: #a39b8f;
+    --line: #332e28;
+    --accent-soft: #ffffff10;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 1060px; margin: 0 auto; padding: 0 20px; }
+header.hero {
+  background: linear-gradient(135deg, var(--accent), color-mix(in srgb, var(--accent) 55%, #111));
+  color: #fff;
+  padding: 44px 0 34px;
+}
+header.hero .eyebrow { margin: 0 0 10px; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; opacity: .85; }
+header.hero h1 { margin: 0; font-size: clamp(26px, 4vw, 38px); line-height: 1.2; font-weight: 800; letter-spacing: -0.01em; }
+header.hero .sub { margin: 12px 0 0; font-size: 14px; opacity: .9; max-width: 720px; }
+nav.toc {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  padding: 16px 20px; margin: 0 auto;
+  position: sticky; top: 0; z-index: 10;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+  max-width: 100%;
+}
+nav.toc a {
+  font-size: 13px; font-weight: 600; text-decoration: none;
+  color: var(--ink); background: var(--surface);
+  border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px;
+  transition: border-color .15s, color .15s;
+}
+nav.toc a:hover { border-color: var(--accent); color: var(--accent); }
+main { padding: 8px 20px 56px; }
+h2 { font-size: 24px; margin: 42px 0 14px; padding-bottom: 8px; border-bottom: 2px solid var(--accent); letter-spacing: -0.01em; }
+h3 { font-size: 19px; margin: 28px 0 10px; color: var(--accent); }
+p { margin: 10px 0; }
+a { color: var(--accent); }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 85%; background: var(--accent-soft); padding: 1px 5px; border-radius: 5px; }
+blockquote {
+  margin: 14px 0; padding: 12px 16px; background: var(--surface);
+  border-left: 4px solid var(--accent); border-radius: 0 10px 10px 0;
+  font-size: 14.5px; color: var(--muted);
+}
+blockquote p { margin: 4px 0; }
+.callout {
+  margin: 18px 0; padding: 14px 16px; border-radius: 12px;
+  background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent);
+  font-size: 14.5px;
+}
+.callout.warning { border-left-color: #d97706; }
+.callout-title { font-weight: 700; margin-bottom: 4px; }
+.callout p { margin: 0; color: var(--muted); }
+ul { padding-left: 22px; margin: 10px 0; }
+li { margin: 4px 0; }
+.table-wrap { overflow-x: auto; margin: 14px 0 22px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 620px; }
+th { text-align: left; padding: 11px 12px; background: var(--accent-soft); font-size: 12.5px; letter-spacing: .03em; text-transform: uppercase; white-space: nowrap; }
+td { padding: 10px 12px; border-top: 1px solid var(--line); vertical-align: top; }
+tbody tr:nth-child(even) { background: color-mix(in srgb, var(--accent) 3%, transparent); }
+td code { white-space: normal; }
+.gallery { margin: 18px 0 8px; }
+.gallery-title { display: flex; align-items: baseline; gap: 10px; font-weight: 700; font-size: 14.5px; margin-bottom: 10px; }
+.gallery-title span { font-weight: 400; color: var(--muted); font-size: 12.5px; }
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px; }
+.card {
+  display: flex; flex-direction: column; text-decoration: none; color: inherit;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(0,0,0,.12); border-color: var(--accent); }
+.card-img { aspect-ratio: 4 / 3; background: #e9e5dd; overflow: hidden; }
+.card-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .35s ease; }
+.card:hover .card-img img { transform: scale(1.05); }
+.card-cap { padding: 10px 12px 12px; font-size: 13px; line-height: 1.4; }
+.card-cap strong { display: block; font-weight: 600; }
+.card-cap span { display: block; margin-top: 3px; font-size: 12px; color: var(--muted); }
+footer { border-top: 1px solid var(--line); padding: 20px 20px 40px; color: var(--muted); font-size: 13px; }
+@media (max-width: 640px) {
+  header.hero { padding: 30px 0 24px; }
+  h2 { font-size: 21px; }
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .card-cap { font-size: 12px; padding: 8px 9px 10px; }
+  nav.toc { position: static; }
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Threads Market Research · 16/12/2026</p>
+    <h1>Khách sạn Thượng Hải – Hàng Châu – Tô Châu – Ô Trấn</h1>
+    <p class="sub">Tổng hợp từ Threads (VI · EN · ZH) · ảnh lưu cục bộ từ bài nguồn · <a href="index.html" style="color:#fff;font-weight:700">Mở dạng miniapp →</a></p>
+  </div>
+</header>
+<nav class="toc"><a href="#sec-1">TL;DR</a><a href="#sec-2">Thượng Hải</a><a href="#sec-3">Hàng Châu</a><a href="#sec-4">Tô Châu</a><a href="#sec-5">Ô Trấn</a><a href="#sec-6">Phương pháp &amp; giới hạn dữ liệu</a><a href="#sec-7">Nguồn dữ liệu</a></nav>
+<main class="wrap">
+<blockquote><p>Ngân sách mục tiêu: <strong>~1–1,5 triệu VND/đêm</strong> · Nguồn: Threads (VI + EN + ZH), thu thập 2026-12-16</p><p>Quy đổi tham khảo: 1 tệ ≈ 3.500 VND → ngân sách ≈ 280–430 tệ/đêm.</p><p>Chỉ liệt kê khách sạn trong / sát ngân sách; các khách sạn cao cấp (800–1.500 tệ/đêm) đã được lược bỏ.</p></blockquote>
+<h2 id="sec-1">TL;DR</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Thành phố</th><th>Khu nên ở</th><th>Lựa chọn trong / sát ngân sách</th><th>Ghi chú</th></tr></thead>
+<tbody><tr><td><strong>Thượng Hải</strong></td><td>People's Square · East Nanjing Rd · Huahai · Jing'an</td><td><strong>Jinjiang Inn</strong> (~900k/đêm), <strong>Homeinn</strong> (giá mềm), Tianhua Hotel, Weiting R Hotel, Century Asia Island Hotel</td><td>Jinjiang Inn là lựa chọn được review rõ nhất: gần 2 ga metro, đi bộ ~1km tới Bến Thượng Hải</td></tr><tr><td><strong>Hàng Châu</strong></td><td>湖滨 / ven Tây Hồ / gần ga tàu cao tốc</td><td><strong>KS ~900k/đêm</strong> trung tâm (<code>@ngyenphuongg</code>), <strong>Five Star Hotel</strong> gần Tây Hồ, KS gần 湖滨 (~10' đi bộ)</td><td>Ưu tiên KS đi bộ tới Tây Hồ được</td></tr><tr><td><strong>Tô Châu</strong></td><td>石路 / 山塘街 · Bình Giang lộ</td><td>KS cạnh ga metro 石路 cửa 12 (~2' đi bộ, <code>@milukoo00</code>)</td><td>Phòng rộng, smart home, giặt miễn phí; tối đi bộ ra 山塘街 được</td></tr><tr><td><strong>Ô Trấn</strong></td><td>Trong khu Tây Sách (西栅)</td><td><strong>Liangfu Inn</strong> (cổng Tây Sách, rẻ hơn Wuzhen Guest House ~1tr) · <strong>Dockside Boutique Hotel</strong> · homestay khu Tây Sách</td><td>Ở trong trấn để vào sớm/chụp ảnh vắng khách; kiểm tra kỹ vé vào khu có bao gồm không</td></tr></tbody>
+</table></div>
+<aside class="callout warning"><div class="callout-title">Ô Trấn — bẫy giá &amp; vị trí</div><p>Nhiều KS ghi địa chỉ &quot;Ô Trấn&quot; nhưng thực tế <strong>nằm ngoài khu danh thắng Tây Sách</strong>; giá rẻ hơn nhưng thường <strong>không gồm vé vào khu cổ (~150 tệ/người)</strong>, bất tiện nếu muốn ngắm đèn buổi tối hoặc chụp sáng sớm (<code>@trangtrangbackinh</code>).</p></aside>
+<h2 id="sec-2">Thượng Hải</h2>
+
+<section class="gallery">
+  <div class="gallery-title">Ảnh từ bài Threads nguồn <span>bấm vào ảnh để mở bài gốc</span></div>
+  <div class="gallery-grid">
+      <a class="card" href="https://www.threads.com/@arya._xx0/post/DelVPEtmTvF" target="_blank" rel="noopener">
+        <div class="card-img"><img loading="lazy" src="assets/hotels/jinjiang-inn.jpg" alt="Jinjiang Inn — review ~900k/đêm"></div>
+        <div class="card-cap"><strong>Jinjiang Inn — review ~900k/đêm</strong><span>@arya._xx0</span></div>
+      </a>
+  </div>
+</section>
+
+<h3>Trong / sát ngân sách</h3>
+<div class="table-wrap"><table>
+<thead><tr><th>KS</th><th>Giá tham khảo</th><th>Vị trí &amp; ghi chú</th><th>Nguồn</th></tr></thead>
+<tbody><tr><td><strong>Jinjiang Inn</strong> (chuỗi)</td><td>~900k/đêm</td><td>Uy tín với khách nước ngoài; gần 2 ga metro; đi bộ ~1km tới Bến Thượng Hải; có máy phiên dịch; thay dép trong nhà mỗi ngày</td><td><a href="https://www.threads.com/@arya._xx0/post/DelVPEtmTvF" target="_blank" rel="noopener">@arya._xx0</a></td></tr><tr><td><strong>Homeinn</strong></td><td>Giá mềm</td><td>Phòng nhỏ nhưng mới, sạch; nhiều chi nhánh — nhớ chọn chi nhánh gần metro</td><td><a href="https://www.threads.com/@anniee.doann/post/De8gYhAmY6H" target="_blank" rel="noopener">@anniee.doann</a> + replies</td></tr><tr><td><strong>Tianhua Hotel</strong> (Nanjing Road)</td><td>—</td><td>5' đi bộ tới quán jianbing rice cake nổi tiếng trong hẻm; gần MRT, gần tiệm bakery nổi tiếng; có bidet</td><td>@lili_febrina (reply)</td></tr><tr><td><strong>Weiting R Hotel</strong> (khu Nanjing Road)</td><td>—</td><td>Quanh khu có supermarket + quán ăn ngon</td><td>@kellyhermanto (reply)</td></tr><tr><td><strong>Century Asia Island Hotel</strong></td><td>—</td><td>&quot;Not fantastic but decent&quot;; có máy giặt; trước cửa có Manner Coffee, dưới có FamilyMart &amp; Starbucks; 3' tới quầy đồ ăn halal — <strong>phải xin phòng có cửa sổ</strong></td><td>@thekikievans (reply)</td></tr><tr><td>KS khu Lujiazui</td><td>—</td><td>Gần Lawson, KFC, Chagee, Luckin; phòng rộng; cách ga metro 150m</td><td>@yuhuyuhuuuu1459 (reply)</td></tr><tr><td>KS gần Sinan Rd / Xintiandi</td><td>—</td><td>Free self-laundry, dọn phòng mỗi ngày, bổ sung nước miễn phí, late checkout; trừ: không có bidet</td><td>@andoraaah (reply)</td></tr><tr><td>KS ngay Yu Garden (Sushi Light Hotel)</td><td>—</td><td>Cạnh metro, đông vui hàng quán</td><td>@nothreadsaccount.20 (reply)</td></tr></tbody>
+</table></div>
+<h3>Khu vực nên ở</h3>
+<ul>
+<li><strong>People's Square / East Nanjing Road</strong> — metro đi khắp nơi, gần điểm chính, dễ cho solo lần đầu (<code>@sharonplanstravel</code>, <code>@datapangglobal</code>, <code>@idiazaidan</code>).</li>
+<li><strong>Huahai</strong> — được nhiều người trong thread VI khuyên nhất: mua sắm tiện, nhiều quán ngon, phố đẹp sạch, citywalk tốt; Nanjing được nhận xét đông và xô bồ hơn (<code>@__thtan</code>, <code>@vudieuhuyen39</code>, <code>@hanvu.isflying</code>).</li>
+<li><strong>Jing'an / Former French Concession</strong> — ổn cho solo tuần đầu (<code>@localchinatrips</code>); gần ga metro Jing'an, thuận tiện tham quan/mua sắm dưới 1km (<code>@vio_manifest</code>).</li>
+<li><strong>Lujiazui</strong> — hiện đại, cạnh tháp Minh Châu, đi loanh quanh tiện (<code>@thanhhuyen.0202</code>).</li>
+<li><strong>Khu Dự Viên (Yu Garden)</strong> — rộn ràng, đi đâu cũng tiện (<code>@lita__china</code>).</li>
+<li><strong>Gần ga Line 2</strong> — xuống ga là ra tới sân bay (<code>@rsi.barney</code>).</li>
+</ul>
+<h3>Mẹo Thượng Hải</h3>
+<ul>
+<li>Cài <strong>Alipay</strong> (gộp Trip đặt KS, Didi, xe đạp, thanh toán), <strong>WeChat</strong>, <strong>Amap</strong>, <strong>Xiaohongshu</strong>, Google Dịch + VPN (<code>@thanhhuyen.0202</code>); liên kết thẻ Visa/VCB vào Alipay hoặc dùng Zalopay/Momo nếu cần tỷ giá tốt (<code>@_qunhuong__</code>).</li>
+<li>Xe đạp công cộng <strong>~1,5 tệ/lần</strong>, quẹt là đi, tiện đi 1–2km ngắm phố (<code>@thanhhuyen.0202</code>).</li>
+<li><strong>DiDi/taxi hạng standard</strong> là đủ, đón tận nơi nhưng không hỗ trợ bê vali (<code>@_qunhuong__</code>).</li>
+<li>Tàu cao tốc Hàng Châu ↔ Thượng Hải: ga Hồng Kiều; hạng thương gia ~1,2–1,3tr/vé nếu muốn ghế rộng, êm (<code>@xiximimieee</code>).</li>
+<li>Sân bay Phố Đông: metro/taxi; nên ở gần tuyến metro để tiện đi lại (<code>@thanhhuyen.0202</code>).</li>
+</ul>
+<h2 id="sec-3">Hàng Châu</h2>
+
+<section class="gallery">
+  <div class="gallery-title">Ảnh từ bài Threads nguồn <span>bấm vào ảnh để mở bài gốc</span></div>
+  <div class="gallery-grid">
+      <a class="card" href="https://www.threads.com/@ngyenphuongg/post/DIoHw_tBNUW" target="_blank" rel="noopener">
+        <div class="card-img"><img loading="lazy" src="assets/hotels/hangzhou-900k.jpg" alt="KS trung tâm ~900k/đêm"></div>
+        <div class="card-cap"><strong>KS trung tâm ~900k/đêm</strong><span>@ngyenphuongg</span></div>
+      </a>
+      <a class="card" href="https://www.threads.com/@anniee.doann/post/De8gYhAmY6H" target="_blank" rel="noopener">
+        <div class="card-img"><img loading="lazy" src="assets/hotels/hangzhou-anniee-3hotels.jpg" alt="Five Star Hotel (Hàng Châu) &amp; Homeinn (Thượng Hải)"></div>
+        <div class="card-cap"><strong>Five Star Hotel (Hàng Châu) & Homeinn (Thượng Hải)</strong><span>@anniee.doann</span></div>
+      </a>
+  </div>
+</section>
+
+<h3>Trong / sát ngân sách</h3>
+<div class="table-wrap"><table>
+<thead><tr><th>KS</th><th>Giá tham khảo</th><th>Vị trí &amp; ghi chú</th><th>Nguồn</th></tr></thead>
+<tbody><tr><td>KS trung tâm (đặt trên Trip, tên trong video bài)</td><td>~900k/đêm (~940k cả thuế)</td><td>Phòng ~20m² sạch, thơm, có máy lọc không khí; WC khô sạch; lễ tân nice, dùng app để dịch; giữ hành lý miễn phí; trừ: bồn rửa mặt nằm ngoài khu vệ sinh, nhân viên không nói tiếng Anh</td><td><a href="https://www.threads.com/@ngyenphuongg/post/DIoHw_tBNUW" target="_blank" rel="noopener">@ngyenphuongg</a></td></tr><tr><td><strong>Five Star Hotel</strong> (gần Tây Hồ)</td><td>Giá hợp lý</td><td>Đi bộ 2' tới Tây Hồ; cạnh Hadilao, gần Grand's mother; phòng sạch, view đẹp; có phòng giặt ủi lớn; nhân viên nice — trừ: sóng wifi kém</td><td><a href="https://www.threads.com/@anniee.doann/post/De8gYhAmY6H" target="_blank" rel="noopener">@anniee.doann</a> + replies</td></tr><tr><td>KS gần 湖滨 (~10' đi bộ)</td><td>Rẻ</td><td>Sạch; giường king thoải mái; đa số phòng không cửa sổ</td><td>@u2e_iag4n (reply)</td></tr><tr><td>KS gần 湖滨 — 1' tới ga 凤起路</td><td>—</td><td>Lễ tân nhiệt tình (link Trip trong reply)</td><td>@h9room99 (reply)</td></tr><tr><td>KS to đẹp ngay ngã tư gần metro &amp; Tây Hồ</td><td>—</td><td>Vị trí &quot;100 điểm&quot;, đi bộ ra Hồ Tây và Thanh Hà phường tiện (link Trip trong reply)</td><td>@em_boc_oi (reply)</td></tr></tbody>
+</table></div>
+<h3>Mẹo Hàng Châu</h3>
+<ul>
+<li>Ưu tiên khu <strong>湖滨 / gần Tây Hồ</strong> hoặc gần ga tàu cao tốc (<code>@esimcircle_vietnam</code> reply).</li>
+<li>Tham quan: Tây Hồ, Lôi Phong Tháp, Tây Khê Wetland, Hà Phường, Hubin Yintai, Xiaohe Zhijie; chùa Linh Ẩn rất đông, Wulin Night Market &amp; Hà Phường cuối tuần cũng rất đông (<code>@nat_trs</code>).</li>
+<li>Hàng Châu rất thân thiện xe đạp: thuê xe xanh trên Alipay (<code>@muthiapt</code>).</li>
+<li>&quot;Matcha lake&quot; (Qingshan lake) không phải lúc nào cũng xanh — quản lý kỳ vọng (<code>@mangoriskystyle</code>); có người khuyên thay bằng luye sengu (<code>@muthiapt</code>).</li>
+</ul>
+<h2 id="sec-4">Tô Châu</h2>
+
+<section class="gallery">
+  <div class="gallery-title">Ảnh từ bài Threads nguồn <span>bấm vào ảnh để mở bài gốc</span></div>
+  <div class="gallery-grid">
+      <a class="card" href="https://www.threads.com/@milukoo00/post/DgkgKqwE97Z" target="_blank" rel="noopener">
+        <div class="card-img"><img loading="lazy" src="assets/hotels/suzhou-shilu.webp" alt="KS cạnh ga metro 石路 cửa 12"></div>
+        <div class="card-cap"><strong>KS cạnh ga metro 石路 cửa 12</strong><span>@milukoo00</span></div>
+      </a>
+      <a class="card" href="https://www.threads.com/@wesleetr/post/DAAoXhyMeae" target="_blank" rel="noopener">
+        <div class="card-img"><img loading="lazy" src="assets/hotels/suzhou-phuong-hoang.jpg" alt="KS phố Phượng Hoàng gần Bình Giang lộ"></div>
+        <div class="card-cap"><strong>KS phố Phượng Hoàng gần Bình Giang lộ</strong><span>@wesleetr</span></div>
+      </a>
+  </div>
+</section>
+
+<div class="table-wrap"><table>
+<thead><tr><th>KS</th><th>Vị trí &amp; ghi chú</th><th>Nguồn</th></tr></thead>
+<tbody><tr><td><strong>KS cạnh ga metro 石路 (cửa số 12)</strong></td><td>Đi bộ ~2' từ cửa 12; từ ga Tô Châu đi metro 2 trạm; tối đi bộ ra <strong>山塘街</strong>; phòng rộng mở vali thoải mái; smart home; giặt miễn phí; &quot;CP值 cao&quot; — @peiipeiiwu xác nhận ở 3 đêm, rộng, tiện, rẻ</td><td><a href="https://www.threads.com/@milukoo00/post/DgkgKqwE97Z" target="_blank" rel="noopener">@milukoo00</a> + replies</td></tr><tr><td>KS trên phố Phượng Hoàng gần phố đi bộ Bình Giang</td><td>Đi bộ ra hầu hết quán ăn &amp; điểm chơi</td><td><a href="https://www.threads.com/@wesleetr/post/DAAoXhyMeae" target="_blank" rel="noopener">@wesleetr</a></td></tr></tbody>
+</table></div>
+<ul>
+<li>Tô Châu đẹp cả ban ngày lẫn ban đêm — kênh rạch, đèn đêm (<code>@kieranvisuals</code>).</li>
+<li>Nếu muốn đi bộ nhiều: chọn KS quanh <strong>Bình Giang lộ / phố Phượng Hoàng</strong>.</li>
+</ul>
+<h2 id="sec-5">Ô Trấn</h2>
+
+<section class="gallery">
+  <div class="gallery-title">Ảnh từ bài Threads nguồn <span>bấm vào ảnh để mở bài gốc</span></div>
+  <div class="gallery-grid">
+      <a class="card" href="https://www.threads.com/@trangtrangbackinh/post/DbLh8jXj5hj" target="_blank" rel="noopener">
+        <div class="card-img"><img loading="lazy" src="assets/hotels/wuzhen-8hotels.jpg" alt="Review 8 KS trong khu Tây Sách"></div>
+        <div class="card-cap"><strong>Review 8 KS trong khu Tây Sách</strong><span>@trangtrangbackinh</span></div>
+      </a>
+      <a class="card" href="https://www.threads.com/@kt.changg/post/Dc8OHxLmIgB" target="_blank" rel="noopener">
+        <div class="card-img"><img loading="lazy" src="assets/hotels/wuzhen-liangfu.jpg" alt="Liangfu Inn / Wuzhen Guest House"></div>
+        <div class="card-cap"><strong>Liangfu Inn / Wuzhen Guest House</strong><span>@kt.changg</span></div>
+      </a>
+      <a class="card" href="https://www.threads.com/@ngyenphuongg/post/DHxw7bfhXuJ" target="_blank" rel="noopener">
+        <div class="card-img"><img loading="lazy" src="assets/hotels/wuzhen-homestay.jpg" alt="Homestay khu Tây Sách"></div>
+        <div class="card-cap"><strong>Homestay khu Tây Sách</strong><span>@ngyenphuongg</span></div>
+      </a>
+      <a class="card" href="https://www.threads.com/@sunnytravellog/post/DTuXxNoAP5X" target="_blank" rel="noopener">
+        <div class="card-img"><img loading="lazy" src="assets/hotels/wuzhen-15.jpg" alt="乌镇民宿 15幢 — phòng nhìn mặt nước"></div>
+        <div class="card-cap"><strong>乌镇民宿 15幢 — phòng nhìn mặt nước</strong><span>@sunnytravellog</span></div>
+      </a>
+      <a class="card" href="https://www.threads.com/@clorischang0214/post/DGYDmkDSqD-" target="_blank" rel="noopener">
+        <div class="card-img"><img loading="lazy" src="assets/hotels/wuzhen-khuvuc.jpg" alt="KS trong khu Tây Sách"></div>
+        <div class="card-cap"><strong>KS trong khu Tây Sách</strong><span>@clorischang0214</span></div>
+      </a>
+      <a class="card" href="https://www.threads.com/@low_chinchoon.s4c/post/DX5ph5oD5eO" target="_blank" rel="noopener">
+        <div class="card-img"><img loading="lazy" src="assets/hotels/wuzhen-guesthouse.jpg" alt="Wuzhen Guest House"></div>
+        <div class="card-cap"><strong>Wuzhen Guest House</strong><span>@low_chinchoon.s4c</span></div>
+      </a>
+  </div>
+</section>
+
+<div class="table-wrap"><table>
+<thead><tr><th>KS</th><th>Vị trí &amp; ghi chú</th><th>Nguồn</th></tr></thead>
+<tbody><tr><td><strong>Wuzhen Guest House</strong></td><td>Lựa chọn phổ biến nhất: ở <strong>trong trấn</strong>, chụp ảnh lúc vắng khách, không giới hạn lượt ra vào; theo reply, <strong>giá đã bao gồm vé vào khu</strong></td><td><a href="https://www.threads.com/@kt.changg/post/Dc8OHxLmIgB" target="_blank" rel="noopener">@kt.changg</a> + replies</td></tr><tr><td><strong>Liangfu Inn Hotel</strong></td><td>Ngay <strong>cổng khu Tây Sách</strong>, rẻ hơn Wuzhen Guest House <strong>~1 triệu</strong>; theo review vẫn có quyền lợi vào trấn trước 9h sáng / ra vào nhiều lần như homestay trong trấn; ngay chỗ xe bus — ⚠️ reply <code>@callmecat.912</code> check Trip thấy <strong>vẫn phải mua vé riêng</strong> (vé vào nhiều lần), khác với guest house bao gồm vé → cần xác nhận lại khi đặt</td><td><a href="https://www.threads.com/@kt.changg/post/Dc8OHxLmIgB" target="_blank" rel="noopener">@kt.changg</a></td></tr><tr><td><strong>Dockside Boutique Hotel</strong></td><td>Chất lượng tốt hơn Wuzhen Homestay, giá ổn hơn chuỗi resort trong trấn, &quot;same same&quot; Wuzhen Homestay</td><td>@noha.chuche (reply)</td></tr><tr><td><strong>Homestay khu Tây Sách</strong> (đặt trên Trip)</td><td>Được phân nhà theo mã (vd nhà số 55); xe &amp; nhân viên chở/dẫn hành lý tận home; tối chủ đặt bảng sáng ghi số nhà; chủ mời tào phớ, hỏi trước bữa sáng &amp; giờ ăn; trả phòng có xe chở hành lý ra; tối ~18h lên đèn; sáng dậy sớm đi chợ sáng rất vắng, tới ~12h trưa mới đông</td><td><a href="https://www.threads.com/@ngyenphuongg/post/DHxw7bfhXuJ" target="_blank" rel="noopener">@ngyenphuongg</a></td></tr><tr><td><strong>乌镇民宿 15幢 临水房</strong></td><td>Phòng nhìn mặt nước; tối khách ra hết thì yên tĩnh</td><td><a href="https://www.threads.com/@sunnytravellog/post/DTuXxNoAP5X" target="_blank" rel="noopener">@sunnytravellog</a></td></tr><tr><td>KS trong khu (review ZH)</td><td>Service tốt, có dép trẻ em, minibar nước free, xe điện khu đón ngay cửa, bus đi 鸟村 cũng ở cửa, sau lưng là <strong>phố bar</strong> sầm uất, gần thuyền 摇撸船</td><td><a href="https://www.threads.com/@clorischang0214/post/DGYDmkDSqD-" target="_blank" rel="noopener">@clorischang0214</a></td></tr><tr><td><strong>Wuzhen Guest House</strong> (góc nhìn khác)</td><td>4–5h sáng đã bị chim/cá &quot;đánh thức&quot;</td><td><a href="https://www.threads.com/@low_chinchoon.s4c/post/DX5ph5oD5eO" target="_blank" rel="noopener">@low_chinchoon.s4c</a></td></tr></tbody>
+</table></div>
+<h3>Mẹo Ô Trấn (quan trọng)</h3>
+<ul>
+<li><strong>Nên ở lại 1 đêm trong khu Tây Sách</strong>: sáng và tối đẹp kiểu khác nhau; trưa mới đông (<code>@ngyenphuongg</code>, <a href="https://www.threads.com/@gina.sgreen/post/Dfmo1ynE3ZL" target="_blank" rel="noopener">@gina.sgreen</a>).</li>
+<li>Nhưng <strong>homestay trong trấn hơi ồn</strong> (<code>@willy82617</code> reply).</li>
+<li>Ở trong khu là điều kiện để ăn <strong>早茶客</strong> — bữa sáng trong khu, <strong>30 tệ/người</strong>, ăn rất no, phải đặt sớm (<code>@azu58790</code>).</li>
+<li>Đi lại: nên <strong>xe riêng + cao tốc sắt</strong>, hạn chế bus (<code>@azu58790</code>); từ ga Hồng Kiều đi tàu tới Tongxiang rồi taxi ~65 tệ vào Ô Trấn — đặt vé tàu trước vì cháy rất nhanh (<code>@meom.imon</code>); hoặc coach từ bến xe phía Nam Thượng Hải (<code>@meom.imon</code>).</li>
+<li>Bài &quot;tránh bẫy&quot; về giao thông + chọn chỗ ở + thứ tự chơi: nội dung nằm trong ảnh/video (<a href="https://www.threads.com/@huangvic38/post/Df6P7ziEn73" target="_blank" rel="noopener">@huangvic38</a>).</li>
+<li>Chụp ảnh Hán phục: gói full combo tóc + makeup + phụ kiện + 30 ảnh gốc + 5 ảnh chỉnh = <strong>260 tệ</strong> ngay cổng Tây Sách (<code>@yurj_vo</code> reply).</li>
+</ul>
+<h2 id="sec-6">Phương pháp &amp; giới hạn dữ liệu</h2>
+<ul>
+<li>Dữ liệu lấy từ các run <code>threads research run</code> (cookie search + replies): <strong>VI</strong> (khách sạn Ô Trấn + crawl), <strong>EN</strong> (2 run khách sạn), <strong>ZH</strong> (2 run khách sạn + probe trực tiếp query ngắn <code>乌镇住宿</code>, <code>乌镇民宿</code>, <code>乌镇 攻略</code>).</li>
+<li><strong>Search API trả text bị cắt ~500 ký tự</strong>, không đọc được nội dung trong ảnh/carousel — nhiều bài để tên KS/quán trong ảnh hoặc link Trip.com, nên báo cáo chỉ ghi được thông tin có trong text/reply.</li>
+<li><strong>ZH audience trên Threads thiên về Đài Loan/HK</strong>: query <code>住宿</code>/<code>酒店</code> trả về nhiều KS Nhật/Đài Loan; query địa danh hẹp + từ khóa ngắn (2–4 chữ) cho kết quả đúng hơn query dài.</li>
+<li>Giá phòng biến động theo mùa/ngày; các mức giá chỉ là con số người review nêu tại thời điểm đi.</li>
+</ul>
+<h2 id="sec-7">Nguồn dữ liệu</h2>
+<p>Artifacts: <code>.threads/research/khach-san-o-tran-*</code>, <code>.threads/research/hotels-en-*</code>, <code>.threads/research/u_9152-*</code> (KS ZH), <code>.threads/research/u_4e4c-*</code> (KS Ô Trấn ZH); dữ liệu crawl VI: <code>.threads/crawl-2026-12-15/</code>.</p>
+</main>
+<footer class="wrap">
+  Nguồn ảnh: ảnh cover các bài Threads được trích dẫn trong báo cáo, lưu tại <code>reports/assets/</code>. Bấm vào từng ảnh để mở bài gốc.
+</footer>
+</body>
+</html>

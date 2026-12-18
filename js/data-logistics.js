@@ -340,5 +340,6 @@ const pages = [
   { id: "transport", name: "Thuê xe", ic: "train" },
   { id: "map", name: "Bản đồ", ic: "map" },
   { id: "budget", name: "Chi phí", ic: "wallet" },
+  { id: "guides", name: "Cẩm nang", ic: "note" },
   { id: "prep", name: "Chuẩn bị", ic: "check" },
 ];

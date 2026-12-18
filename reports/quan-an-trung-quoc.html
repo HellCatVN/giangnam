@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quán ăn ngon – rẻ: Thượng Hải – Hàng Châu – Tô Châu – Ô Trấn</title>
+<style>
+:root {
+  --bg: #f7f5f0;
+  --surface: #ffffff;
+  --ink: #1c1917;
+  --muted: #6b645c;
+  --line: #e3ddd3;
+  --accent: #0f766e;
+  --accent-soft: #0f766e14;
+  --radius: 14px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141210;
+    --surface: #1d1a17;
+    --ink: #f1ede6;
+    --muted: #a39b8f;
+    --line: #332e28;
+    --accent-soft: #ffffff10;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 1060px; margin: 0 auto; padding: 0 20px; }
+header.hero {
+  background: linear-gradient(135deg, var(--accent), color-mix(in srgb, var(--accent) 55%, #111));
+  color: #fff;
+  padding: 44px 0 34px;
+}
+header.hero .eyebrow { margin: 0 0 10px; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; opacity: .85; }
+header.hero h1 { margin: 0; font-size: clamp(26px, 4vw, 38px); line-height: 1.2; font-weight: 800; letter-spacing: -0.01em; }
+header.hero .sub { margin: 12px 0 0; font-size: 14px; opacity: .9; max-width: 720px; }
+nav.toc {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  padding: 16px 20px; margin: 0 auto;
+  position: sticky; top: 0; z-index: 10;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+  max-width: 100%;
+}
+nav.toc a {
+  font-size: 13px; font-weight: 600; text-decoration: none;
+  color: var(--ink); background: var(--surface);
+  border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px;
+  transition: border-color .15s, color .15s;
+}
+nav.toc a:hover { border-color: var(--accent); color: var(--accent); }
+main { padding: 8px 20px 56px; }
+h2 { font-size: 24px; margin: 42px 0 14px; padding-bottom: 8px; border-bottom: 2px solid var(--accent); letter-spacing: -0.01em; }
+h3 { font-size: 19px; margin: 28px 0 10px; color: var(--accent); }
+p { margin: 10px 0; }
+a { color: var(--accent); }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 85%; background: var(--accent-soft); padding: 1px 5px; border-radius: 5px; }
+blockquote {
+  margin: 14px 0; padding: 12px 16px; background: var(--surface);
+  border-left: 4px solid var(--accent); border-radius: 0 10px 10px 0;
+  font-size: 14.5px; color: var(--muted);
+}
+blockquote p { margin: 4px 0; }
+.callout {
+  margin: 18px 0; padding: 14px 16px; border-radius: 12px;
+  background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent);
+  font-size: 14.5px;
+}
+.callout.warning { border-left-color: #d97706; }
+.callout-title { font-weight: 700; margin-bottom: 4px; }
+.callout p { margin: 0; color: var(--muted); }
+ul { padding-left: 22px; margin: 10px 0; }
+li { margin: 4px 0; }
+.table-wrap { overflow-x: auto; margin: 14px 0 22px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 620px; }
+th { text-align: left; padding: 11px 12px; background: var(--accent-soft); font-size: 12.5px; letter-spacing: .03em; text-transform: uppercase; white-space: nowrap; }
+td { padding: 10px 12px; border-top: 1px solid var(--line); vertical-align: top; }
+tbody tr:nth-child(even) { background: color-mix(in srgb, var(--accent) 3%, transparent); }
+td code { white-space: normal; }
+.gallery { margin: 18px 0 8px; }
+.gallery-title { display: flex; align-items: baseline; gap: 10px; font-weight: 700; font-size: 14.5px; margin-bottom: 10px; }
+.gallery-title span { font-weight: 400; color: var(--muted); font-size: 12.5px; }
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px; }
+.card {
+  display: flex; flex-direction: column; text-decoration: none; color: inherit;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(0,0,0,.12); border-color: var(--accent); }
+.card-img { aspect-ratio: 4 / 3; background: #e9e5dd; overflow: hidden; }
+.card-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .35s ease; }
+.card:hover .card-img img { transform: scale(1.05); }
+.card-cap { padding: 10px 12px 12px; font-size: 13px; line-height: 1.4; }
+.card-cap strong { display: block; font-weight: 600; }
+.card-cap span { display: block; margin-top: 3px; font-size: 12px; color: var(--muted); }
+footer { border-top: 1px solid var(--line); padding: 20px 20px 40px; color: var(--muted); font-size: 13px; }
+@media (max-width: 640px) {
+  header.hero { padding: 30px 0 24px; }
+  h2 { font-size: 21px; }
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .card-cap { font-size: 12px; padding: 8px 9px 10px; }
+  nav.toc { position: static; }
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Threads Market Research · 16/12/2026</p>
+    <h1>Quán ăn ngon – rẻ: Thượng Hải – Hàng Châu – Tô Châu – Ô Trấn</h1>
+    <p class="sub">Tổng hợp từ Threads (VI · EN · ZH) · ảnh lưu cục bộ từ bài nguồn · <a href="index.html" style="color:#fff;font-weight:700">Mở dạng miniapp →</a></p>
+  </div>
+</header>
+<nav class="toc"><a href="#sec-1">TL;DR</a><a href="#sec-2">Thượng Hải</a><a href="#sec-3">Hàng Châu</a><a href="#sec-4">Tô Châu</a><a href="#sec-5">Ô Trấn</a><a href="#sec-6">Phương pháp &amp; giới hạn dữ liệu</a><a href="#sec-7">Nguồn dữ liệu</a></nav>
+<main class="wrap">
+<blockquote><p>Nguồn: Threads (VI + EN + ZH), thu thập 2026-12-16 · Tiêu chí: ngon, hợp khẩu vị, sạch sẽ, giá hợp lý</p><p>Quy đổi tham khảo: 1 tệ ≈ 3.500 VND</p></blockquote>
+<h2 id="sec-1">TL;DR</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Thành phố</th><th>Món / quán nổi bật nhất</th><th>Mức giá</th><th>Ghi chú</th></tr></thead>
+<tbody><tr><td><strong>Thượng Hải</strong></td><td><strong>沪西老弄堂面馆</strong> (mì gan), <strong>西环肥仔</strong> (螺狮粉), <strong>炙香</strong> (mì bò 26 tệ), <strong>袁记云饺</strong> (酸菜牛腩面 + 竹升面), <strong>蟹三宝</strong> (mì cua)</td><td>26–100 tệ/người</td><td>Nhiều quán local ngon rẻ; HS halal mở tới 4h sáng</td></tr><tr><td><strong>Hàng Châu</strong></td><td><strong>Green Tea</strong> (vote nhiều nhất), <strong>影西湖</strong> (in77), <strong>Bailan Roll</strong> (in77), <strong>Panfangchun</strong> (sáng rẻ), <strong>大油边</strong> (烤串)</td><td>~60 tệ/người (Green Tea: 4 người 246 tệ)</td><td>Tránh <strong>Grandma</strong> (bị chê nhiều)</td></tr><tr><td><strong>Tô Châu</strong></td><td><strong>蟹东家</strong>, <strong>稻山村 (平江路店)</strong> — đều ở Bình Giang lộ, có biểu diễn bình đàn 12h/2h</td><td>—</td><td>List quán ngon rẻ của <code>@wesleetr</code> nằm trong ảnh/bình luận</td></tr><tr><td><strong>Ô Trấn</strong></td><td><strong>早茶客</strong> — bữa sáng trong khu (30 tệ/người)</td><td>30 tệ</td><td>Không có tên quán cụ thể từ text; danh sách nằm trong ảnh</td></tr></tbody>
+</table></div>
+<aside class="callout warning"><div class="callout-title">Ô Trấn — giới hạn nguồn</div><p>Cả VI, EN và ZH đều <strong>không ra được tên quán ăn cụ thể</strong> ở Ô Trấn: danh sách nằm trong ảnh carousel (<code>@minhaaaaaaya</code>, <code>@meom.imon</code>), text caption không có tên quán. <code>乌镇美食</code> / <code>乌镇餐厅</code> trả về <strong>0 hit</strong>; query theo tên món (<code>早茶客</code>) mới ra kết quả nhưng cũng chỉ xác nhận khái niệm, không ra quán có tên.</p></aside>
+<h2 id="sec-2">Thượng Hải</h2>
+
+<section class="gallery">
+  <div class="gallery-title">Ảnh từ bài Threads nguồn <span>bấm vào ảnh để mở bài gốc</span></div>
+  <div class="gallery-grid">
+      <a class="card" href="https://www.threads.com/@alextuan.1202/post/DgcqnmykfA7" target="_blank" rel="noopener">
+        <div class="card-img"><img loading="lazy" src="assets/food/food-sh-thread.jpg" alt="Thread ăn uống Thượng Hải"></div>
+        <div class="card-cap"><strong>Thread ăn uống Thượng Hải</strong><span>@alextuan.1202</span></div>
+      </a>
+      <a class="card" href="https://www.threads.com/@cccchris001/post/DgXdapGG1do" target="_blank" rel="noopener">
+        <div class="card-img"><img loading="lazy" src="assets/food/food-xihuan.jpg" alt="西环肥仔 — 鸳鸯螺狮粉"></div>
+        <div class="card-cap"><strong>西环肥仔 — 鸳鸯螺狮粉</strong><span>@cccchris001</span></div>
+      </a>
+      <a class="card" href="https://www.threads.com/@silly___siri/post/Dfm3OYyo1kB" target="_blank" rel="noopener">
+        <div class="card-img"><img loading="lazy" src="assets/food/food-zhixiang.jpg" alt="炙香 — 番茄牛肋条汤面 26 tệ"></div>
+        <div class="card-cap"><strong>炙香 — 番茄牛肋条汤面 26 tệ</strong><span>@silly___siri</span></div>
+      </a>
+      <a class="card" href="https://www.threads.com/@lynchzero7/post/Dgy1dBxFC8B" target="_blank" rel="noopener">
+        <div class="card-img"><img loading="lazy" src="assets/food/food-yuanji.jpg" alt="袁记云饺 — 酸菜牛腩面 + 竹升面"></div>
+        <div class="card-cap"><strong>袁记云饺 — 酸菜牛腩面 + 竹升面</strong><span>@lynchzero7</span></div>
+      </a>
+      <a class="card" href="https://www.threads.com/@yoelmilo_/post/DhAM7mBkZWD" target="_blank" rel="noopener">
+        <div class="card-img"><img loading="lazy" src="assets/food/food-xiesanbao.jpg" alt="蟹三宝 — mì cua"></div>
+        <div class="card-cap"><strong>蟹三宝 — mì cua</strong><span>@yoelmilo_</span></div>
+      </a>
+  </div>
+</section>
+
+<div class="table-wrap"><table>
+<thead><tr><th>Quán</th><th>Món / data</th><th>Giá</th><th>Nguồn</th></tr></thead>
+<tbody><tr><td><strong>沪西老弄堂面馆</strong></td><td>Mì gan (本帮面); free thêm mì, canh, hành chiên; nhiều chi nhánh, cao điểm phải xếp hàng. ZH reply gọi là &quot;最最好吃的上海本帮面馆&quot;</td><td><strong>36 tệ/tô</strong></td><td>@ngocanhh.2012 (reply của <a href="https://www.threads.com/@alextuan.1202/post/DgcqnmykfA7" target="_blank" rel="noopener">@alextuan.1202</a>); @ge73751</td></tr><tr><td><strong>西环肥仔</strong> (Hoàng Phố)</td><td>鸳鸯螺狮粉 — 1 phần khô + 1 phần nước; đặc biệt cay; ăn kèm trứng chiên + trứng kho. Reply xác nhận tên quán</td><td>Bình dân</td><td><a href="https://www.threads.com/@cccchris001/post/DgXdapGG1do" target="_blank" rel="noopener">@cccchris001</a> + replies (@moigaho, @cyxyaa)</td></tr><tr><td><strong>炙香</strong> (Tào Hà Kính)</td><td>番茄牛肋条汤面 — nước dùng chua ngọt đậm, thơm thịt bò, mì mềm dai thấm vị; 拌面 cũng nổi</td><td><strong>26 tệ/tô</strong></td><td><a href="https://www.threads.com/@silly___siri/post/Dfm3OYyo1kB" target="_blank" rel="noopener">@silly___siri</a> + @bbbrichakame</td></tr><tr><td><strong>袁记云饺</strong></td><td>酸菜牛腩面 — <strong>nhớ đổi sang 竹升面</strong>; viral, nhiều reply xác nhận ăn thật ngon; 酸汤饺子 cũng được nhắc. Lưu ý: vài nơi không có 竹升面; một reply chê &quot;hơi đắt&quot;</td><td>—</td><td><a href="https://www.threads.com/@lynchzero7/post/Dgy1dBxFC8B" target="_blank" rel="noopener">@lynchzero7</a>, <a href="https://www.threads.com/@richjia1002/post/Dg1W9yDj-GT" target="_blank" rel="noopener">@richjia1002</a> + replies</td></tr><tr><td><strong>蟹三宝 (Xiesanbao)</strong></td><td>Mì cua — &quot;must not miss&quot;</td><td>—</td><td><a href="https://www.threads.com/@yoelmilo_/post/DhAM7mBkZWD" target="_blank" rel="noopener">@yoelmilo_</a></td></tr><tr><td><strong>蚝红天虾·羊蝎子火锅·热气涮羊肉·小龙虾·烧烤</strong> (上南路总店)</td><td>Tôm hùm đất, lẩu, BBQ</td><td>~100 tệ/người/bữa</td><td>@lita__china (reply của <a href="https://www.threads.com/@alextuan.1202/post/DgcqnmykfA7" target="_blank" rel="noopener">@alextuan.1202</a>)</td></tr><tr><td><strong>崇明胡式土菜·黑金冠</strong> (陈家镇店)</td><td>Cơm gọi món kiểu local</td><td>~100 tệ/người</td><td>@lita__china</td></tr><tr><td><strong>李百蟹·蟹黄面·临江餐厅</strong> (外滩·豫园店)</td><td>Mì cua gạch</td><td>~100 tệ/người</td><td>@lita__china</td></tr><tr><td><strong>Yaxin Square 亚新生活广场</strong> (quán local)</td><td>Lẩu gà hải sản, lẩu xiên que dầu ớt kiểu TQ, cơm chiên ngon (không nhớ tên quán)</td><td>—</td><td>@ngocanhh.2012</td></tr><tr><td><strong>Chinese Beef Noodles (Qingchengli Shop)</strong></td><td>Halal; set gồm món chính + side + đồ uống hoặc gọi lẻ; &quot;super affordable&quot;; <strong>mở tới 4h sáng</strong>; tìm trên Amap với mốc <strong>Popeyes đường Huahai</strong></td><td>Rẻ</td><td><a href="https://www.threads.com/@nik.syak/post/DgNFNzEj0nJ" target="_blank" rel="noopener">@nik.syak</a></td></tr><tr><td><strong>小陶面馆 (gubigubi)</strong> &amp; <strong>麻布屋</strong> (gelato)</td><td>Ở gần 嘉善路; gelato vị hạt dẻ cười (开心果) được khen hết lời</td><td>—</td><td>@enbrbeig, @hideonmar1n, @cozecha_qhz (replies của <a href="https://www.threads.com/@seeeemefly/post/Dgr_R8IE2Xq" target="_blank" rel="noopener">@seeeemefly</a>)</td></tr><tr><td><strong>鼎级冒菜</strong></td><td>Được hô rất mạnh trong reply</td><td>—</td><td>@ronisol.vance</td></tr><tr><td><strong>金玡居拌面</strong> (环贸)</td><td>Mì trộn ngon; tầng 3 có nhà hàng Tây Ban Nha 巴斯克</td><td>—</td><td>@cino_rui</td></tr><tr><td><strong>阿嬷手作</strong> &amp; <strong>红茶公司</strong> (trà) &amp; <strong>米仓pop</strong> (茶泡饭)</td><td>Đồ uống phải thử, nhất là trà sữa 阿嬷手作</td><td>—</td><td>@bluee_.raspie</td></tr><tr><td><strong>满来</strong></td><td>Sukiyaki, &quot;ngon tới mức hàng xóm chết cũng không biết&quot;</td><td>—</td><td>@yyumii_324</td></tr><tr><td><strong>spoooon</strong> (sữa chua), <strong>ycy-同款 bkk</strong></td><td>Đồ ăn vặt/tráng miệng</td><td>—</td><td>@shdbej9, @hideonmar1n</td></tr><tr><td><strong>Nhà hàng 3D Warehouse</strong></td><td>Gợi ý chung cho Thượng Hải</td><td>—</td><td>@na_tarot_house (reply của <a href="https://www.threads.com/@jessi.cameili/post/Dg2TUh_Hd7l" target="_blank" rel="noopener">@jessi.cameili</a>)</td></tr><tr><td><strong>新白鹿</strong>, <strong>禾穰三黄鸡</strong>, <strong>潇湘阁</strong> (hơi cay; 金钱蛋, 酸萝卜牛肉), <strong>makihouse</strong> (Nhật bình dân), <strong>晓平饭店</strong> (红烧肉), <strong>贾温柔川菜</strong></td><td>Gợi ý bình dân trong thread ZH &quot;穷鬼友好型&quot;</td><td>Bình dân</td><td><a href="https://www.threads.com/@ildildild_dao/post/Dg9qSjKhc14" target="_blank" rel="noopener">@ildildild_dao</a> replies</td></tr></tbody>
+</table></div>
+<h3>Ăn halal &amp; tour</h3>
+<ul>
+<li>Tìm biển <strong>清真</strong> và quán <strong>Lanzhou beef noodle</strong>; nhiều quán halal gần các thánh đường chính &amp; People's Square (<code>@sharonplanstravel</code>, <code>@datapangglobal</code>); có quầy đồ ăn halal cách Century Asia Island Hotel 3' đi bộ (<code>@thekikievans</code>).</li>
+<li><strong>Lost Plate — Shanghai breakfast food tour</strong>: tour ẩm thực bữa sáng Thượng Hải (<code>@grace_n_x</code> reply).</li>
+</ul>
+<h2 id="sec-3">Hàng Châu</h2>
+
+<section class="gallery">
+  <div class="gallery-title">Ảnh từ bài Threads nguồn <span>bấm vào ảnh để mở bài gốc</span></div>
+  <div class="gallery-grid">
+      <a class="card" href="https://www.threads.com/@shinyuuynis/post/DhAlaLJHs3z" target="_blank" rel="noopener">
+        <div class="card-img"><img loading="lazy" src="assets/food/food-hz-bbq.jpg" alt="大油边 — 烤串"></div>
+        <div class="card-cap"><strong>大油边 — 烤串</strong><span>@shinyuuynis</span></div>
+      </a>
+      <a class="card" href="https://www.threads.com/@graciebymyway/post/Df_ogvwOnFO" target="_blank" rel="noopener">
+        <div class="card-img"><img loading="lazy" src="assets/food/food-daomao.jpg" alt="Bữa sáng local ngõ Daomao"></div>
+        <div class="card-cap"><strong>Bữa sáng local ngõ Daomao</strong><span>@graciebymyway</span></div>
+      </a>
+  </div>
+</section>
+
+<div class="table-wrap"><table>
+<thead><tr><th>Quán</th><th>Món / data</th><th>Giá</th><th>Nguồn</th></tr></thead>
+<tbody><tr><td><strong>Green Tea (greentea)</strong></td><td>Vote nhiều nhất — &quot;xứng đáng từng xu&quot;. Nhà 3 ngày ăn 4 bữa. Món ngon nhất: <strong>canh cá dưa chua, gà nướng trà, bánh mì kem, miến tôm, gà xé lá sen</strong>. Mua voucher trên <strong>Dianping</strong> giảm thêm ~120k/bữa. Chi nhánh Long Đỉnh đẹp, book được bàn trên thuyền. Vị không quá Trung Quốc, ít dầu mỡ (nhưng ít rau)</td><td>4 người <strong>246 tệ</strong></td><td><a href="https://www.threads.com/@alextuan.1202/post/DgVN7bXj0K_" target="_blank" rel="noopener">@alextuan.1202</a> + replies (@meimeihihi11, @callmecat.912, @whitedogabouttosnap, @itsjasonnguyen, @_oct.16th_)</td></tr><tr><td><strong>影西湖</strong> (in77)</td><td>&quot;Nhất định phải ăn&quot;</td><td>—</td><td>@thisismngd (reply)</td></tr><tr><td><strong>Bailan Roll</strong> (in77)</td><td>Bánh kem trà — nhẹ, kem thơm trà dịu, như tan trong miệng</td><td>—</td><td>@tnguyyen_ (reply)</td></tr><tr><td><strong>Panfangchun</strong></td><td>Đồ ăn sáng rất rẻ mà ngon</td><td>Rẻ</td><td>@whitedogabouttosnap (reply)</td></tr><tr><td><strong>Xinbailu</strong> (West Lake Intime Branch)</td><td>Trong TTTM, đợi bàn 10–15'; có chương trình quét mã đăng bài tặng tráng miệng; pudding hơi ngấy, món khác ngon. Một reply khác thấy &quot;bình thường&quot;</td><td>—</td><td><a href="https://www.threads.com/@flavourofthesouth/post/DO8jxzujyFe" target="_blank" rel="noopener">@flavourofthesouth</a>, @whitedogabouttosnap</td></tr><tr><td><strong>齐心老弄堂面馆</strong> (湖滨店)</td><td>Trong list tổng hợp</td><td>—</td><td>@huyyfam (reply)</td></tr><tr><td><strong>大酒·烧鸟·居酒屋·Bistro</strong> (百年历史老街国货路店)</td><td>Trong list tổng hợp</td><td>—</td><td>@huyyfam</td></tr><tr><td><strong>八合里潮汕鲜牛肉火锅</strong> (杭州湖滨 in77 E区)</td><td>Lẩu bò Triều Châu</td><td>—</td><td>@huyyfam</td></tr><tr><td><strong>Bao's pastry</strong> (bánh ngọt), <strong>Xinzhouji</strong></td><td>Trong list tổng hợp</td><td>—</td><td>@huyyfam</td></tr><tr><td><strong>大油边</strong></td><td>烤串 — &quot;杭州数一数二&quot;, dù quán vỉa hè &quot;环境很屌丝&quot;</td><td>—</td><td><a href="https://www.threads.com/@shinyuuynis/post/DhAlaLJHs3z" target="_blank" rel="noopener">@shinyuuynis</a></td></tr><tr><td><strong>Đông Pha thịt (东坡肉)</strong></td><td>Món nổi tiếng Hàng Châu — thịt kho chậm lửa, ít nước; bài blog có guide ăn uống Hàng Châu</td><td>—</td><td><a href="https://www.threads.com/@greatwideopen.blog/post/Dg-4fdAjNeK" target="_blank" rel="noopener">@greatwideopen.blog</a></td></tr><tr><td><strong>China National Tea Museum</strong> (Shuangfeng branch, 88 Longjing Road)</td><td>Trưng bày Longjing Tây Hồ + thử trà</td><td>—</td><td>@eugenbeg (reply)</td></tr><tr><td>Quán gần cf nổi tiếng Tây Hồ (view Tây Hồ)</td><td>Cần đi 3–4 người, vừa ăn vừa nghe đàn</td><td>—</td><td>@tramm.29 (reply)</td></tr><tr><td><strong>Bữa sáng local kiểu Michelin</strong> (quẩy + sữa đậu nành)</td><td>7/10; quẩy ngon như Hà Nội, sữa đậu nành ổn, nhưng hơi nhiều dầu mỡ; quán có cả chi nhánh Thượng Hải. Địa chỉ: <strong>Số 96, ngõ Daomao, phố Chaoming</strong> (Hàng Châu)</td><td>Rẻ</td><td><a href="https://www.threads.com/@graciebymyway/post/Df_ogvwOnFO" target="_blank" rel="noopener">@graciebymyway</a></td></tr></tbody>
+</table></div>
+<h3>Tránh</h3>
+<ul>
+<li><strong>Grandma</strong> — <code>@meimeihihi11</code>: &quot;gọi món nào cũng thấy dở, gà vừa nhạt vừa bở, đừng ăn mất thời gian&quot;; <code>@itsjasonnguyen</code>: &quot;có món ngon có món rất ẹ, không recommend lắm&quot;.</li>
+</ul>
+<h3>Mẹo Hàng Châu</h3>
+<ul>
+<li>Mua voucher <strong>Dianping</strong> trước khi ăn ở Green Tea để giảm ~120k/bữa (<code>@meimeihihi11</code>).</li>
+<li>Ăn sáng kiểu local (quẩy, sữa đậu nành) ở ngõ Daomao — rẻ, đông dân địa phương.</li>
+</ul>
+<h2 id="sec-4">Tô Châu</h2>
+
+<section class="gallery">
+  <div class="gallery-title">Ảnh từ bài Threads nguồn <span>bấm vào ảnh để mở bài gốc</span></div>
+  <div class="gallery-grid">
+      <a class="card" href="https://www.threads.com/@chinanext_1402/post/DaIw88pCTzn" target="_blank" rel="noopener">
+        <div class="card-img"><img loading="lazy" src="assets/food/food-suzhou.jpg" alt="蟹东家 / 稻山村 — Bình Giang lộ"></div>
+        <div class="card-cap"><strong>蟹东家 / 稻山村 — Bình Giang lộ</strong><span>@chinanext_1402</span></div>
+      </a>
+  </div>
+</section>
+
+<div class="table-wrap"><table>
+<thead><tr><th>Quán</th><th>Vị trí &amp; ghi chú</th><th>Nguồn</th></tr></thead>
+<tbody><tr><td><strong>蟹东家</strong></td><td>Bình Giang lộ — có <strong>biểu diễn bình đàn</strong> lúc 12h / 2h</td><td><a href="https://www.threads.com/@chinanext_1402/post/DaIw88pCTzn" target="_blank" rel="noopener">@chinanext_1402</a></td></tr><tr><td><strong>稻山村 (平江路店)</strong></td><td>Bình Giang lộ — cùng cụm, có biểu diễn bình đàn 12h / 2h; từ đây đi bộ ra phố Phượng Hoàng</td><td>@chinanext_1402</td></tr><tr><td><strong>List quán ngon rẻ</strong> của <code>@wesleetr</code></td><td>10/10, giá hợp lý, đáng tiền; <strong>tên quán + địa chỉ tiếng Trung nằm trong ảnh/bình luận</strong> → copy sang Baidu Maps / Dianping. KS của tác giả ở phố Phượng Hoàng gần Bình Giang lộ nên đi bộ tới được</td><td><a href="https://www.threads.com/@wesleetr/post/DAAoXhyMeae" target="_blank" rel="noopener">@wesleetr</a></td></tr><tr><td><strong>Trà sữa ống tre</strong></td><td>&quot;Đắt mà uống dở ẹc&quot; — chỉ để check-in</td><td>@chinanext_1402</td></tr></tbody>
+</table></div>
+<ul>
+<li>Khu vực ăn uống: quanh <strong>Bình Giang lộ</strong> và <strong>phố Phượng Hoàng</strong>; đi bộ được giữa các điểm.</li>
+<li><strong>Chuyết Chính Viên</strong> (vườn cổ nổi bật nhất Tô Châu) — đi kèm ẩm thực địa phương cùng cụm.</li>
+<li>Run search ZH cho Tô Châu (<code>苏州 美食</code>, <code>苏州 平江路 美食</code>) <strong>không thêm được quán nào mới</strong> — Threads ZH trả về quán Đài Loan/Hakka (Sài Gòn/Hakka), nên nguồn VI + list trong ảnh của <code>@wesleetr</code> là chính.</li>
+</ul>
+<h2 id="sec-5">Ô Trấn</h2>
+
+<section class="gallery">
+  <div class="gallery-title">Ảnh từ bài Threads nguồn <span>bấm vào ảnh để mở bài gốc</span></div>
+  <div class="gallery-grid">
+      <a class="card" href="https://www.threads.com/@meom.imon/post/DZY47bnHTo3" target="_blank" rel="noopener">
+        <div class="card-img"><img loading="lazy" src="assets/food/food-wuzhen.jpg" alt="Review ăn Ô Trấn"></div>
+        <div class="card-cap"><strong>Review ăn Ô Trấn</strong><span>@meom.imon</span></div>
+      </a>
+  </div>
+</section>
+
+<div class="table-wrap"><table>
+<thead><tr><th>Món / địa điểm</th><th>Data</th><th>Nguồn</th></tr></thead>
+<tbody><tr><td><strong>早茶客</strong></td><td>Bữa sáng chọn món trong khu景区 — <strong>30 tệ/người</strong>, ăn rất no, phải đặt sớm; <strong>chỉ khách ở lại trong khu景区 mới được vào</strong></td><td>@azu58790</td></tr><tr><td><strong>Bữa sáng tại homestay trong trấn</strong></td><td>Chủ home mời tào phớ, đưa menu cho chọn món + giờ ăn; đồ ăn dễ ăn, &quot;siêu to siêu nhiều&quot;; xe chở hành lý ra khi trả phòng</td><td><a href="https://www.threads.com/@ngyenphuongg/post/DHxw7bfhXuJ" target="_blank" rel="noopener">@ngyenphuongg</a></td></tr><tr><td><strong>Chợ sáng</strong></td><td>Dậy sớm đi chợ sáng trong trấn rất đông vui, y như cảnh phim cổ trang TQ</td><td>@ngyenphuongg; <a href="https://www.threads.com/@aisim9198/post/Dfi3RgGGbts" target="_blank" rel="noopener">@aisim9198</a></td></tr><tr><td><strong>Ẩm thực khu景区 (gián tiếp)</strong></td><td>Nhắc &quot;江南菜系, 苏式糕点&quot; nhưng là bài bán tour, không có tên quán</td><td><a href="https://www.threads.com/@chinalvxing/post/Dg1J288jcLd" target="_blank" rel="noopener">@chinalvxing</a></td></tr><tr><td><strong>Danh sách đầy đủ</strong></td><td>Nằm trong <strong>ảnh carousel</strong> của <code>@minhaaaaaaya</code> (&quot;1 tuần Thượng Hải–Ô Trấn đã ăn những gì&quot;) và <code>@meom.imon</code> (review Ô Trấn) — text caption không có tên quán</td><td><code>.threads/research/</code> run VI</td></tr></tbody>
+</table></div>
+<h3>Mẹo ăn Ô Trấn</h3>
+<ul>
+<li>Muốn ăn <strong>早茶客</strong>: phải ngủ lại <strong>trong khu景区</strong> và đặt trước (<code>@azu58790</code>).</li>
+<li>Không có tên quán cụ thể trong text Threads — cần mở trực tiếp permalink xem ảnh, hoặc tra thêm Dianping/Xiaohongshu khi tới nơi.</li>
+</ul>
+<h2 id="sec-6">Phương pháp &amp; giới hạn dữ liệu</h2>
+<ul>
+<li>Nguồn: các run <code>threads research run</code> (cookie search + replies) với 4 thành phố, ngôn ngữ VI + EN + ZH, cùng thử nghiệm probe query:<ul>
+<li><strong>CJK địa danh hẹp</strong>: query ngắn 2–4 chữ (<code>乌镇住宿</code>, <code>乌镇 攻略</code>) thắng query dài; <code>美食</code>/<code>餐厅</code> quá generic → trả về quán Đài Loan hoặc 0 hit.</li></ul></li>
+<li><strong>Tên món</strong> (<code>早茶客</code>, <code>红烧羊肉</code>) bắt được bài đúng chỗ hơn từ generic.</li></ul></li>
+<li>Khi mọi query chỉ trả <strong>≤ 4 items</strong> → index mỏng: tăng số query, đừng tăng <code>searchLimit</code>.</li></ul></li>
+<li><strong>Search API cắt text ~500 ký tự</strong> và không đọc được ảnh → nhiều list quán (đặc biệt Tô Châu, Ô Trấn) nằm trong ảnh.</li>
+<li><strong>Ngôn ngữ = phân khúc khác nhau</strong>: VI (khách Việt tự túc, review dài có ảnh), EN (expat/SEA — quán bình dân, giờ mở cửa, mốc Amap), ZH (dân địa phương + TW — tên quán chính xác, so sánh giá, gợi ý Dianping).</li>
+<li>Giá có thể thay đổi theo thời điểm; các mức giá là con số người review nêu.</li>
+</ul>
+<h2 id="sec-7">Nguồn dữ liệu</h2>
+<ul>
+<li>Artifacts: <code>.threads/research/quan-an-*</code>, <code>.threads/research/dac-san-an-uong-o-tran-*</code>, <code>.threads/research/food-en-*</code>, <code>.threads/research/u_7f8e-*</code> (ăn ZH), <code>.threads/research/u_82cf-*</code> (Tô Châu/Ô Trấn ZH); crawl VI: <code>.threads/crawl-2026-12-15/</code>.</li>
+</ul>
+</main>
+<footer class="wrap">
+  Nguồn ảnh: ảnh cover các bài Threads được trích dẫn trong báo cáo, lưu tại <code>reports/assets/</code>. Bấm vào từng ảnh để mở bài gốc.
+</footer>
+</body>
+</html>

@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Món ăn vặt &amp; quán ăn vặt: Thượng Hải – Hàng Châu – Tô Châu – Ô Trấn</title>
+<style>
+:root {
+  --bg: #f7f5f0;
+  --surface: #ffffff;
+  --ink: #1c1917;
+  --muted: #6b645c;
+  --line: #e3ddd3;
+  --accent: #0f766e;
+  --accent-soft: #0f766e14;
+  --radius: 14px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141210;
+    --surface: #1d1a17;
+    --ink: #f1ede6;
+    --muted: #a39b8f;
+    --line: #332e28;
+    --accent-soft: #ffffff10;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 1060px; margin: 0 auto; padding: 0 20px; }
+header.hero {
+  background: linear-gradient(135deg, var(--accent), color-mix(in srgb, var(--accent) 55%, #111));
+  color: #fff;
+  padding: 44px 0 34px;
+}
+header.hero .eyebrow { margin: 0 0 10px; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; opacity: .85; }
+header.hero h1 { margin: 0; font-size: clamp(26px, 4vw, 38px); line-height: 1.2; font-weight: 800; letter-spacing: -0.01em; }
+header.hero .sub { margin: 12px 0 0; font-size: 14px; opacity: .9; max-width: 720px; }
+nav.toc {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  padding: 16px 20px; margin: 0 auto;
+  position: sticky; top: 0; z-index: 10;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+  max-width: 100%;
+}
+nav.toc a {
+  font-size: 13px; font-weight: 600; text-decoration: none;
+  color: var(--ink); background: var(--surface);
+  border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px;
+  transition: border-color .15s, color .15s;
+}
+nav.toc a:hover { border-color: var(--accent); color: var(--accent); }
+main { padding: 8px 20px 56px; }
+h2 { font-size: 24px; margin: 42px 0 14px; padding-bottom: 8px; border-bottom: 2px solid var(--accent); letter-spacing: -0.01em; }
+h3 { font-size: 19px; margin: 28px 0 10px; color: var(--accent); }
+p { margin: 10px 0; }
+a { color: var(--accent); }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 85%; background: var(--accent-soft); padding: 1px 5px; border-radius: 5px; }
+blockquote {
+  margin: 14px 0; padding: 12px 16px; background: var(--surface);
+  border-left: 4px solid var(--accent); border-radius: 0 10px 10px 0;
+  font-size: 14.5px; color: var(--muted);
+}
+blockquote p { margin: 4px 0; }
+.callout {
+  margin: 18px 0; padding: 14px 16px; border-radius: 12px;
+  background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent);
+  font-size: 14.5px;
+}
+.callout.warning { border-left-color: #d97706; }
+.callout-title { font-weight: 700; margin-bottom: 4px; }
+.callout p { margin: 0; color: var(--muted); }
+.callout li { color: var(--muted); }
+ul, ol { padding-left: 22px; margin: 10px 0; }
+li { margin: 4px 0; }
+.table-wrap { overflow-x: auto; margin: 14px 0 22px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 620px; }
+th { text-align: left; padding: 11px 12px; background: var(--accent-soft); font-size: 12.5px; letter-spacing: .03em; text-transform: uppercase; white-space: nowrap; }
+td { padding: 10px 12px; border-top: 1px solid var(--line); vertical-align: top; }
+tbody tr:nth-child(even) { background: color-mix(in srgb, var(--accent) 3%, transparent); }
+td code { white-space: normal; }
+.gallery { margin: 18px 0 8px; }
+.gallery-title { display: flex; align-items: baseline; gap: 10px; font-weight: 700; font-size: 14.5px; margin-bottom: 10px; }
+.gallery-title span { font-weight: 400; color: var(--muted); font-size: 12.5px; }
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px; }
+.card {
+  display: flex; flex-direction: column; text-decoration: none; color: inherit;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(0,0,0,.12); border-color: var(--accent); }
+.card-img { aspect-ratio: 4 / 3; background: #e9e5dd; overflow: hidden; }
+.card-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .35s ease; }
+.card:hover .card-img img { transform: scale(1.05); }
+.card-cap { padding: 10px 12px 12px; font-size: 13px; line-height: 1.4; }
+.card-cap strong { display: block; font-weight: 600; }
+.card-cap span { display: block; margin-top: 3px; font-size: 12px; color: var(--muted); }
+footer { border-top: 1px solid var(--line); padding: 20px 20px 40px; color: var(--muted); font-size: 13px; }
+@media (max-width: 640px) {
+  header.hero { padding: 30px 0 24px; }
+  h2 { font-size: 21px; }
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .card-cap { font-size: 12px; padding: 8px 9px 10px; }
+  nav.toc { position: static; }
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Threads Market Research · 17/12/2026</p>
+    <h1>Món ăn vặt &amp; quán ăn vặt: Thượng Hải – Hàng Châu – Tô Châu – Ô Trấn</h1>
+    <p class="sub">Tổng hợp từ Threads (VI · EN · ZH) + website du lịch &amp; TripAdvisor/Ctrip · ảnh lưu cục bộ · <a href="index.html" style="color:#fff;font-weight:700">Mở dạng miniapp →</a></p>
+  </div>
+</header>
+<nav class="toc"><a href="#sec-1">TL;DR</a><a href="#sec-2">Thượng Hải</a><a href="#sec-3">Hàng Châu</a><a href="#sec-4">Tô Châu</a><a href="#sec-5">Ô Trấn</a><a href="#sec-6">Gợi ý lộ trình ăn vặt (đi bộ)</a><a href="#sec-7">Phương pháp &amp; giới hạn dữ liệu</a><a href="#sec-8">Nguồn dữ liệu</a></nav>
+<main class="wrap">
+<blockquote><p>Nguồn: Threads (VI + EN + ZH), thu thập 2026-12-17 · Bổ sung: website du lịch chính thống (上海市文旅局, 乌镇旅游, 杭州网, 苏州文广旅局), TripAdvisor, Ctrip/Trip.com, báo địa phương</p><p>Quy đổi tham khảo: 1 tệ ≈ 3.500 VND</p></blockquote>
+<h2 id="sec-1">TL;DR</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Thành phố</th><th>Món / quán nổi bật nhất</th><th>Mức giá</th><th>Ghi chú</th></tr></thead>
+<tbody>
+<tr><td><strong>Thượng Hải</strong></td><td><strong>生煎</strong> (大壶春, 小杨生煎, 东泰祥, 萝春阁, 舒蔡记), <strong>小笼/汤包</strong> (佳家汤包, 莱莱小笼, 南翔馒头店, 屋有鲜), <strong>鲜肉月饼</strong> (光明邨), <strong>蝴蝶酥</strong> (国际饭店 / 老香斋), <strong>沈大成</strong> (糕团), <strong>鲜得来</strong> (排骨年糕), <strong>味香斋</strong> (麻酱拌面)</td><td>生煎 <strong>9–13 tệ/4 cái</strong> · 大壶春 三拼 <strong>22 tệ/phần</strong> · 莱莱纯蟹粉小笼 <strong>86 tệ/4 cái</strong></td><td>Ưu tiên khu 黄河路 – 南京东路 – 云南南路 (đi bộ được)</td></tr>
+<tr><td><strong>Hàng Châu</strong></td><td><strong>葱包桧</strong> (孙奶奶 中山南路391号, 吴阿姨 sát bên), <strong>定胜糕</strong> (蒋顺发, 河坊街), <strong>新丰小吃</strong> (虾肉小笼 12 tệ/8 cái), <strong>知味观</strong>, <strong>游埠豆浆</strong>, <strong>吴山烤禽</strong>, <strong>王日顺号</strong> (烧饼), <strong>泮芳春</strong> (煎饺)</td><td>葱包桧 <strong>3–10 tệ/cái</strong> · 新丰 ~18 tệ/người · 蒋顺发 ~7–8 tệ/người</td><td>Ăn sáng ở 新丰 (5:00–20:30) rồi đi bộ ra 河坊街 / 中山南路</td></tr>
+<tr><td><strong>Tô Châu</strong></td><td><strong>哑巴生煎</strong> (温家岸12号), <strong>荣阳楼</strong> (油氽团子 4 tệ), <strong>潘玉麟糖粥摊</strong> (皮市街, trưa), <strong>黄天源</strong> (糕团), <strong>采芝斋</strong> (kẹo), <strong>梅月轩</strong> (梅花糕/海棠糕), <strong>鸡脚旮旯</strong> (chân gà hầm), <strong>蟹壳黄</strong></td><td>哑巴生煎 ~24 tệ/người · 油氽团子 4 tệ/cái · 黄天源 ~32 tệ/người</td><td>Cụm 观前街 (黄天源 + 采芝斋) đi bộ từ 平江路 / 温家岸</td></tr>
+<tr><td><strong>Ô Trấn</strong></td><td><strong>定胜糕</strong> (锦记糕点铺), <strong>萝卜丝饼</strong> (滋啦啦油煎铺), <strong>桥里桥烧饼</strong>, <strong>杂巷弄包子铺</strong>, <strong>吴妈馄饨</strong>, <strong>姑嫂饼</strong>, <strong>通济酱肉粽</strong>, <strong>书生羊肉面</strong>, <strong>早茶客</strong></td><td>定胜糕 <strong>3 tệ</strong> ·萝卜丝饼 <strong>3 tệ</strong> · 桥里桥烧饼 <strong>5 tệ</strong> · 酱肉粽 <strong>12 tệ</strong> · 早茶客 30 tệ/người</td><td>Tất cả trong khu Tây Sách (西栅) — giá niêm yết thống nhất theo khu</td></tr>
+</tbody></table></div>
+<aside class="callout warning"><div class="callout-title">3 điều cần biết trước khi đi ăn vặt</div><ul>
+<li><strong>Ô Trấn</strong>: giá chính thức trong bài &quot;乌镇味道&quot; của khu: 定胜糕 3 tệ/个, 萝卜丝饼 3 tệ/个, 桥里桥烧饼 5 tệ/个, 通济酱肉粽 12 tệ/个 (bài có thể cập nhật theo mùa — hỏi tại quầy).</li>
+<li><strong>Thượng Hải – 大壶春</strong>: bài Threads 2026 ghi <strong>四川中路136号</strong>, nhưng TripAdvisor đánh dấu chi nhánh này <strong>&quot;đã đóng&quot;</strong>; chi nhánh <strong>云南南路 89号</strong> vẫn có review (4.1/5). Kiểm tra trước khi đi; nếu đóng thì đi 云南南路.</li>
+<li><strong>Hàng Châu – 葱包桧</strong>: 孙奶奶 bán bản &quot;có 素烧鹅&quot; giá <strong>10 tệ/cặp</strong>, nhiều dân địa phương cho là &quot;không truyền thống&quot; và đắt; quầy truyền thống (chỉ dầu chá quẩy) ở <strong>大马弄 / 后市街 / 学士路</strong> giá <strong>3–5 tệ</strong>.</li>
+</ul></aside>
+<h2 id="sec-2">Thượng Hải</h2>
+<section class="gallery">
+  <div class="gallery-title">Ảnh món &amp; quán nguồn <span>bấm vào thẻ Threads để mở bài gốc</span></div>
+  <div class="gallery-grid">
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/sh-dahuchun.jpg" alt="大壶春 — 生煎"></div>
+        <div class="card-cap"><strong>大壶春 — 生煎</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/sh-shengjian.jpg" alt="生煎 — 小杨生煎"></div>
+        <div class="card-cap"><strong>生煎 — 小杨生煎</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/sh-shengjian-pan.jpg" alt="生煎 trong chảo"></div>
+        <div class="card-cap"><strong>生煎 trong chảo</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/sh-jiajia.jpg" alt="佳家汤包"></div>
+        <div class="card-cap"><strong>佳家汤包 — 黄河路</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/sh-jiajia-xiaolong.webp" alt="小笼 佳家汤包"></div>
+        <div class="card-cap"><strong>小笼 佳家汤包</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/sh-nanxiang.webp" alt="南翔馒头店"></div>
+        <div class="card-cap"><strong>南翔馒头店 — 豫园</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/sh-palmier.jpg" alt="蝴蝶酥"></div>
+        <div class="card-cap"><strong>蝴蝶酥 — 国际饭店</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/sh-pork-mooncake.jpg" alt="鲜肉月饼"></div>
+        <div class="card-cap"><strong>鲜肉月饼 — 光明邨</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/sh-shendacheng.jpg" alt="沈大成 糕团"></div>
+        <div class="card-cap"><strong>沈大成 — 糕团</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/sh-xiandelai.jpg" alt="鲜得来 排骨年糕"></div>
+        <div class="card-cap"><strong>鲜得来 — 排骨年糕</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <a class="card" href="https://www.threads.com/@savvysave_/post/DfzUWT0FQLN" target="_blank" rel="noopener">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/t-DfzUWT0FQLN.jpg" alt="Threads 上海小笼包必吃榜"></div>
+        <div class="card-cap"><strong>小笼包必吃榜 10 家</strong><span>@savvysave_</span></div>
+      </a>
+      <a class="card" href="https://www.threads.com/@jessica1001_/post/DfUQjY3HzSa" target="_blank" rel="noopener">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/t-DfUQjY3HzSa.jpg" alt="Threads 生煎包特輯評比"></div>
+        <div class="card-cap"><strong>生煎包特輯評比</strong><span>@jessica1001_</span></div>
+      </a>
+      <a class="card" href="https://www.threads.com/@lilian740701/post/DIG3-V8zqyM" target="_blank" rel="noopener">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/t-DIG3-V8zqyM.webp" alt="Threads 蝴蝶酥"></div>
+        <div class="card-cap"><strong>蝴蝶酥 — 第一食品 老香斋</strong><span>@lilian740701</span></div>
+      </a>
+      <a class="card" href="https://www.threads.com/@olivia_food_blog/post/DdWaL_sk37E" target="_blank" rel="noopener">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/t-DdWaL_sk37E.jpg" alt="Threads 东泰祥生煎包"></div>
+        <div class="card-cap"><strong>东泰祥生煎包 (必比登)</strong><span>@olivia_food_blog</span></div>
+      </a>
+      <a class="card" href="https://www.threads.com/@kimi.gua1997/post/DRtMRPLD76W" target="_blank" rel="noopener">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/t-DRtMRPLD76W.jpg" alt="Threads 9 quán Thượng Hải"></div>
+        <div class="card-cap"><strong>9 quán Thượng Hải</strong><span>@kimi.gua1997</span></div>
+      </a>
+  </div>
+</section>
+<h3>Ăn gì</h3>
+<div class="table-wrap"><table>
+<thead><tr><th>Món</th><th>Quán / địa chỉ</th><th>Giá</th><th>Ghi chú</th></tr></thead>
+<tbody>
+<tr><td><strong>生煎包</strong> (bánh bao chiên) — style không nước dùng</td><td><strong>大壶春</strong> — 四川中路136号 (⚠️ TripAdvisor ghi đã đóng) / <strong>云南南路 89号</strong></td><td>鲜肉生煎 <strong>11 tệ/4 cái</strong> (Threads, 4/2026)</td><td>Vỏ bột lên men dày, ít dầu, nhân thịt nhiều; giờ theo 上海市文旅局: 07:30–19:30; TripAdvisor 4.1/5 (chi nhánh 云南南路)</td></tr>
+<tr><td><strong>生煎</strong> — style có nước dùng</td><td><strong>小杨生煎</strong> — 黄河路97号 (flagship)</td><td><strong>13 tệ/4 cái</strong> (menu 12/2025)</td><td>Threads: gọi 生煎 + <strong>干拌面</strong> + <strong>牛肉汤</strong>; reply &quot;小楊 給過&quot; (ổn), dân địa phương thích 佳家汤包 hơn</td></tr>
+<tr><td><strong>生煎</strong></td><td><strong>东泰祥生煎馆</strong> — 重庆北路188号</td><td><strong>13 tệ/4 cái</strong> (9/2026)</td><td>Trong list 6 quán của <code>@savvysave_</code></td></tr>
+<tr><td><strong>生煎</strong></td><td><strong>萝春阁</strong> — 浙江中路425号</td><td><strong>9 tệ/4 cái</strong> (4/2026)</td><td>Rẻ nhất trong list 6 quán</td></tr>
+<tr><td><strong>生煎</strong></td><td><strong>舒蔡记生煎菜饭</strong> — 浙江中路120号</td><td><strong>10 tệ/4 cái</strong> (4/2026)</td><td>Kèm 菜饭 (cơm rau)</td></tr>
+<tr><td><strong>生煎</strong></td><td><strong>老正和生煎</strong> — 四川南路11号</td><td>11 tệ/4 cái</td><td>⚠️ Reply <code>@bowen_d_roxas</code>: &quot;mở chưa được 10 năm, vị rất thường&quot; — cân nhắc bỏ qua</td></tr>
+<tr><td><strong>小笼/汤包</strong></td><td><strong>佳家汤包</strong> — 黄河路127号</td><td>Theo giỏ (kiểm tra menu)</td><td>30+ năm, nổi tiếng <strong>蟹粉汤包</strong>; vỏ mỏng, nước dùng trong; dân địa phương ăn kèm <strong>鸡鸭血汤</strong>. Giờ: 07:30–20:30. TripAdvisor d1015824</td></tr>
+<tr><td><strong>小笼</strong></td><td><strong>南翔馒头店</strong> — 豫园路85号 (豫园)</td><td>Theo giỏ</td><td>Quán lâu đời ở khu du lịch 豫园; đông, giá cao hơn mặt bằng chung. TripAdvisor d1024911</td></tr>
+<tr><td><strong>小笼</strong></td><td><strong>莱莱小笼</strong> — quận 黄浦 (theo <code>@savvysave_</code>)</td><td>纯蟹粉小笼 <strong>86 tệ/4 cái</strong> (Threads, <code>@fceatfoods</code>)</td><td>必比登 (Bib Gourmand); <code>@jessica1001_</code> chấm &quot;No.1&quot;; <code>@nikohuangisme</code> gọi &quot;蟹粉汤包&quot;; <code>@kimi.gua1997</code> khen 蟹粉小笼 + 鲜肉小馄饨</td></tr>
+<tr><td><strong>小笼</strong></td><td><strong>屋有鲜</strong> — (theo <code>@savvysave_</code>)</td><td>—</td><td>Michelin 1 sao, 招牌 <strong>纯蟹汤包</strong></td></tr>
+<tr><td><strong>小笼</strong></td><td><strong>曼曼汤包</strong>, <strong>麟笼坊</strong> (全家福 3 loại nhân), <strong>富春小笼</strong> (từ 1885), <strong>富麦包子·吴苑</strong>, <strong>万寿斋</strong> (山阴路, xếp hàng), <strong>上味馆南翔小笼</strong> (曹杨, 06:30–19:30)</td><td>—</td><td>Trong list 10 quán của <code>@savvysave_</code></td></tr>
+<tr><td><strong>Dồ ăn vặt khác</strong></td><td><strong>大富贵</strong> (荠菜肉包, 年糕), <strong>为民点心店</strong> (铁板锅贴), <strong>胖子煎饼</strong> (煎饼果子), <strong>老香斋</strong> (蝴蝶酥, 第一食品 南京路步行街 — bán theo cân)</td><td>—</td><td><code>@nikohuangisme</code>, <code>@lilian740701</code></td></tr>
+<tr><td><strong>鲜肉月饼</strong> (bánh trung thu nhân thịt tươi nướng)</td><td><strong>光明邨大酒家</strong> — 淮海中路588号</td><td>Bán theo hộp</td><td>Nổi tiếng xếp hàng dài (có thể 1–2 giờ, giới hạn số hộp/người vào cao điểm); vỏ bánh nướng lớp, nhân thịt mặn ngọt</td></tr>
+<tr><td><strong>蝴蝶酥</strong> (bánh bướm)</td><td><strong>国际饭店西饼屋</strong> — 黄河路28号</td><td>Bán theo hộp</td><td><code>@staf0951</code>: quà mang về số 1 (kèm 大白兔); <code>@monguemily</code>: bản ở <strong>豫园老街</strong> cũng ngon</td></tr>
+<tr><td><strong>糕团</strong> (bánh gạo nếp)</td><td><strong>沈大成</strong> — 南京东路636号</td><td>10–30 tệ/phần</td><td>Từ 1875; <strong>青团, 双酿团, 桂花条头糕, 寿桃/寿糕</strong>, 蟹粉小笼, 馄饨</td></tr>
+<tr><td><strong>排骨年糕</strong></td><td><strong>鲜得来</strong> — 云南南路 (gần ga 大世界)</td><td>~20 tệ/phần</td><td>Từ 1921; sườn heo vàng giòn + bánh gạo nếp mềm; giờ 07:00–22:00 (上海市文旅局)</td></tr>
+<tr><td><strong>麻酱拌面</strong></td><td><strong>味香斋</strong> — 雁荡路14号</td><td>人均 ~22–31 tệ</td><td>06:30–21:00; <strong>麻酱拌面 + 小牛汤</strong>, 辣肉面, 炸猪排, 排骨年糕</td></tr>
+</tbody></table></div>
+<h3>Threads nói gì — Thượng Hải</h3>
+<ul>
+<li><strong><code>@savvysave_</code></strong> — list 6 quán 生煎 kèm địa chỉ + giá (4/2026 &amp; 9/2026): 大壶春 (四川中路136号, 11 tệ/4 cái), 老正和 (四川南路11号, 11 tệ), 东泰祥 (重庆北路188号, 13 tệ), 萝春阁 (浙江中路425号, 9 tệ), 舒蔡记 (浙江中路120号, 10 tệ), 小杨生煎 (黄河路97号, 13 tệ). Reply <code>@chenziming888</code>: &quot;小楊 給過&quot;.</li>
+<li><strong><code>@you0520me</code></strong> — 小杨生煎: gọi 生煎 + <strong>干拌面</strong> + <strong>牛肉汤</strong>, cả 3 đều ngon; reply <code>@nicwayne2025</code>: &quot;佳家汤包才是本上海土著的最爱&quot;.</li>
+<li><strong><code>@xinx_0112</code></strong> — hỏi đồ ăn &amp; quà Thượng Hải; reply <code>@sevenphoto77</code>: <strong>大壶春生煎, 全启和美食生煎</strong>; <code>@staf0951</code>: quà = <strong>国际饭店蝴蝶酥 + 大白兔</strong>; <code>@monguemily</code>: <strong>蝴蝶酥 豫园老街</strong>.</li>
+<li><strong><code>@alice_in_shanghai_land</code></strong> — &quot;Bánh Bướm của <strong>Princess Su</strong>&quot; là món phải xếp hàng ở Thượng Hải.</li>
+<li><strong><code>@savvysave_</code></strong> — <a href="https://www.threads.com/@savvysave_/post/DfzUWT0FQLN" target="_blank" rel="noopener">上海｜小籠包必吃榜 10 家</a>: 屋有鲜 (米其林一星), 莱莱小笼·乔艾 (必比登), 南翔馒头店 (必比登), 佳家汤包, 曼曼汤包 (mở tới khuya), 麟笼坊, 富春小笼 (1885), 富麦包子·吴苑, 万寿斋 (山阴路), 上味馆南翔小笼 (曹杨 06:30–19:30).</li>
+<li><strong><code>@jessica1001_</code></strong> — <a href="https://www.threads.com/@jessica1001_/post/DfUQjY3HzSa" target="_blank" rel="noopener">生煎包特輯評比</a> (11/2026): 小杨生煎 4★ (&quot;皮适中刚好, 汤很多会喷&quot;), 大壶春 2★ (&quot;皮太厚, 没有汤……但虾肉鲜甜&quot;), 苏州 鑫震源 4.5★ (七里山塘, &quot;皮适中, 汤鲜, 虾超大&quot;); 小笼推 <strong>莱莱小笼</strong> (&quot;爆蟹粉鲜肉小笼包 No.1&quot;), 裕兴记大蟹黄汤包 &quot;可以pass&quot;.</li>
+<li><strong><code>@fceatfoods</code></strong> — <a href="https://www.threads.com/@fceatfoods/post/DJngdXTTecR" target="_blank" rel="noopener">上海 6 間必吃</a>: 大壶春 <strong>三拼生煎包 22 tệ/phần</strong> (鲜肉, 蟹粉鲜肉, 大虾鲜肉各 2), 莱莱小笼 纯蟹粉小笼 <strong>86 tệ/4 cái</strong>, 小杨生煎 &quot;推原味&quot;, 裕兴记蟹黄面 188 tệ/份, PAIN CHAUD 百丘 开心果泡芙.</li>
+<li><strong><code>@olivia_food_blog</code></strong> — <a href="https://www.threads.com/@olivia_food_blog/post/DdWaL_sk37E" target="_blank" rel="noopener">东泰祥生煎包 (必比登)</a>: &quot;肉蛮小块但新鲜, 咬下去没什么汤汁, 微失望; 底部煎得很酥脆, 但小杨生煎包整体比较厉害&quot;; <a href="https://www.threads.com/@olivia_food_blog/post/DdEnIEnmg4K" target="_blank" rel="noopener">小杨生煎 大虾生煎包</a>: 1 cái có 3 con tôm.</li>
+<li><strong><code>@patpat_patrick_</code></strong> — <a href="https://www.threads.com/@patpat_patrick_/post/DPO3QSAAcoM" target="_blank" rel="noopener">thread tranh luận</a>: nhiều reply chê 小杨 &quot;thịt heo hôi&quot;, người khác khen 东泰祥 (24h, ngọt hơn), 舒蔡记; một reply nói 大壶春 &quot;mỗi chi nhánh vị khác nhau, 品控 không ổn định&quot;.</li>
+<li><strong><code>@kimi.gua1997</code></strong> — <a href="https://www.threads.com/@kimi.gua1997/post/DRtMRPLD76W" target="_blank" rel="noopener">9 quán Thượng Hải</a>: 大壶春 三拼生煎, 小杨生煎 &quot;皮薄汁多&quot;, 莱莱小笼 蟹粉小笼 + 鲜肉小馄饨, 味香斋 &quot;点麻酱拌面就好&quot; (炸猪排 có mùi dầu cũ — không khuyến khích).</li>
+<li><strong><code>@lilian740701</code></strong> — <a href="https://www.threads.com/@lilian740701/post/DIG3-V8zqyM" target="_blank" rel="noopener">蝴蝶酥</a>: 第一食品 (南京路步行街) bán nhiều hãng; <strong>老香斋</strong> 蝴蝶酥 bán theo cân, vị bơ thơm giòn.</li>
+<li><strong><code>@nikohuangisme</code></strong> — <a href="https://www.threads.com/@nikohuangisme/post/C6sRcG2PO_1" target="_blank" rel="noopener">ở Thượng Hải 5 năm</a>: 大壶春 (生煎 Michelin), 大富贵 (荠菜肉包, 年糕), 莱莱小笼, 佳家汤包 (&quot;汤包天花板&quot;), 舒蔡记 (生煎), 为民点心店 (铁板锅贴), 胖子煎饼.</li>
+<li><strong><code>@azarovaleksandr2006</code></strong> — &quot;Shanghai Street Food 🥟&quot;; <strong><code>@hermansusanto13</code></strong> — xin gợi ý <strong>xiaolongbao / breakfast stalls / hole-in-the-wall noodles</strong> (bài hỏi, chưa có reply đủ).</li>
+</ul>
+<h2 id="sec-3">Hàng Châu</h2>
+<section class="gallery">
+  <div class="gallery-title">Ảnh món &amp; quán nguồn <span>bấm vào thẻ Threads để mở bài gốc</span></div>
+  <div class="gallery-grid">
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/hz-congbaohui-1.jpg" alt="葱包桧"></div>
+        <div class="card-cap"><strong>葱包桧</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/hz-congbaohui-2.jpg" alt="葱包桧"></div>
+        <div class="card-cap"><strong>葱包桧 — 中山南路</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/hz-greentour-congbaohui-1.jpg" alt="葱包桧"></div>
+        <div class="card-cap"><strong>葱包桧 (greentourasia)</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/hz-greentour-congbaohui-2.jpg" alt="葱包桧"></div>
+        <div class="card-cap"><strong>葱包桧 (greentourasia)</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/hz-greentour-dingshenggao.jpg" alt="定胜糕"></div>
+        <div class="card-cap"><strong>定胜糕</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/hz-greentour-street.png" alt="Phố ẩm thực Hàng Châu"></div>
+        <div class="card-cap"><strong>Phố ẩm thực Hàng Châu</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/hz-greentour-tiaotougao.jpg" alt="条头糕"></div>
+        <div class="card-cap"><strong>条头糕</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/hz-greentour-zhiweiguan-baozi.jpg" alt="知味观 baozi"></div>
+        <div class="card-cap"><strong>知味观 — baozi</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/hz-zhongshannan-1.jpg" alt="Phố ẩm thực 中山南路"></div>
+        <div class="card-cap"><strong>Phố ẩm thực 中山南路</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/hz-zhongshannan-2.jpg" alt="Phố ẩm thực 中山南路"></div>
+        <div class="card-cap"><strong>Phố ẩm thực 中山南路</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <a class="card" href="https://www.threads.com/@phoebelam1007/post/DGeaIcEzN2I" target="_blank" rel="noopener">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/t-DGeaIcEzN2I.jpg" alt="Threads 杭州夜市"></div>
+        <div class="card-cap"><strong>杭州 4 個出名夜市 — 武林夜市</strong><span>@phoebelam1007</span></div>
+      </a>
+      <a class="card" href="https://www.threads.com/@relax_shih/post/DbpWVsFktzd" target="_blank" rel="noopener">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/t-DbpWVsFktzd.webp" alt="Threads 游埠豆浆"></div>
+        <div class="card-cap"><strong>游埠豆浆 + 韭菜盒子</strong><span>@relax_shih</span></div>
+      </a>
+  </div>
+</section>
+<h3>Ăn gì</h3>
+<div class="table-wrap"><table>
+<thead><tr><th>Món</th><th>Quán / địa chỉ</th><th>Giá</th><th>Ghi chú</th></tr></thead>
+<tbody>
+<tr><td><strong>葱包桧</strong> (bánh cuộn hành + dầu chá quẩy)</td><td><strong>孙奶奶葱包桧</strong> — 中山南路391号</td><td><strong>10 tệ/cặp</strong> (bản có 素烧鹅)</td><td>Nổi tiếng nhất; theo 杭州网: thêm 素烧鹅 là biến tấu &quot;không truyền thống&quot;, giá đắt; dân địa phương khuyên ăn quầy truyền thống</td></tr>
+<tr><td><strong>葱包桧</strong></td><td><strong>吴阿姨葱包桧</strong> — sát bên 孙奶奶, 中山南路 (đoạn 鼓楼 – 南宋御街)</td><td>Tương đương</td><td>2026-07: hai quầy &quot;đấu biển&quot; đều ghi &quot;đã lên CCTV&quot; (杭州网)</td></tr>
+<tr><td><strong>葱包桧</strong> truyền thống</td><td><strong>大马弄 / 后市街 / 学士路劝业里</strong></td><td><strong>3–5 tệ/cái</strong></td><td>叶阿姨 (后市街44号对面, 3 tệ, 6:00–19:30), 阿胖 (学士路劝业里弄堂口, 5 tệ), 王老大 (流水苑51幢, 3 tệ)</td></tr>
+<tr><td><strong>定胜糕</strong></td><td><strong>蒋顺发定胜糕</strong> — 河坊街 (đầu phố, gần 吴山广场)</td><td>人均 <strong>~7–8 tệ</strong> (Dianping/点评)</td><td>定胜糕 nhân đậu đỏ, 咸定胜糕, 糖桂花定胜糕, 梅花糕, 荷花糕, 麻糍</td></tr>
+<tr><td><strong>小笼 + đồ ăn sáng</strong></td><td><strong>新丰小吃 (庆春路)</strong> — 庆春路209号 天阳明珠商业中心 1–2F</td><td>虾肉小笼 <strong>12 tệ/8 cái</strong>, 牛肉粉丝 <strong>5 tệ</strong>; 人均 ~18 tệ</td><td>05:00–20:30 (Ctrip), từ 1958; gọi 蟹粉小笼, 鸭血汤, 赤豆汤, 糖糕; rất đông dân địa phương buổi sáng</td></tr>
+<tr><td><strong>Món ăn vặt kiểu Hàng</strong></td><td><strong>知味观 (湖滨总店)</strong> — 仁和路83号</td><td>人均 ~84 tệ (bữa đầy đủ, Ctrip)</td><td>10:30–21:00; gọi lẻ: <strong>虾肉小笼, 素烧鹅, 猫耳朵, 片儿川, 桂花糖藕</strong></td></tr>
+<tr><td><strong>Sữa đậu nành + quẩy + bánh nướng</strong></td><td><strong>游埠豆浆</strong> — 湖墅南路488号</td><td>Rẻ (~14 tệ/người)</td><td>Mở từ 5:00; bộ <strong>烧饼 + 油条 + 豆浆</strong>, cửa hàng từ 1992 (杭州网 2025-02-28)</td></tr>
+<tr><td><strong>Gà quay</strong></td><td><strong>吴山烤禽</strong> — 吴山路62号</td><td>~22 tệ/người</td><td>07:00–18:00; 吴山烤鸡 — mua mang đi</td></tr>
+<tr><td><strong>烧饼 + bao</strong></td><td><strong>王日顺号烧饼包子</strong> — 中山南路418号</td><td>烧饼 ~3 tệ; 人均 ~16 tệ</td><td>Từ 1881; trên phố ẩm thực 中山南路 (杭州网 2026-07)</td></tr>
+<tr><td><strong>煎饺</strong></td><td><strong>泮芳春煎饺</strong> — 中山南路</td><td>Rẻ</td><td>Được nhắc cùng 王日顺号 &amp; 游埠豆浆 trên 中山南路 (杭州网 2026-07-09)</td></tr>
+</tbody></table></div>
+<h3>Threads nói gì — Hàng Châu</h3>
+<ul>
+<li><strong><code>@shadezriest</code></strong> — &quot;HANGZHOU STREET FOOD EGG ROLL LOOK-ALIKE HITS HARD 🥞&quot;: bánh mỏng cuộn trứng, hành lá, sốt mặn, nướng trên chảo rồi cuộn lại — chính là kiểu <strong>葱包桧 / 鸡蛋饼 cuộn</strong> ăn trên đường.</li>
+<li><strong><code>@alextuan.1202</code></strong> — &quot;Chuyến đi Hàng Châu... review quán nào cũng ngon, giá cả phải chăng&quot; (thread tổng hợp quán ăn, nhiều reply gợi ý thêm); <strong><code>@flavourofthesouth</code></strong> — list 7 quán/cafe đã ghé ở Hàng Châu.</li>
+<li><strong><code>@phoebelam1007</code></strong> — <a href="https://www.threads.com/@phoebelam1007/post/DGeaIcEzN2I" target="_blank" rel="noopener">杭州 4 個出名夜市</a>: <strong>武林夜市</strong> — 周一至周五 17:00–23:00, 周六日 14:00–23:00; 拱墅区 凤起路地铁站 E口步行 320m; ~200 摊位; món đáng thử: <strong>潘老板炸鸡, 大肠包小肠, 葱包烩, 伟伟冰酒酿, 杭三姐妹, 金猪</strong>.</li>
+<li><strong><code>@relax_shih</code></strong> — <a href="https://www.threads.com/@relax_shih/post/DbpWVsFktzd" target="_blank" rel="noopener">游埠豆浆</a>: <strong>冰豆浆</strong> thơm mịn + <strong>韭菜盒子</strong> chiên vàng giòn; ngồi ghế nhỏ ngoài cửa hàng ăn sáng kiểu local.</li>
+</ul>
+<h2 id="sec-4">Tô Châu</h2>
+<section class="gallery">
+  <div class="gallery-title">Ảnh món &amp; quán nguồn <span>bấm vào thẻ Threads để mở bài gốc</span></div>
+  <div class="gallery-grid">
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/sz-yaba-shengjian.jpg" alt="哑巴生煎"></div>
+        <div class="card-cap"><strong>哑巴生煎 — 温家岸12号</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/sz-rongyanglou.jpg" alt="荣阳楼"></div>
+        <div class="card-cap"><strong>荣阳楼 — 山塘街329号</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/sz-youtuanzi.jpg" alt="油氽团子"></div>
+        <div class="card-cap"><strong>油氽团子</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/sz-tangzhou.jpg" alt="潘玉麟糖粥"></div>
+        <div class="card-cap"><strong>潘玉麟糖粥摊 — 皮市街</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/sz-huangtianyuan.jpg" alt="黄天源"></div>
+        <div class="card-cap"><strong>黄天源 — 观前街</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/sz-caizhizhai.jpg" alt="采芝斋"></div>
+        <div class="card-cap"><strong>采芝斋 — 观前街</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/sz-meihuagao.jpg" alt="梅花糕"></div>
+        <div class="card-cap"><strong>梅花糕</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/sz-haitanggao.jpg" alt="海棠糕"></div>
+        <div class="card-cap"><strong>海棠糕</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/sz-jijiaogala.jpg" alt="鸡脚旮旯"></div>
+        <div class="card-cap"><strong>鸡脚旮旯 — 平江路</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/sz-xiehuangbao.jpg" alt="蟹壳黄"></div>
+        <div class="card-cap"><strong>蟹壳黄</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+  </div>
+</section>
+<h3>Ăn gì</h3>
+<div class="table-wrap"><table>
+<thead><tr><th>Món</th><th>Quán / địa chỉ</th><th>Giá</th><th>Ghi chú</th></tr></thead>
+<tbody>
+<tr><td><strong>生煎</strong> (vị ngọt nhẹ kiểu Tô)</td><td><strong>哑巴生煎 (临顿路店)</strong> — 平江街道临顿路温家岸12号</td><td>人均 <strong>~24 tệ</strong> (Ctrip; chỗ khác ghi 19)</td><td>06:30–19:30; vỏ mỏng, đáy giòn, nhiều nước dùng, nhân đầy &amp; hơi ngọt; gần ga metro 6号线 悬桥巷站 (244m); TripAdvisor d3786853; gọi thêm 净素生煎, 泡泡小馄饨, 豆腐花</td></tr>
+<tr><td><strong>油氽团子</strong> + 生煎 + 焖肉面</td><td><strong>荣阳楼</strong> — 山塘街329号</td><td>油氽团子 <strong>4 tệ/cái</strong></td><td>Quán trăm năm trên 山塘街; 06:00–17:30; còn có 糍毛团, 桂花糖年糕</td></tr>
+<tr><td><strong>糖粥</strong> (cháo đậu đỏ + cháo trắng)</td><td><strong>潘玉麟糖粥摊</strong> — 皮市街 (gần chợ hoa chim)</td><td>Rẻ (~10 tệ)</td><td>Sạp vỉa hè, ~<strong>12:00</strong> ra hàng, hết hàng (~200 suất) là nghỉ; <strong>鸳鸯糖粥</strong> (nửa đậu đỏ nửa cháo trắng), 桂花赤豆糊圆子; nghỉ khi mưa / nghỉ hè</td></tr>
+<tr><td><strong>糕团</strong></td><td><strong>黄天源 (观前街店)</strong> — 观前街86、88号</td><td>人均 ~32 tệ</td><td>07:30–21:30; từ <strong>1821</strong>; <strong>梅花糕, 海棠糕, 薄荷糕, 糖年糕, 酒酿饼, 赤豆猪油松糕, 八宝饭</strong>, 青团 (mùa xuân, hộp 6 cái)</td></tr>
+<tr><td><strong>Kẹo + bánh khô</strong></td><td><strong>采芝斋 (观前街店)</strong> — 观前街91号</td><td>人均 ~39 tệ</td><td>08:30–21:30; từ 1870; <strong>松子糖 (kẹo hạt thông), 松子麻饼, 桂花拉糕, 绿豆糕, 薄荷糕</strong> — quà mang về</td></tr>
+<tr><td><strong>梅花糕 / 海棠糕</strong></td><td><strong>梅月轩 (平江路店)</strong> — 平江路</td><td>~6–10 tệ/cái</td><td>Bánh đúc khuôn hình hoa mai/hải đường, nhân đậu đỏ + hạt, làm nóng tại chỗ; &quot;现做梅花糕不能不吃吧&quot; (Threads ZH)</td></tr>
+<tr><td><strong>Chân gà hầm</strong></td><td><strong>鸡脚旮旯</strong> — 平江路 (trong ngõ)</td><td>Rẻ</td><td>卤鸡爪 mềm rụng xương, ăn dọc đường</td></tr>
+<tr><td><strong>蟹壳黄</strong></td><td>Quán bánh nướng kiểu Tô (nhiều điểm quanh 观前/平江)</td><td>Vài tệ/cái</td><td>Bánh nhỏ vỏ giòn rụm, nhân hành/mặn hoặc ngọt; ăn nóng</td></tr>
+</tbody></table></div>
+<h3>Threads nói gì — Tô Châu</h3>
+<ul>
+<li><strong><code>@joyhe520</code></strong> — 山塘街 (Shantang Street): phố kênh cổ từ năm 825 (thời Bạch Cư Dị), nay là phố ăn uống — nơi có <strong>荣阳楼</strong>.</li>
+<li><strong><code>@kyyyyyy0114</code></strong> / <strong><code>@probe-zh2</code></strong> — &quot;✨現做梅花糕不能不吃吧✨&quot; (bài về 梅花糕 làm nóng ở Tô Châu).</li>
+<li><strong><code>@li_enxin</code></strong> — 平江路: khu ăn vặt đi bộ chính (鸡脚旮旯, 梅花糕, 桂花糕, 老黄蛋饼).</li>
+<li><strong><code>@jessica1001_</code></strong> — <strong>鑫震源</strong> (七里山塘): cho 4.5★, khuyên &quot;拜托去七里山塘要吃, 超好吃! 皮适中, 汤鲜, 虾子超大&quot;.</li>
+<li><strong><code>@yedda.yy30</code></strong> — 七里山塘: 品味山塘评弹书苑 (nghe 评弹, thư giãn kiểu Tô Châu).</li>
+</ul>
+<h2 id="sec-5">Ô Trấn</h2>
+<section class="gallery">
+  <div class="gallery-title">Ảnh món &amp; quán nguồn <span>bấm vào thẻ Threads để mở bài gốc</span></div>
+  <div class="gallery-grid">
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/wz-dingshenggao.jpg" alt="定胜糕 锦记糕点铺"></div>
+        <div class="card-cap"><strong>定胜糕 — 锦记糕点铺 318</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/wz-luobosibing.jpg" alt="萝卜丝饼"></div>
+        <div class="card-cap"><strong>萝卜丝饼 — 滋啦啦油煎铺 499</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/wz-qiaoliqiao.jpg" alt="桥里桥烧饼"></div>
+        <div class="card-cap"><strong>桥里桥烧饼 — 658</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/wz-baozi.jpg" alt="杂巷弄灌汤包"></div>
+        <div class="card-cap"><strong>杂巷弄包子铺 — 652</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/wz-huntun.jpg" alt="吴妈馄饨"></div>
+        <div class="card-cap"><strong>吴妈馄饨 — 425</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/wz-gusaobing.jpg" alt="姑嫂饼"></div>
+        <div class="card-cap"><strong>姑嫂饼</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/wz-yangroumian.jpg" alt="书生羊肉面"></div>
+        <div class="card-cap"><strong>书生羊肉面 — 216–220</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-img"><img loading="lazy" src="assets/snacks/wz-zaochake.jpg" alt="早茶客"></div>
+        <div class="card-cap"><strong>早茶客 — 水上集市</strong><span>Ảnh minh họa (web)</span></div>
+      </div>
+  </div>
+</section>
+<h3>Ăn gì (dữ liệu từ website chính thức 乌镇旅游, 2026)</h3>
+<div class="table-wrap"><table>
+<thead><tr><th>Món</th><th>Quán / địa chỉ</th><th>Giờ</th><th>Giá</th></tr></thead>
+<tbody>
+<tr><td><strong>定胜糕</strong></td><td><strong>锦记糕点铺</strong> — 西栅大街318号</td><td>08:00–21:00</td><td><strong>3 tệ/个</strong></td></tr>
+<tr><td><strong>萝卜丝饼</strong> (油墩子)</td><td><strong>小麻子萝卜丝饼店 / 滋啦啦油煎铺</strong> — 西栅大街499号</td><td>10:30–20:30</td><td><strong>3 tệ/个</strong></td></tr>
+<tr><td><strong>桥里桥烧饼</strong></td><td><strong>桥里桥烧饼铺</strong> — 西栅大街658号</td><td>13:00–20:30</td><td><strong>5 tệ/个</strong></td></tr>
+<tr><td><strong>杂巷弄灌汤包</strong></td><td><strong>杂巷弄包子铺</strong> — 西大街652号</td><td>13:00–20:30</td><td>— (灌汤肉包, 蟹黄汤包, 土猪肉黑包, 笋肉灌汤烧麦)</td></tr>
+<tr><td><strong>吴妈馄饨</strong></td><td><strong>吴妈馄饨</strong> — 西大街425号 (cạnh 恒益码头)</td><td>13:00–21:00</td><td>— (合三鲜馄饨: tôm, măng, thịt cua; 野菜素馄饨; 鲜肉大馄饨)</td></tr>
+<tr><td><strong>姑嫂饼</strong></td><td><strong>林家铺子 / 鼎升号糕铺</strong></td><td>—</td><td>~20 tệ/hộp (ai cũng bán trong khu)</td></tr>
+<tr><td><strong>通济酱肉粽</strong></td><td>通济酱粽店 (trong khu)</td><td>—</td><td><strong>12 tệ/个</strong></td></tr>
+<tr><td><strong>书生红烧羊肉面</strong></td><td><strong>乌镇书生羊肉面馆</strong> — 西栅大街216–220号</td><td>10:00–22:00</td><td>人均 <strong>~50 tệ</strong> (湖羊, nồi đất củi lửa)</td></tr>
+<tr><td><strong>熏豆茶</strong></td><td>本草乌茶 (9:00–10:30 / đông 9:00–10:00) · 桥里桥茶楼 (9:00–11:00 / đông 9:00–10:30)</td><td>—</td><td>—</td></tr>
+<tr><td><strong>早茶客</strong> (bữa sáng trong khu)</td><td><strong>水上集市</strong></td><td><strong>07:00–09:00</strong> (hè) · <strong>07:00–09:30</strong> (đông)</td><td><strong>30 tệ/người</strong> (Threads); chỉ khách lưu trú trong khu, đặt trước</td></tr>
+</tbody></table></div>
+<aside class="callout tip"><div class="callout-title">Mẹo Ô Trấn</div><ul>
+<li>Đi <strong>西栅大街 từ cổng vào</strong>: 318 (定胜糕) → 425 (吴妈馄饨) → 499 (萝卜丝饼) → 652 (杂巷弄包子) → 658 (桥里桥烧饼) → 216–220 (书生羊肉面). Tất cả cách nhau vài trăm mét đi bộ.</li>
+<li>Giá trong khu do công ty quản lý niêm yết thống nhất — không mặc cả, không &quot;chặt chém&quot; (乌镇旅游, bài &quot;乌镇味道&quot;).</li>
+<li>Ăn <strong>定胜糕</strong> khi còn nóng; 姑嫂饼 mua hộp về làm quà (vị mặn ngọt, giòn).</li>
+</ul></aside>
+<h3>Threads nói gì — Ô Trấn</h3>
+<ul>
+<li><strong><code>@azu58790</code></strong> — <strong>早茶客</strong>: bữa sáng chọn món trong khu, <strong>30 tệ/người</strong>, ăn rất no, phải đặt sớm, <strong>chỉ khách ở lại trong khu</strong> mới được vào.</li>
+<li><strong><code>@meom.imon</code></strong> — review Ô Trấn (danh sách chi tiết nằm trong ảnh carousel); <strong><code>@minhaaaaaaya</code></strong> — &quot;1 tuần Thượng Hải – Ô Trấn đã ăn những gì&quot; (ảnh).</li>
+<li><strong><code>@ngyenphuongg</code></strong> — chợ sáng trong trấn rất đông vui; bữa sáng tại homestay.</li>
+</ul>
+<h2 id="sec-6">Gợi ý lộ trình ăn vặt (đi bộ)</h2>
+<ol>
+<li><strong>Thượng Hải — cụm 人民广场 / 黄河路 / 云南南路</strong>: 佳家汤包 (黄河路127号) → 小杨生煎 (黄河路97号) → 国际饭店蝴蝶酥 (黄河路28号) → 沈大成 (南京东路636号) → 鲜得来 (云南南路) → 大壶春 (云南南路89号).</li>
+<li><strong>Hàng Châu — cụm 河坊街 / 吴山 / 中山南路</strong>: 蒋顺发定胜糕 (河坊街) → 孙奶奶 / 吴阿姨葱包桧 (中山南路391号) → 王日顺号烧饼 (中山南路418号) → 吴山烤禽 (吴山路62号). Sáng: 新丰小吃 (庆春路209号) → đi bộ 湖滨.</li>
+<li><strong>Tô Châu — cụm 观前街 / 平江路</strong>: 哑巴生煎 (温家岸12号) → 鸡脚旮旯 + 梅月轩 (平江路) → 黄天源 (观前街86–88号) → 采芝斋 (观前街91号). Chiều: 荣阳楼 (山塘街329号). Trưa: 潘玉麟糖粥 (皮市街, ~12:00).</li>
+<li><strong>Ô Trấn</strong>: sáng 早茶客 (水上集市) → 西栅大街 318 → 499 → 652 → 658 → 216–220.</li>
+</ol>
+<h2 id="sec-7">Phương pháp &amp; giới hạn dữ liệu</h2>
+<ul>
+<li><strong>Threads (vòng 1 — keyword chung)</strong>: các run <code>threads research run</code> ngôn ngữ VI (<code>an-vat-thuong-hai-hang-chau-to-chau-o-tran-2026-12-17T14-57-51</code>), EN (<code>street-food-snacks-shanghai-hangzhou-suzhou-wuzhen-en-2026-12-17T14-58-42</code>), ZH (<code>zh-2026-12-17T14-59-56</code>), probe ZH2 (<code>probe-zh2-2026-12-17T15-01-26</code>) — 39 query, 122 hit. Search API cắt text ~500 ký tự, không đọc ảnh. Hết quota daily cap <strong>100/100</strong> (ngày UTC 2026-12-17) nên không chạy thêm.</li>
+<li><strong>Threads (vòng 2 — keyword theo tên món/quán)</strong>: sau khi research bằng web, 39 query món/quán đã soạn sẵn trong <code>.threads/specs/kw-an-vat-{zh-sh-hz,zh-sz-wz,en,vi}.json</code> (vd <code>上海 生煎 大壶春</code>, <code>上海 小笼 佳家汤包</code>, <code>杭州 葱包桧 孙奶奶</code>, <code>苏州 鑫震源 生煎</code>, <code>乌镇 萝卜丝饼</code>, <code>乌镇 早茶客</code>), chờ reset quota 00:00 UTC (07:00 giờ VN ngày 18/12) để chạy <code>node dist/cli.js research run &lt;spec&gt;</code>.</li>
+<li><strong>Threads (vòng 2 — kết quả bổ sung ngay trong ngày)</strong>: do quota đã hết, các bài Threads mới được tìm qua <code>web_search site:threads.com &lt;tên món/quán&gt;</code> rồi đọc bằng <code>threads read post</code> (route anonymous, không dùng quota search): 12 bài (<code>@savvysave_</code>, <code>@jessica1001_</code>, <code>@fceatfoods</code>, <code>@olivia_food_blog</code> ×2, <code>@lilian740701</code>, <code>@liao_minnie</code>, <code>@nikohuangisme</code>, <code>@kimi.gua1997</code>, <code>@phoebelam1007</code>, <code>@relax_shih</code>, <code>@patpat_patrick_</code>) — bổ sung 莱莱小笼, 屋有鲜, 曼曼汤包, 麟笼坊, 富春小笼, 万寿斋, 上味馆, 大富贵, 为民点心店, 胖子煎饼, 鑫震源, 老香斋 + giá 三拼 22 tệ, 纯蟹粉小笼 86 tệ/4 cái + 武林夜市.</li>
+<li><strong>Bổ sung ngoài Threads</strong>: 上海市文旅局 (meet-in-shanghai.net), 乌镇旅游官网 (wuzhen.com.cn — trang món ăn + bài giá 2026), 杭州网 / 杭州政协网 (bài 葱包桧 2026-07, 中山南路 2023, 游埠豆浆 2025), 苏州文广旅局, 苏州汇, greentourasia (ảnh món Tô Châu/Hàng Châu), Ctrip/Trip.com (giờ mở cửa, giá, ảnh), TripAdvisor (review 大壶春/佳家/南翔/哑巴生煎), Dianping (giá 蒋顺发).</li>
+<li><strong>Giá</strong> biến động theo thời điểm &amp; mùa; các mức giá ghi ngày lấy trong bài Threads hoặc Ctrip — kiểm tra tại quầy.</li>
+<li><strong>Ảnh</strong>: lưu cục bộ tại <code>reports/assets/snacks/</code> — nguồn ghi ở từng caption (ảnh minh họa món/quán từ trang nguồn tương ứng).</li>
+</ul>
+<h2 id="sec-8">Nguồn dữ liệu</h2>
+<ul>
+<li>Threads artifacts: <code>.threads/research/an-vat-thuong-hai-hang-chau-to-chau-o-tran-2026-12-17T14-57-51/</code>, <code>.threads/research/street-food-snacks-shanghai-hangzhou-suzhou-wuzhen-en-2026-12-17T14-58-42/</code>, <code>.threads/research/zh-2026-12-17T14-59-56/</code>, <code>.threads/research/probe-zh2-2026-12-17T15-01-26/</code>.</li>
+<li>Web: <code>wuzhen.com.cn/web/food/details?id=*</code>, <code>wuzhen.com.cn/web/event/newDetails?id=2559</code>, <code>wuzhen.com.cn/web/event/newDetails?id=2122</code>, <code>meet-in-shanghai.net/cn/food/*</code>, <code>hznews.hangzhou.com.cn</code>, <code>hzzx.gov.cn</code>, <code>greentourasia.com/article/suzhoushi</code>, <code>greentourasia.com/article/hangzhoumeishi</code>, <code>shanghaistreetfood.com/shanghai-street-food/xiaolongbao</code>, <code>cn.tripadvisor.com</code> (d4805504, d13088570, d1024911, d1015824, d3786853), <code>gs.ctrip.com</code> (440817 哑巴生煎, 4925286 黄天源, 4925294 采芝斋, 5140637 新丰小吃, 80292139 知味观), <code>m.dianping.com/shop/2701984</code>.</li>
+<li>Ảnh: <code>reports/assets/snacks/</code> (45 file — 38 ảnh món/quán từ web + 7 ảnh bài Threads <code>t-*.jpg/webp</code>).</li>
+</ul>
+</main>
+<footer class="wrap">
+Nguồn ảnh: ảnh minh họa món/quán từ trang nguồn (web) và ảnh bài Threads được trích dẫn trong báo cáo, lưu tại <code>reports/assets/snacks/</code>. Bấm vào thẻ Threads để mở bài gốc.
+</footer>
+</body>
+</html>

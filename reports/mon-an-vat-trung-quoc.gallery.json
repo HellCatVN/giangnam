@@ -1,0 +1,62 @@
+{
+  "eyebrow": "Threads Market Research · 17/12/2026",
+  "subHtml": "Tổng hợp từ Threads (VI · EN · ZH) + website du lịch &amp; TripAdvisor/Ctrip · ảnh lưu cục bộ · <a href=\"index.html\" style=\"color:#fff;font-weight:700\">Mở dạng miniapp →</a>",
+  "footerHtml": "Nguồn ảnh: ảnh minh họa món/quán từ trang nguồn (web) và ảnh bài Threads được trích dẫn trong báo cáo, lưu tại <code>reports/assets/snacks/</code>. Bấm vào thẻ Threads để mở bài gốc.",
+  "galleryTitle": "Ảnh món & quán nguồn",
+  "galleryHint": "bấm vào thẻ Threads để mở bài gốc",
+  "galleries": {
+    "Thượng Hải": [
+      { "src": "assets/snacks/sh-dahuchun.jpg", "alt": "大壶春 — 生煎", "title": "大壶春 — 生煎", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/sh-shengjian.jpg", "alt": "生煎 — 小杨生煎", "title": "生煎 — 小杨生煎", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/sh-shengjian-pan.jpg", "alt": "生煎 trong chảo", "title": "生煎 trong chảo", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/sh-jiajia.jpg", "alt": "佳家汤包", "title": "佳家汤包 — 黄河路", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/sh-jiajia-xiaolong.webp", "alt": "小笼 佳家汤包", "title": "小笼 佳家汤包", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/sh-nanxiang.webp", "alt": "南翔馒头店", "title": "南翔馒头店 — 豫园", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/sh-palmier.jpg", "alt": "蝴蝶酥", "title": "蝴蝶酥 — 国际饭店", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/sh-pork-mooncake.jpg", "alt": "鲜肉月饼", "title": "鲜肉月饼 — 光明邨", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/sh-shendacheng.jpg", "alt": "沈大成 糕团", "title": "沈大成 — 糕团", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/sh-xiandelai.jpg", "alt": "鲜得来 排骨年糕", "title": "鲜得来 — 排骨年糕", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/t-DfzUWT0FQLN.jpg", "alt": "Threads 上海小笼包必吃榜", "title": "小笼包必吃榜 10 家", "credit": "@savvysave_", "href": "https://www.threads.com/@savvysave_/post/DfzUWT0FQLN" },
+      { "src": "assets/snacks/t-DfUQjY3HzSa.jpg", "alt": "Threads 生煎包特輯評比", "title": "生煎包特輯評比", "credit": "@jessica1001_", "href": "https://www.threads.com/@jessica1001_/post/DfUQjY3HzSa" },
+      { "src": "assets/snacks/t-DIG3-V8zqyM.webp", "alt": "Threads 蝴蝶酥", "title": "蝴蝶酥 — 第一食品 老香斋", "credit": "@lilian740701", "href": "https://www.threads.com/@lilian740701/post/DIG3-V8zqyM" },
+      { "src": "assets/snacks/t-DdWaL_sk37E.jpg", "alt": "Threads 东泰祥生煎包", "title": "东泰祥生煎包 (必比登)", "credit": "@olivia_food_blog", "href": "https://www.threads.com/@olivia_food_blog/post/DdWaL_sk37E" },
+      { "src": "assets/snacks/t-DRtMRPLD76W.jpg", "alt": "Threads 9 quán Thượng Hải", "title": "9 quán Thượng Hải", "credit": "@kimi.gua1997", "href": "https://www.threads.com/@kimi.gua1997/post/DRtMRPLD76W" }
+    ],
+    "Hàng Châu": [
+      { "src": "assets/snacks/hz-congbaohui-1.jpg", "alt": "葱包桧", "title": "葱包桧", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/hz-congbaohui-2.jpg", "alt": "葱包桧", "title": "葱包桧 — 中山南路", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/hz-greentour-congbaohui-1.jpg", "alt": "葱包桧", "title": "葱包桧 (greentourasia)", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/hz-greentour-congbaohui-2.jpg", "alt": "葱包桧", "title": "葱包桧 (greentourasia)", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/hz-greentour-dingshenggao.jpg", "alt": "定胜糕", "title": "定胜糕", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/hz-greentour-street.png", "alt": "Phố ẩm thực Hàng Châu", "title": "Phố ẩm thực Hàng Châu", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/hz-greentour-tiaotougao.jpg", "alt": "条头糕", "title": "条头糕", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/hz-greentour-zhiweiguan-baozi.jpg", "alt": "知味观 baozi", "title": "知味观 — baozi", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/hz-zhongshannan-1.jpg", "alt": "Phố ẩm thực 中山南路", "title": "Phố ẩm thực 中山南路", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/hz-zhongshannan-2.jpg", "alt": "Phố ẩm thực 中山南路", "title": "Phố ẩm thực 中山南路", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/t-DGeaIcEzN2I.jpg", "alt": "Threads 杭州夜市", "title": "杭州 4 個出名夜市 — 武林夜市", "credit": "@phoebelam1007", "href": "https://www.threads.com/@phoebelam1007/post/DGeaIcEzN2I" },
+      { "src": "assets/snacks/t-DbpWVsFktzd.webp", "alt": "Threads 游埠豆浆", "title": "游埠豆浆 + 韭菜盒子", "credit": "@relax_shih", "href": "https://www.threads.com/@relax_shih/post/DbpWVsFktzd" }
+    ],
+    "Tô Châu": [
+      { "src": "assets/snacks/sz-yaba-shengjian.jpg", "alt": "哑巴生煎", "title": "哑巴生煎 — 温家岸12号", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/sz-rongyanglou.jpg", "alt": "荣阳楼", "title": "荣阳楼 — 山塘街329号", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/sz-youtuanzi.jpg", "alt": "油氽团子", "title": "油氽团子", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/sz-tangzhou.jpg", "alt": "潘玉麟糖粥", "title": "潘玉麟糖粥摊 — 皮市街", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/sz-huangtianyuan.jpg", "alt": "黄天源", "title": "黄天源 — 观前街", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/sz-caizhizhai.jpg", "alt": "采芝斋", "title": "采芝斋 — 观前街", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/sz-meihuagao.jpg", "alt": "梅花糕", "title": "梅花糕", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/sz-haitanggao.jpg", "alt": "海棠糕", "title": "海棠糕", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/sz-jijiaogala.jpg", "alt": "鸡脚旮旯", "title": "鸡脚旮旯 — 平江路", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/sz-xiehuangbao.jpg", "alt": "蟹壳黄", "title": "蟹壳黄", "credit": "Ảnh minh họa (web)" }
+    ],
+    "Ô Trấn": [
+      { "src": "assets/snacks/wz-dingshenggao.jpg", "alt": "定胜糕 锦记糕点铺", "title": "定胜糕 — 锦记糕点铺 318", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/wz-luobosibing.jpg", "alt": "萝卜丝饼", "title": "萝卜丝饼 — 滋啦啦油煎铺 499", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/wz-qiaoliqiao.jpg", "alt": "桥里桥烧饼", "title": "桥里桥烧饼 — 658", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/wz-baozi.jpg", "alt": "杂巷弄灌汤包", "title": "杂巷弄包子铺 — 652", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/wz-huntun.jpg", "alt": "吴妈馄饨", "title": "吴妈馄饨 — 425", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/wz-gusaobing.jpg", "alt": "姑嫂饼", "title": "姑嫂饼", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/wz-yangroumian.jpg", "alt": "书生羊肉面", "title": "书生羊肉面 — 216–220", "credit": "Ảnh minh họa (web)" },
+      { "src": "assets/snacks/wz-zaochake.jpg", "alt": "早茶客", "title": "早茶客 — 水上集市", "credit": "Ảnh minh họa (web)" }
+    ]
+  }
+}
